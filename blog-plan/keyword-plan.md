@@ -209,9 +209,9 @@ Research (Nov 2 2026): Google results for "logo design cost India 2026" (guides 
 | 167 | done 2026-11-28 | rollup-standee-design | roll up standee size design | Print | Roll-up standees readable from across the room | /poster-flyer-design-chennai/ |
 | 168 | done 2026-11-28 | exhibition-stall-graphics | exhibition stall graphics design | Print | Stall graphics that pull visitors in | /graphic-design-chennai/ |
 | 169 | done 2026-11-28 | shop-signboard-design-tips | shop signboard design tips | Print | A shop board people can read from the road | /logo-design-chennai/ |
-| 170 | queued 2026-11-29 | vehicle-branding-design | vehicle branding design | Print | Turning your van or auto into an advert | /graphic-design-chennai/ |
-| 171 | queued 2026-11-29 | uniform-logo-embroidery-vs-print | logo embroidery vs printing uniforms | Print | Getting your logo onto uniforms and caps | /t-shirt-design-chennai/ |
-| 172 | queued 2026-11-29 | certificate-design | certificate design template | Print | Certificates people are proud to frame | /graphic-design-chennai/ |
+| 170 | done 2026-11-29 | vehicle-branding-design | vehicle branding design | Print | Turning your van or auto into an advert | /graphic-design-chennai/ |
+| 171 | done 2026-11-29 | uniform-logo-embroidery-vs-print | logo embroidery vs printing uniforms | Print | Getting your logo onto uniforms and caps | /t-shirt-design-chennai/ |
+| 172 | done 2026-11-29 | certificate-design | certificate design template | Print | Certificates people are proud to frame | /graphic-design-chennai/ |
 | 173 | queued 2026-11-30 | event-backdrop-design | event stage backdrop design | Print | Stage backdrops that look good in photos | /poster-flyer-design-chennai/ |
 | 174 | queued 2026-11-30 | school-prospectus-design | school prospectus design | Print | A prospectus that helps parents decide | /brochure-design-chennai/ |
 | 175 | queued 2026-11-30 | real-estate-brochure-design | real estate brochure design | Print | Property brochures buyers keep | /brochure-design-chennai/, /brochure-design-cost-chennai/ |
