@@ -212,9 +212,9 @@ Research (Nov 2 2026): Google results for "logo design cost India 2026" (guides 
 | 170 | done 2026-11-29 | vehicle-branding-design | vehicle branding design | Print | Turning your van or auto into an advert | /graphic-design-chennai/ |
 | 171 | done 2026-11-29 | uniform-logo-embroidery-vs-print | logo embroidery vs printing uniforms | Print | Getting your logo onto uniforms and caps | /t-shirt-design-chennai/ |
 | 172 | done 2026-11-29 | certificate-design | certificate design template | Print | Certificates people are proud to frame | /graphic-design-chennai/ |
-| 173 | queued 2026-11-30 | event-backdrop-design | event stage backdrop design | Print | Stage backdrops that look good in photos | /poster-flyer-design-chennai/ |
-| 174 | queued 2026-11-30 | school-prospectus-design | school prospectus design | Print | A prospectus that helps parents decide | /brochure-design-chennai/ |
-| 175 | queued 2026-11-30 | real-estate-brochure-design | real estate brochure design | Print | Property brochures buyers keep | /brochure-design-chennai/, /brochure-design-cost-chennai/ |
+| 173 | done 2026-11-30 | event-backdrop-design | event stage backdrop design | Print | Stage backdrops that look good in photos | /poster-flyer-design-chennai/ |
+| 174 | done 2026-11-30 | school-prospectus-design | school prospectus design | Print | A prospectus that helps parents decide | /brochure-design-chennai/ |
+| 175 | done 2026-11-30 | real-estate-brochure-design | real estate brochure design | Print | Property brochures buyers keep | /brochure-design-chennai/, /brochure-design-cost-chennai/ |
 | 176 | done 2026-11-25 | restaurant-branding-checklist | restaurant branding checklist | Design | Everything a new restaurant needs designed | /graphic-design-chennai/, /logo-design-chennai/ |
 | 177 | done 2026-11-26 | clinic-branding-checklist | clinic branding checklist | Design | Branding that makes patients trust a clinic | /graphic-design-chennai/, /logo-design-chennai/ |
 | 178 | done 2026-11-21 | startup-branding-on-budget | startup branding on a budget | Design | What to spend on first, and what can wait | /logo-design-chennai/, /pricing/ |
