@@ -234,6 +234,43 @@ Research (Nov 2 2026): Google results for "logo design cost India 2026" (guides 
 | 192 | done 2026-11-20 | print-proof-checklist | print proof checklist | Print | What to check before you approve a print proof | /brochure-design-chennai/ |
 | 193 | done 2026-11-15 | christmas-new-year-offer-posters | Christmas New Year offer poster ideas | Design | Year-end offer posters planned early | /social-media-creatives-chennai/, /poster-flyer-design-chennai/ |
 
+## December 2026 — new ideas (added 2026-12-01, end of November queue)
+
+Research (Dec 1 2026): Google results for "website design cost India 2027" (guides quote ₹10,000–₹50,000 freelancer and ₹40,000–₹1,50,000 agency for a small-business site, and warn that 3-year running costs often exceed the build); Upwork In-Demand Skills report and Fiverr trend data (AI-assisted video editing the fastest-growing category, faceless YouTube and AI UGC ads rising, plain short-form editing steady but crowded); LinkedIn 2026–27 B2B trend pieces (native short video with captions growing fast in India, carousels still strong, lightly produced beats polished). Reddit searches returned nothing useful this time. Since November covered Design and Print, December swings back to Website + Video. Not yet written into the queue: the owner still has to choose December's services and posts per day. When these are written, give each a header-photos.json entry with "id" and "mid".
+
+| # | Status | Slug | Target keyword | Category | Angle | Links to |
+|---|---|---|---|---|---|---|
+| 194 | idea | website-cost-india-2027 | website design cost India 2027 | Web | What ₹15,000, ₹40,000 and ₹1,00,000 websites actually include | /website-design-cost-chennai/, /pricing/ |
+| 195 | idea | website-running-costs-3-years | website running cost per year India | Web | Domain, hosting, renewals and updates: the 3-year bill nobody quotes | /website-design-cost-chennai/, /web-design-chennai/ |
+| 196 | idea | cheap-website-hidden-costs | cheap website hidden costs | Web | Where a ₹5,000 website costs you more later | /low-cost-website-design-chennai/, /website-design-cost-chennai/ |
+| 197 | idea | one-page-website-enough | is a one page website enough for small business | Web | When a single page works and when it holds you back | /low-cost-website-design-chennai/, /web-design-chennai/ |
+| 198 | idea | wordpress-website-cost-india | WordPress website cost India | Web | Theme, plugins, hosting and design: a realistic breakdown | /wordpress-website-design-chennai/, /website-design-cost-chennai/ |
+| 199 | idea | ecommerce-website-cost-india | ecommerce website cost India small shop | Web | Store build, payment gateway and monthly fees compared | /ecommerce-website-design-chennai/, /pricing/ |
+| 200 | idea | website-ai-search-visibility | how to show up in AI search results small business | Web | Getting your business named in ChatGPT and Google AI answers | /web-design-chennai/ |
+| 201 | idea | website-new-year-refresh | website refresh checklist new year | Web | Ten things to update on your site before January | /web-design-chennai/ |
+| 202 | idea | website-handover-checklist | website handover checklist from developer | Web | Logins, files and ownership to collect before final payment | /web-design-chennai/, /freelancer-vs-agency-chennai/ |
+| 203 | idea | website-designer-questions-to-ask | questions to ask a web designer before hiring | Web | Ten questions that show who will still answer after launch | /web-design-chennai/, /freelancer-vs-agency-chennai/ |
+| 204 | idea | website-enquiries-not-coming | website getting visitors but no enquiries | Web | Why people visit and leave, and what to fix first | /web-design-chennai/ |
+| 205 | idea | wix-to-wordpress-move | move website from Wix to WordPress | Web | When moving makes sense and how to keep your Google rankings | /wordpress-website-design-chennai/ |
+| 206 | idea | website-for-freelancers-consultants | personal website for consultants and freelancers | Web | A simple site that turns LinkedIn profile views into calls | /low-cost-website-design-chennai/, /web-design-chennai/ |
+| 207 | idea | manufacturer-website-must-haves | manufacturing company website India | Web | What buyers and distributors look for on a factory website | /web-design-chennai/ |
+| 208 | idea | hotel-resort-website-direct-booking | hotel website direct booking vs OTA | Web | Cutting OTA commission with a booking-ready site (pairs with homestay post) | /web-design-chennai/ |
+| 209 | idea | ai-video-editing-what-it-cant-do | AI video editing vs human editor | Video | What AI tools do well, and where a human edit still wins | /video-editing-chennai/, /video-editing-charges-chennai/ |
+| 210 | idea | faceless-youtube-channel-editing | faceless YouTube channel video editing | Video | Voiceover, stock and motion: editing a faceless channel well | /youtube-video-editing-chennai/ |
+| 211 | idea | ugc-ad-video-editing | UGC ad video editing for brands | Video | Turning customer-style clips into ads that convert | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
+| 212 | idea | linkedin-native-video-business | LinkedIn native video for business India | Video | Short captioned videos that get comments, not just views | /corporate-video-editing-chennai/ |
+| 213 | idea | video-editing-cost-india-2027 | video editing cost India 2027 | Video | Reels, YouTube, corporate and wedding rates side by side | /video-editing-charges-chennai/, /pricing/ |
+| 214 | idea | reels-batch-editing-monthly | monthly reels editing package what's included | Video | How many reels a month, and what a fair package covers | /reels-shorts-editing-chennai/, /pricing/ |
+| 215 | idea | year-in-review-video | year in review video for business | Video | A December recap video customers actually watch | /video-editing-chennai/ |
+| 216 | idea | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
+| 217 | idea | product-demo-video-tips | product demo video tips | Video | Showing how it works in under 90 seconds | /corporate-video-editing-chennai/ |
+| 218 | idea | training-video-editing | employee training video editing | Video | Screen recordings and talks turned into videos staff finish | /corporate-video-editing-chennai/ |
+| 219 | idea | webinar-to-clips | turn webinar into short clips | Video | Getting ten useful clips out of one recorded session | /reels-shorts-editing-chennai/, /youtube-video-editing-chennai/ |
+| 220 | idea | wedding-reel-editing | wedding reel editing style | Video | The 60-second wedding reel couples share first | /wedding-video-editing-chennai/ |
+| 221 | idea | vertical-vs-horizontal-shooting | shoot vertical or horizontal video for both | Video | Framing once so one shoot works for YouTube and Reels | /video-editing-chennai/ |
+| 222 | idea | regional-language-video-captions | Tamil captions for videos | Video | Tamil and bilingual captions that reach more local viewers | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
+| 223 | idea | video-editor-trial-task | paid test edit video editor | Video | Why a small paid test edit beats a free sample | /video-editing-chennai/, /freelancer-vs-agency-chennai/ |
+
 ## Publishing checklist (per post)
 1. Create `Portfolio redesign and SEO structure/blog/<slug>.html` using an existing post as the template (same header/footer/CTA, BlogPosting + BreadcrumbList JSON-LD, canonical `https://kavinarulraj.com/blog/<slug>/`, datePublished = today).
 2. Add a card at the TOP of the list in `blog.html` (correct `data-cat`, "N min · Mon YYYY") and update the "N posts" count.
