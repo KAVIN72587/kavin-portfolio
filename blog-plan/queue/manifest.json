@@ -1694,6 +1694,72 @@
     "words": 947
   },
   {
+    "row": 219,
+    "date": "2026-12-10",
+    "slug": "webinar-to-clips",
+    "cat": "Video",
+    "title": "Turning a Webinar into Short Clips: Ten from One Session",
+    "cardTitle": "Ten short clips from one webinar",
+    "card": "That one-hour session you recorded is a month of content. How to find the best moments and cut them into clips people watch.",
+    "minutes": 5,
+    "words": 923
+  },
+  {
+    "row": 238,
+    "date": "2026-12-10",
+    "slug": "corporate-gift-hamper-design",
+    "cat": "Print",
+    "title": "Corporate Gift Hamper Design That Isn't Promotional Junk",
+    "cardTitle": "Corporate hampers clients actually keep",
+    "card": "A logo stamped on everything turns a gift into an advert. How to design hampers that feel generous and still carry your name.",
+    "minutes": 5,
+    "words": 915
+  },
+  {
+    "row": 239,
+    "date": "2026-12-10",
+    "slug": "ads-agency-vs-freelancer",
+    "cat": "Ads",
+    "title": "Ads Agency or Freelancer: Who Should Run Your Ads?",
+    "cardTitle": "Agency or freelancer for your ads?",
+    "card": "The person who pitched you is rarely the one running your ads. What changes between an agency and a freelance performance marketer.",
+    "minutes": 5,
+    "words": 974
+  },
+  {
+    "row": 220,
+    "date": "2026-12-11",
+    "slug": "wedding-reel-editing",
+    "cat": "Video",
+    "title": "Wedding Reel Editing: The 60-Second Reel Couples Share",
+    "cardTitle": "The wedding reel couples share first",
+    "card": "Before the full film, everyone wants the reel. How a 60-second wedding reel is chosen, cut and delivered fast.",
+    "minutes": 5,
+    "words": 921
+  },
+  {
+    "row": 240,
+    "date": "2026-12-11",
+    "slug": "favicon-app-icon-logo",
+    "cat": "Design",
+    "title": "Favicons and App Icons: Making Your Logo Work at 16px",
+    "cardTitle": "Making your logo work at 16 pixels",
+    "card": "Browser tabs, app icons and WhatsApp profile pictures show your logo tiny. How to create a small version that still reads.",
+    "minutes": 5,
+    "words": 946
+  },
+  {
+    "row": 241,
+    "date": "2026-12-11",
+    "slug": "ad-account-ownership",
+    "cat": "Ads",
+    "title": "Who Owns Your Ad Account? Keep Ads in Your Business Name",
+    "cardTitle": "Is your ad account actually yours?",
+    "card": "Many businesses discover their ads ran from the agency's account only when they try to leave. How to make sure you own everything.",
+    "minutes": 5,
+    "words": 983
+  },
+  {
     "row": 24,
     "date": "2026-10-24",
     "slug": "video-aspect-ratios",
