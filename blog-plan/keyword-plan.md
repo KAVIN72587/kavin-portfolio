@@ -255,21 +255,194 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 206 | idea | website-for-freelancers-consultants | personal website for consultants and freelancers | Web | A simple site that turns LinkedIn profile views into calls | /low-cost-website-design-chennai/, /web-design-chennai/ |
 | 207 | idea | manufacturer-website-must-haves | manufacturing company website India | Web | What buyers and distributors look for on a factory website | /web-design-chennai/ |
 | 208 | idea | hotel-resort-website-direct-booking | hotel website direct booking vs OTA | Web | Cutting OTA commission with a booking-ready site (pairs with homestay post) | /web-design-chennai/ |
-| 209 | idea | ai-video-editing-what-it-cant-do | AI video editing vs human editor | Video | What AI tools do well, and where a human edit still wins | /video-editing-chennai/, /video-editing-charges-chennai/ |
-| 210 | idea | faceless-youtube-channel-editing | faceless YouTube channel video editing | Video | Voiceover, stock and motion: editing a faceless channel well | /youtube-video-editing-chennai/ |
-| 211 | idea | ugc-ad-video-editing | UGC ad video editing for brands | Video | Turning customer-style clips into ads that convert | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
+| 209 | queued 2026-12-04 | ai-video-editing-what-it-cant-do | AI video editing vs human editor | Video | What AI tools do well, and where a human edit still wins | /video-editing-chennai/, /video-editing-charges-chennai/ |
+| 210 | queued 2026-12-07 | faceless-youtube-channel-editing | faceless YouTube channel video editing | Video | Voiceover, stock and motion: editing a faceless channel well | /youtube-video-editing-chennai/ |
+| 211 | queued 2026-12-06 | ugc-ad-video-editing | UGC ad video editing for brands | Video | Turning customer-style clips into ads that convert | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
 | 212 | idea | linkedin-native-video-business | LinkedIn native video for business India | Video | Short captioned videos that get comments, not just views | /corporate-video-editing-chennai/ |
-| 213 | idea | video-editing-cost-india-2027 | video editing cost India 2027 | Video | Reels, YouTube, corporate and wedding rates side by side | /video-editing-charges-chennai/, /pricing/ |
-| 214 | idea | reels-batch-editing-monthly | monthly reels editing package what's included | Video | How many reels a month, and what a fair package covers | /reels-shorts-editing-chennai/, /pricing/ |
-| 215 | idea | year-in-review-video | year in review video for business | Video | A December recap video customers actually watch | /video-editing-chennai/ |
-| 216 | idea | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
-| 217 | idea | product-demo-video-tips | product demo video tips | Video | Showing how it works in under 90 seconds | /corporate-video-editing-chennai/ |
-| 218 | idea | training-video-editing | employee training video editing | Video | Screen recordings and talks turned into videos staff finish | /corporate-video-editing-chennai/ |
-| 219 | idea | webinar-to-clips | turn webinar into short clips | Video | Getting ten useful clips out of one recorded session | /reels-shorts-editing-chennai/, /youtube-video-editing-chennai/ |
-| 220 | idea | wedding-reel-editing | wedding reel editing style | Video | The 60-second wedding reel couples share first | /wedding-video-editing-chennai/ |
-| 221 | idea | vertical-vs-horizontal-shooting | shoot vertical or horizontal video for both | Video | Framing once so one shoot works for YouTube and Reels | /video-editing-chennai/ |
-| 222 | idea | regional-language-video-captions | Tamil captions for videos | Video | Tamil and bilingual captions that reach more local viewers | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
-| 223 | idea | video-editor-trial-task | paid test edit video editor | Video | Why a small paid test edit beats a free sample | /video-editing-chennai/, /freelancer-vs-agency-chennai/ |
+| 213 | queued 2026-12-03 | video-editing-cost-india-2027 | video editing cost India 2027 | Video | Reels, YouTube, corporate and wedding rates side by side | /video-editing-charges-chennai/, /pricing/ |
+| 214 | queued 2026-12-05 | reels-batch-editing-monthly | monthly reels editing package what's included | Video | How many reels a month, and what a fair package covers | /reels-shorts-editing-chennai/, /pricing/ |
+| 215 | queued 2026-12-08 | year-in-review-video | year in review video for business | Video | A December recap video customers actually watch | /video-editing-chennai/ |
+| 216 | queued 2026-12-13 | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
+| 217 | queued 2026-12-09 | product-demo-video-tips | product demo video tips | Video | Showing how it works in under 90 seconds | /corporate-video-editing-chennai/ |
+| 218 | queued 2026-12-16 | training-video-editing | employee training video editing | Video | Screen recordings and talks turned into videos staff finish | /corporate-video-editing-chennai/ |
+| 219 | queued 2026-12-10 | webinar-to-clips | turn webinar into short clips | Video | Getting ten useful clips out of one recorded session | /reels-shorts-editing-chennai/, /youtube-video-editing-chennai/ |
+| 220 | queued 2026-12-11 | wedding-reel-editing | wedding reel editing style | Video | The 60-second wedding reel couples share first | /wedding-video-editing-chennai/ |
+| 221 | queued 2026-12-12 | vertical-vs-horizontal-shooting | shoot vertical or horizontal video for both | Video | Framing once so one shoot works for YouTube and Reels | /video-editing-chennai/ |
+| 222 | queued 2026-12-14 | regional-language-video-captions | Tamil captions for videos | Video | Tamil and bilingual captions that reach more local viewers | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
+| 223 | queued 2026-12-15 | video-editor-trial-task | paid test edit video editor | Video | Why a small paid test edit beats a free sample | /video-editing-chennai/, /freelancer-vs-agency-chennai/ |
+
+## December 2026 – January 2027 — queued (owner, 2026-12-02: video editing + design + performance marketing, three posts a day)
+
+Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (Ads), three posts a day for 3 Dec 2026 – 31 Jan 2027, one of each per day. Web rows 194–208 and 212 stay as ideas for later. Ads posts use the new "Ads" blog category and link to /performance-marketer-chennai/. Video rows 209–223 above are reused. Header and mid photos are added by the daily publish run (step 2b) as each post goes live.
+
+| # | Status | Slug | Target keyword | Category | Angle | Links to |
+|---|---|---|---|---|---|---|
+| 224 | queued 2026-12-03 | brand-guidelines-document | brand guidelines document small business | Design | A short brand guide your team and printers will actually use | /graphic-design-chennai/, /logo-design-chennai/ |
+| 225 | queued 2026-12-03 | meta-ads-cost-india | Meta ads cost India | Ads | What Facebook and Instagram ads really cost per lead | /performance-marketer-chennai/, /pricing/ |
+| 226 | queued 2026-12-04 | new-year-greeting-card-design | New Year greeting card design for clients | Design | Printed and digital greetings that do not look like templates | /social-media-creatives-chennai/, /poster-flyer-design-chennai/ |
+| 227 | queued 2026-12-04 | google-ads-cost-chennai | Google ads cost per click Chennai | Ads | Click prices, budgets and what decides them | /performance-marketer-chennai/, /pricing/ |
+| 228 | queued 2026-12-05 | bilingual-logo-design | Tamil English bilingual logo | Design | Logos that work in two scripts without looking crowded | /logo-design-chennai/ |
+| 229 | queued 2026-12-05 | meta-vs-google-ads | Meta ads vs Google ads | Ads | Creating demand or catching it: which to start with | /performance-marketer-chennai/ |
+| 230 | queued 2026-12-06 | email-signature-design | email signature design | Design | A clean signature that works in every inbox | /graphic-design-chennai/ |
+| 231 | queued 2026-12-06 | ad-budget-small-business | how much to spend on ads small business | Ads | Working out a monthly ad budget from your numbers | /performance-marketer-chennai/, /pricing/ |
+| 232 | queued 2026-12-07 | colour-codes-cmyk-rgb-pantone | CMYK RGB HEX Pantone explained | Design | Which colour code goes where, and why colours shift | /graphic-design-chennai/ |
+| 233 | queued 2026-12-07 | conversion-tracking-basics | conversion tracking pixel setup | Ads | Why ads without tracking waste money | /performance-marketer-chennai/ |
+| 234 | queued 2026-12-08 | sweets-box-design | sweet box design | Print | Sweet boxes for Pongal and weddings that people keep | /packaging-design-chennai/ |
+| 235 | queued 2026-12-08 | click-to-whatsapp-ads | click to WhatsApp ads | Ads | Ads that start a chat, and how to handle the replies | /performance-marketer-chennai/ |
+| 236 | queued 2026-12-09 | presentation-template-design | PowerPoint template design for company | Design | A slide template your team can use without breaking it | /graphic-design-chennai/ |
+| 237 | queued 2026-12-09 | meta-lead-form-quality | Facebook lead ads junk leads | Ads | Fixing fake and low-quality leads from lead forms | /performance-marketer-chennai/ |
+| 238 | queued 2026-12-10 | corporate-gift-hamper-design | corporate gift hamper design | Print | Branded hampers that do not look like promotional junk | /packaging-design-chennai/, /graphic-design-chennai/ |
+| 239 | queued 2026-12-10 | ads-agency-vs-freelancer | ads agency vs freelancer | Ads | Who runs your ads day to day, and why it matters | /performance-marketer-chennai/, /freelancer-vs-agency-chennai/ |
+| 240 | queued 2026-12-11 | favicon-app-icon-logo | favicon and app icon from logo | Design | Making your logo work at 16 pixels | /logo-design-chennai/ |
+| 241 | queued 2026-12-11 | ad-account-ownership | who owns the ad account | Ads | Keep ad accounts, pixels and pages in your name | /performance-marketer-chennai/ |
+| 242 | queued 2026-12-12 | newsletter-email-design | email newsletter design | Design | Newsletters people open and read on their phone | /graphic-design-chennai/ |
+| 243 | queued 2026-12-12 | chatgpt-ads-india | ChatGPT ads India | Ads | Ads inside ChatGPT: what they are and who should test them | /performance-marketer-chennai/ |
+| 244 | queued 2026-12-13 | hoarding-billboard-design | hoarding design tips | Print | Billboards read in three seconds from a moving vehicle | /poster-flyer-design-chennai/ |
+| 245 | queued 2026-12-13 | google-ads-negative-keywords | Google ads negative keywords | Ads | Stopping junk clicks before they eat the budget | /performance-marketer-chennai/ |
+| 246 | queued 2026-12-14 | newspaper-ad-design | newspaper ad design | Print | Print ads that work in a crowded page | /poster-flyer-design-chennai/ |
+| 247 | queued 2026-12-14 | performance-max-explained | Performance Max explained | Ads | What PMax does, and when to keep Search separate | /performance-marketer-chennai/ |
+| 248 | queued 2026-12-15 | brand-naming-tips | how to name your business | Design | Names that are easy to say, spell and search | /logo-design-chennai/, /graphic-design-chennai/ |
+| 249 | queued 2026-12-15 | linkedin-ads-worth-it | are LinkedIn ads worth it India | Ads | When expensive clicks are still worth paying for | /performance-marketer-chennai/ |
+| 250 | queued 2026-12-16 | tagline-writing | how to write a business tagline | Design | A short line that says what you do | /logo-design-chennai/ |
+| 251 | queued 2026-12-16 | ad-creative-testing | how many ad creatives to test | Ads | Testing creatives without spreading the budget too thin | /performance-marketer-chennai/, /blog/ad-creative-design-tips/ |
+| 252 | queued 2026-12-17 | premiere-vs-davinci-resolve | Premiere Pro vs DaVinci Resolve for business videos | Video | Which editor I use for what, and whether you need either | /video-editing-chennai/ |
+| 253 | queued 2026-12-17 | icon-set-design | custom icon design for website and brand | Design | Consistent icons instead of a mixed bag | /graphic-design-chennai/, /ui-ux-design-chennai/ |
+| 254 | queued 2026-12-17 | retargeting-ads-basics | retargeting ads small business | Ads | Reaching people who visited but did not enquire | /performance-marketer-chennai/ |
+| 255 | queued 2026-12-18 | capcut-for-business-videos | CapCut for business videos | Video | When CapCut is enough and when to hand over to an editor | /reels-shorts-editing-chennai/, /video-editing-chennai/ |
+| 256 | queued 2026-12-18 | illustration-vs-photos | illustration vs photos for branding | Design | When drawn images beat photos and when they do not | /graphic-design-chennai/ |
+| 257 | queued 2026-12-18 | ad-landing-page-checklist | landing page for ads checklist | Ads | What the page after the click needs | /performance-marketer-chennai/, /web-design-chennai/ |
+| 258 | queued 2026-12-19 | behind-the-scenes-videos | behind the scenes video ideas business | Video | Showing the work behind the product without a big shoot | /reels-shorts-editing-chennai/ |
+| 259 | queued 2026-12-19 | mascot-design | mascot design for brand | Design | A character people remember, and the costs to plan for | /logo-design-chennai/, /graphic-design-chennai/ |
+| 260 | queued 2026-12-19 | cost-per-lead-benchmarks | good cost per lead India | Ads | Judging a cost per lead against what a customer is worth | /performance-marketer-chennai/ |
+| 261 | queued 2026-12-20 | founder-story-video | founder story video | Video | A founder video that sounds like a person, not a press release | /corporate-video-editing-chennai/ |
+| 262 | queued 2026-12-20 | cosmetic-label-design | cosmetic label design | Print | Skincare and beauty labels that look premium and stay legal | /packaging-design-chennai/ |
+| 263 | queued 2026-12-20 | boost-post-vs-ads-manager | boost post vs Ads Manager | Ads | Why the Boost button is usually the expensive choice | /performance-marketer-chennai/ |
+| 264 | queued 2026-12-21 | royalty-free-music-sources | royalty free music for YouTube business videos | Video | Where safe music comes from and what licences actually allow | /youtube-video-editing-chennai/, /video-editing-chennai/ |
+| 265 | queued 2026-12-21 | tea-coffee-packaging-design | tea and coffee packaging design | Print | Packs that show freshness, origin and taste | /packaging-design-chennai/ |
+| 266 | queued 2026-12-21 | google-call-ads | Google call ads | Ads | Ads that make the phone ring, and how to track calls | /performance-marketer-chennai/ |
+| 267 | queued 2026-12-22 | kinetic-typography-videos | kinetic typography video | Video | Moving text videos for brands with no footage | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
+| 268 | queued 2026-12-22 | bakery-branding | bakery branding ideas | Design | Logo, boxes and menu boards for a bakery | /logo-design-chennai/, /packaging-design-chennai/ |
+| 269 | queued 2026-12-22 | local-radius-targeting | local ads radius targeting | Ads | Advertising to people who can actually visit | /performance-marketer-chennai/ |
+| 270 | queued 2026-12-23 | sound-effects-in-videos | sound effects in video editing | Video | Whooshes, pops and room tone: sound that holds attention | /video-editing-chennai/ |
+| 271 | queued 2026-12-23 | jewellery-branding | jewellery shop branding | Design | Branding that signals trust and craft | /logo-design-chennai/, /graphic-design-chennai/ |
+| 272 | queued 2026-12-23 | meta-learning-phase | Meta ads learning phase | Ads | Why results swing in week one, and when to change things | /performance-marketer-chennai/ |
+| 273 | queued 2026-12-24 | recruitment-video | recruitment video for company | Video | A hiring video that shows real teams and real work | /corporate-video-editing-chennai/ |
+| 274 | queued 2026-12-24 | textile-shop-branding | textile shop branding | Design | Saree and clothing stores: bags, boards and tags | /logo-design-chennai/, /graphic-design-chennai/ |
+| 275 | queued 2026-12-24 | ad-fatigue-frequency | ad fatigue frequency | Ads | When people are tired of your ad, and what to do | /performance-marketer-chennai/ |
+| 276 | queued 2026-12-25 | green-screen-editing | green screen video editing tips | Video | Lighting and shooting so the key looks clean | /video-editing-chennai/, /youtube-video-editing-chennai/ |
+| 277 | queued 2026-12-25 | gym-branding | gym branding and logo | Design | Gym identity that works on walls, T-shirts and Instagram | /logo-design-chennai/, /t-shirt-design-chennai/ |
+| 278 | queued 2026-12-25 | google-ads-quality-score | Google ads Quality Score | Ads | Paying less per click by being more relevant | /performance-marketer-chennai/ |
+| 279 | queued 2026-12-26 | online-course-video-editing | online course video editing | Video | Lessons students finish: length, slides and screen work | /youtube-video-editing-chennai/, /corporate-video-editing-chennai/ |
+| 280 | queued 2026-12-26 | event-branding-kit | event branding kit | Design | One look for invites, standees, badges and screens | /graphic-design-chennai/, /poster-flyer-design-chennai/ |
+| 281 | queued 2026-12-26 | youtube-ads-small-business | YouTube ads for small business | Ads | Video ads that skip-happy viewers still watch | /performance-marketer-chennai/, /video-editing-chennai/ |
+| 282 | queued 2026-12-27 | youtube-intro-outro | YouTube intro and outro | Video | Short intros, useful outros and why long ones lose viewers | /youtube-video-editing-chennai/ |
+| 283 | queued 2026-12-27 | id-card-lanyard-design | ID card design for company | Print | ID cards and lanyards that are readable and secure | /business-card-design-chennai/, /graphic-design-chennai/ |
+| 284 | queued 2026-12-27 | instagram-reels-ads | Instagram Reels ads | Ads | Ads that look like reels, not like ads | /performance-marketer-chennai/, /reels-shorts-editing-chennai/ |
+| 285 | queued 2026-12-28 | video-pacing-editing | video pacing editing | Video | Why some videos feel slow and how cuts fix it | /video-editing-chennai/ |
+| 286 | queued 2026-12-28 | table-tent-design | table tent design for restaurants | Print | Small table cards that sell specials and get reviews | /poster-flyer-design-chennai/ |
+| 287 | queued 2026-12-28 | why-ads-stopped-working | why my ads stopped working | Ads | Diagnosing a sudden drop in results | /performance-marketer-chennai/ |
+| 288 | queued 2026-12-29 | storyboard-for-reels | storyboard for reels | Video | A one-page plan that makes the shoot and the edit faster | /reels-shorts-editing-chennai/ |
+| 289 | queued 2026-12-29 | office-wall-graphics | office wall graphics | Print | Wall branding that makes an office feel like yours | /graphic-design-chennai/ |
+| 290 | queued 2026-12-29 | ads-first-90-days | what to expect first 3 months of ads | Ads | The first 90 days of a new ad account, week by week | /performance-marketer-chennai/ |
+| 291 | queued 2026-12-30 | video-publish-checklist | video checklist before publishing | Video | Twelve checks before a video goes live | /video-editing-chennai/, /youtube-video-editing-chennai/ |
+| 292 | queued 2026-12-30 | wayfinding-signage | wayfinding signage design | Print | Signs that stop visitors getting lost in your building | /graphic-design-chennai/ |
+| 293 | queued 2026-12-30 | annual-ads-plan-2027 | advertising plan 2027 small business | Ads | Planning a year of campaigns around your seasons | /performance-marketer-chennai/ |
+| 294 | queued 2026-12-31 | fashion-reels-editing | fashion reels editing | Video | Reels for boutiques and clothing brands that show fit and fabric | /reels-shorts-editing-chennai/ |
+| 295 | queued 2026-12-31 | book-cover-design | book cover design India | Design | Covers that work as a thumbnail and on a shelf | /graphic-design-chennai/ |
+| 296 | queued 2026-12-31 | pongal-sale-ads-planning | Pongal sale ads | Ads | Planning festival sale ads before costs rise | /performance-marketer-chennai/ |
+| 297 | queued 2027-01-01 | youtube-titles-descriptions | YouTube title and description SEO | Video | Titles, descriptions and tags that help videos get found | /youtube-video-editing-chennai/ |
+| 298 | queued 2027-01-01 | ebook-lead-magnet-design | ebook lead magnet design | Design | A free guide people download and actually read | /graphic-design-chennai/, /performance-marketer-chennai/ |
+| 299 | queued 2027-01-01 | real-estate-lead-ads | real estate lead generation ads | Ads | Property ads that bring site visits, not just forms | /performance-marketer-chennai/ |
+| 300 | queued 2027-01-02 | batch-shooting-day | batch shooting content day | Video | Filming a month of reels in one day | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
+| 301 | queued 2027-01-02 | linkedin-carousel-design | LinkedIn carousel design | Design | Document posts that get read to the last slide | /social-media-creatives-chennai/ |
+| 302 | queued 2027-01-02 | clinic-google-ads | Google ads for clinics and doctors | Ads | Patient-search ads that respect medical ad rules | /performance-marketer-chennai/ |
+| 303 | queued 2027-01-03 | gym-fitness-reels | gym reels ideas | Video | Reels for gyms and trainers that bring walk-ins | /reels-shorts-editing-chennai/ |
+| 304 | queued 2027-01-03 | annual-report-design | annual report design | Print | Annual and CSR reports people can follow | /brochure-design-chennai/ |
+| 305 | queued 2027-01-03 | coaching-admission-ads | coaching centre admission ads | Ads | Planning ads around admission season | /performance-marketer-chennai/ |
+| 306 | queued 2027-01-04 | interior-design-reels | interior design reels | Video | Before-and-after and walkthrough reels for interior designers | /reels-shorts-editing-chennai/, /video-editing-chennai/ |
+| 307 | queued 2027-01-04 | logo-trademark-search-india | trademark search before logo design India | Design | Checking a name and logo before you invest in them | /logo-design-chennai/, /logo-design-cost-chennai/ |
+| 308 | queued 2027-01-04 | restaurant-meta-ads | restaurant Facebook Instagram ads | Ads | Local ads that fill tables and orders | /performance-marketer-chennai/ |
+| 309 | queued 2027-01-05 | jewellery-videos | jewellery video editing | Video | Sparkle, scale and trust in jewellery reels | /reels-shorts-editing-chennai/ |
+| 310 | queued 2027-01-05 | ai-design-tools-business | AI design tools for small business | Design | What AI design tools do well, and where a designer still helps | /graphic-design-chennai/ |
+| 311 | queued 2027-01-05 | ecommerce-roas-explained | ROAS explained ecommerce | Ads | Return on ad spend, margins and break-even | /performance-marketer-chennai/ |
+| 312 | queued 2027-01-06 | 4k-vs-1080p-video | 4K vs 1080p for social media video | Video | When 4K helps and when it only fills your phone | /video-editing-chennai/ |
+| 313 | queued 2027-01-06 | ai-images-commercial-use | can I use AI generated images commercially | Design | Rights, risks and where AI images are safe to use | /graphic-design-chennai/ |
+| 314 | queued 2027-01-06 | advantage-plus-campaigns | Advantage+ campaigns explained | Ads | Meta's automated campaigns: when to trust them | /performance-marketer-chennai/ |
+| 315 | queued 2027-01-07 | frame-rate-explained | 24 vs 30 vs 60 fps video | Video | Frame rates in plain words, and which to pick | /video-editing-chennai/ |
+| 316 | queued 2027-01-07 | brand-photography-shot-list | brand photography shot list | Design | The photos to plan so design has something to work with | /graphic-design-chennai/, /social-media-creatives-chennai/ |
+| 317 | queued 2027-01-07 | google-shopping-ads-india | Google Shopping ads India | Ads | Product ads, Merchant Center and feed basics | /performance-marketer-chennai/, /ecommerce-website-design-chennai/ |
+| 318 | queued 2027-01-08 | slow-motion-editing | slow motion video editing | Video | Shooting and editing slow motion that looks smooth | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
+| 319 | queued 2027-01-08 | eco-friendly-packaging-design | eco friendly packaging design India | Print | Greener packs without greenwashing | /packaging-design-chennai/ |
+| 320 | queued 2027-01-08 | ga4-key-events-for-ads | GA4 key events for ads | Ads | Marking the actions that matter so ads optimise for them | /performance-marketer-chennai/, /blog/google-analytics-small-business/ |
+| 321 | queued 2027-01-09 | video-transitions-when-to-use | video transitions when to use | Video | Why most transitions should be plain cuts | /video-editing-chennai/ |
+| 322 | queued 2027-01-09 | clothing-hang-tag-design | clothing hang tag design | Print | Tags and labels for clothing brands | /packaging-design-chennai/, /t-shirt-design-chennai/ |
+| 323 | queued 2027-01-09 | utm-tags-explained | UTM tags explained | Ads | Knowing which ad or post brought the lead | /performance-marketer-chennai/ |
+| 324 | queued 2027-01-10 | pongal-reels-ideas | Pongal reels ideas for business | Video | Festival reels that feel local and still sell | /reels-shorts-editing-chennai/ |
+| 325 | queued 2027-01-10 | carry-bag-design | carry bag design for shop | Print | Shopping bags that act as walking adverts | /packaging-design-chennai/ |
+| 326 | queued 2027-01-10 | ad-report-metrics | how to read an ads report | Ads | The five numbers to check in a weekly report | /performance-marketer-chennai/ |
+| 327 | queued 2027-01-11 | multicam-editing-explained | multicam video editing | Video | Two or three cameras: what it adds and what it costs | /video-editing-chennai/, /video-editing-charges-chennai/ |
+| 328 | queued 2027-01-11 | hiring-poster-design | we are hiring poster design | Design | Job posts that attract the right applicants | /social-media-creatives-chennai/, /poster-flyer-design-chennai/ |
+| 329 | queued 2027-01-11 | meta-ad-account-restricted | Meta ad account restricted | Ads | What to do when ads are rejected or the account is limited | /performance-marketer-chennai/ |
+| 330 | queued 2027-01-12 | software-tutorial-video | software tutorial video editing | Video | Screen recordings that customers can follow | /corporate-video-editing-chennai/, /youtube-video-editing-chennai/ |
+| 331 | queued 2027-01-12 | testimonial-graphics | testimonial post design | Design | Turning reviews into posts people believe | /social-media-creatives-chennai/ |
+| 332 | queued 2027-01-12 | special-ad-categories | Meta special ad categories housing employment | Ads | Targeting limits for property, jobs and credit ads | /performance-marketer-chennai/ |
+| 333 | queued 2027-01-13 | google-business-profile-videos | Google Business Profile video | Video | Short videos that make your listing more convincing | /video-editing-chennai/ |
+| 334 | queued 2027-01-13 | before-after-graphics | before and after post design | Design | Fair, convincing comparison images | /social-media-creatives-chennai/ |
+| 335 | queued 2027-01-13 | ad-copy-that-converts | ad copy that converts | Ads | Headlines and text that bring the right people | /performance-marketer-chennai/ |
+| 336 | queued 2027-01-14 | whatsapp-video-quality | WhatsApp video quality compressed | Video | Why videos look blurry on WhatsApp and how to send them sharp | /video-editing-chennai/ |
+| 337 | queued 2027-01-14 | story-highlight-covers | Instagram highlight covers design | Design | Highlight covers that work as a menu | /social-media-creatives-chennai/ |
+| 338 | queued 2027-01-14 | video-ads-vs-image-ads | video ads vs image ads | Ads | Which format to run, and when | /performance-marketer-chennai/, /reels-shorts-editing-chennai/ |
+| 339 | queued 2027-01-15 | vlog-editing | vlog editing tips | Video | Turning hours of vlog footage into a watchable story | /youtube-video-editing-chennai/ |
+| 340 | queued 2027-01-15 | google-business-profile-photos | Google Business Profile photos and cover | Design | Listing images that bring calls | /social-media-creatives-chennai/, /graphic-design-chennai/ |
+| 341 | queued 2027-01-15 | lead-follow-up-speed | lead follow up speed | Ads | Why calling back in five minutes beats cheaper leads | /performance-marketer-chennai/ |
+| 342 | queued 2027-01-16 | travel-video-editing | travel video editing | Video | Travel films for hotels, tours and creators | /video-editing-chennai/, /youtube-video-editing-chennai/ |
+| 343 | queued 2027-01-16 | price-list-design | price list design | Design | Rate cards customers understand without asking | /poster-flyer-design-chennai/, /social-media-creatives-chennai/ |
+| 344 | queued 2027-01-16 | lead-tracking-sheet-crm | lead tracking sheet CRM small business | Ads | A simple sheet that shows which leads became customers | /performance-marketer-chennai/ |
+| 345 | queued 2027-01-17 | music-video-editing | music video editing | Video | Cutting to the beat for independent artists | /video-editing-chennai/ |
+| 346 | queued 2027-01-17 | loyalty-card-design | loyalty card design | Print | Stamp cards and digital loyalty that bring people back | /business-card-design-chennai/ |
+| 347 | queued 2027-01-17 | offline-conversions | offline conversions Meta Google | Ads | Telling the ad platforms which leads actually paid | /performance-marketer-chennai/ |
+| 348 | queued 2027-01-18 | short-film-editing | short film editing | Video | What an editor does for a short film, and the workflow | /video-editing-chennai/ |
+| 349 | queued 2027-01-18 | gift-voucher-design | gift voucher design | Print | Vouchers that look worth giving | /poster-flyer-design-chennai/, /business-card-design-chennai/ |
+| 350 | queued 2027-01-18 | lookalike-audiences | lookalike audiences | Ads | Finding more people like your best customers | /performance-marketer-chennai/ |
+| 351 | queued 2027-01-19 | documentary-brand-video | documentary style brand video | Video | Real people and real work instead of a script | /corporate-video-editing-chennai/ |
+| 352 | queued 2027-01-19 | shop-window-graphics | shop window graphics | Print | Window vinyl that pulls people in without blocking the view | /poster-flyer-design-chennai/ |
+| 353 | queued 2027-01-19 | google-ads-location-settings | Google ads location targeting presence | Ads | The location setting that wastes budget on the wrong cities | /performance-marketer-chennai/ |
+| 354 | queued 2027-01-20 | ai-voiceover-vs-human | AI voiceover vs human voice | Video | Where AI voices work and where people notice | /video-editing-chennai/, /corporate-video-editing-chennai/ |
+| 355 | queued 2027-01-20 | republic-day-creatives | Republic Day social media posts for business | Design | Respectful national-day posts that follow the rules | /social-media-creatives-chennai/ |
+| 356 | queued 2027-01-20 | brand-keyword-bidding | should I bid on my brand name Google ads | Ads | Paying for your own name: when it makes sense | /performance-marketer-chennai/ |
+| 357 | queued 2027-01-21 | ai-avatar-videos | AI avatar video for business | Video | AI presenter videos: uses, limits and trust | /video-editing-chennai/ |
+| 358 | queued 2027-01-21 | logo-on-dark-backgrounds | logo on dark background version | Design | Reversed and single-colour logo versions you need | /logo-design-chennai/ |
+| 359 | queued 2027-01-21 | competitor-keywords-ads | bidding on competitor keywords | Ads | Showing up for competitors' names, and the rules | /performance-marketer-chennai/ |
+| 360 | queued 2027-01-22 | video-dubbing-multilingual | video dubbing Tamil Hindi | Video | Dubbing or subtitles for videos in more languages | /video-editing-chennai/ |
+| 361 | queued 2027-01-22 | animated-logo | animated logo for business | Design | A short logo animation for videos and reels | /logo-design-chennai/, /video-editing-chennai/ |
+| 362 | queued 2027-01-22 | linkedin-lead-gen-forms | LinkedIn lead gen forms | Ads | Pre-filled forms that bring B2B leads | /performance-marketer-chennai/ |
+| 363 | queued 2027-01-23 | unboxing-video-editing | unboxing video editing | Video | Unboxing videos that sell the product, not the box | /reels-shorts-editing-chennai/ |
+| 364 | queued 2027-01-23 | wedding-monogram-design | wedding monogram design | Design | Monograms for invites, decor and favours | /graphic-design-chennai/ |
+| 365 | queued 2027-01-23 | b2b-lead-generation-india | B2B lead generation India | Ads | Ads, content and follow-up for long sales cycles | /performance-marketer-chennai/ |
+| 366 | queued 2027-01-24 | before-after-reels | before and after reels | Video | Transformation reels for salons, clinics and renovators | /reels-shorts-editing-chennai/ |
+| 367 | queued 2027-01-24 | product-photo-editing-ecommerce | product photo editing for ecommerce | Design | Clean backgrounds and consistent product images | /graphic-design-chennai/, /ecommerce-website-design-chennai/ |
+| 368 | queued 2027-01-24 | ad-spend-gst-invoices | GST on Facebook and Google ads India | Ads | Invoices, GST numbers and keeping ad spend tidy for accounts | /performance-marketer-chennai/, /pricing/ |
+| 369 | queued 2027-01-25 | video-editor-portfolio-check | how to check a video editor portfolio | Video | What to look for in an editor's samples | /video-editing-chennai/, /freelancer-vs-agency-chennai/ |
+| 370 | queued 2027-01-25 | colour-psychology-myths | colour psychology in branding | Design | What colour really does, and the myths to ignore | /graphic-design-chennai/ |
+| 371 | queued 2027-01-25 | minimum-test-budget | minimum budget to test ads | Ads | How small a first test can be and still teach you something | /performance-marketer-chennai/, /pricing/ |
+| 372 | queued 2027-01-26 | video-review-tools | video review feedback tools | Video | Timestamped feedback without endless WhatsApp voice notes | /video-editing-chennai/ |
+| 373 | queued 2027-01-26 | typography-hierarchy | typography hierarchy in design | Design | Making people read the right thing first | /graphic-design-chennai/, /poster-flyer-design-chennai/ |
+| 374 | queued 2027-01-26 | cost-per-result-vs-roas | cost per lead vs ROAS | Ads | Which number to judge your ads on | /performance-marketer-chennai/ |
+| 375 | queued 2027-01-27 | brand-film-vs-ad | brand film vs ad | Video | Brand films and ads have different jobs | /corporate-video-editing-chennai/ |
+| 376 | queued 2027-01-27 | consistent-social-feed | consistent Instagram feed design | Design | A recognisable feed without a rigid grid | /social-media-creatives-chennai/ |
+| 377 | queued 2027-01-27 | google-display-ads-worth-it | Google display ads worth it | Ads | Banner ads across websites: where they help | /performance-marketer-chennai/ |
+| 378 | queued 2027-01-28 | wedding-functions-video-edits | haldi mehendi sangeet video edits | Video | Separate edits for every wedding function | /wedding-video-editing-chennai/ |
+| 379 | queued 2027-01-28 | food-delivery-menu-photos | food delivery app menu images | Design | Dish photos and banners for delivery listings | /social-media-creatives-chennai/, /graphic-design-chennai/ |
+| 380 | queued 2027-01-28 | meta-ads-placements | Meta ads placements | Ads | Feed, Stories, Reels and the rest: where your ad shows | /performance-marketer-chennai/ |
+| 381 | queued 2027-01-29 | meta-video-ad-editing | editing video ads for Facebook and Instagram | Video | One shoot, cut for every placement | /reels-shorts-editing-chennai/, /performance-marketer-chennai/ |
+| 382 | queued 2027-01-29 | accessible-design-contrast | accessible design colour contrast | Design | Text everyone can read on posters, posts and screens | /graphic-design-chennai/ |
+| 383 | queued 2027-01-29 | ad-scheduling-dayparting | ad scheduling dayparting | Ads | Running ads at the hours you can answer | /performance-marketer-chennai/ |
+| 384 | queued 2027-01-30 | reel-series-planning | reel series ideas | Video | Running a weekly reel series people come back for | /reels-shorts-editing-chennai/ |
+| 385 | queued 2027-01-30 | packaging-quick-commerce | packaging design for quick commerce apps | Print | Packs that still read as a small thumbnail | /packaging-design-chennai/ |
+| 386 | queued 2027-01-30 | ab-testing-ads | A/B testing ads | Ads | Testing one change at a time so you learn something | /performance-marketer-chennai/ |
+| 387 | queued 2027-01-31 | how-i-edit-a-reel | how a reel is edited step by step | Video | What happens between your footage and the final reel | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
+| 388 | queued 2027-01-31 | design-trends-2027 | graphic design trends 2027 small business | Design | Which trends are worth using and which will date fast | /graphic-design-chennai/ |
+| 389 | queued 2027-01-31 | creator-partnership-ads | partnership ads creators Meta | Ads | Running ads through creators' handles | /performance-marketer-chennai/ |
 
 ## Publishing checklist (per post)
 1. Create `Portfolio redesign and SEO structure/blog/<slug>.html` using an existing post as the template (same header/footer/CTA, BlogPosting + BreadcrumbList JSON-LD, canonical `https://kavinarulraj.com/blog/<slug>/`, datePublished = today).

@@ -205,7 +205,7 @@ ${FOOTER}`;
   for (const [href] of d.related) if (!pageExists(href, d.date, queue)) errs.push("missing related " + href);
   const inner = (body.match(/href="(\/[^"]*)"/g) || []).map((m) => m.slice(6, -1));
   for (const href of inner) if (href !== "/" && !pageExists(href, d.date, queue)) errs.push("missing link " + href);
-  if (!["Design", "Print", "Web", "Video", "Business"].includes(d.cat)) errs.push("bad cat");
+  if (!["Design", "Print", "Web", "Video", "Business", "Ads"].includes(d.cat)) errs.push("bad cat");
   if (/REFERRALCODE/.test(body) && !/rel="sponsored/.test(body)) errs.push("referral without rel=sponsored");
   JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   // header photo: a missing one is only a warning, so the post still publishes with the default share image
