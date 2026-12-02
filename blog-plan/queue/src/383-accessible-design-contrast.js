@@ -38,6 +38,8 @@ module.exports = {
       p: ["Clear, readable design benefits all customers, not just those with specific needs. A poster readable from further away reaches more people; a post readable in sunlight gets more attention; a website that works for screen readers often works better for search engines too. Accessible design is simply better design for business."] },
     { h: "Print and signage",
       p: ["Accessibility matters in print too. Signboards, menus, price lists and forms should use large, high-contrast text, simple fonts and clear layouts. Glossy finishes can create glare under lights, so matt finishes often read better. For signage, test readability from the actual viewing distance and in the lighting where it will be placed."] },
+    { h: "Forms and buttons",
+      p: ["Online forms, booking pages and buttons should be easy to use for everyone: clear labels above fields, large tap targets on phones, visible focus states and error messages that explain what to fix. Buttons need strong contrast and plain wording like \"Book appointment\". These small details reduce drop-offs and help customers complete enquiries."] },
   ],
   callout: {
     h: "If people cannot read it, it does not work",
