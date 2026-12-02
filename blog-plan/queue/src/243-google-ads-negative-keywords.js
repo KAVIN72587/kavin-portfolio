@@ -51,7 +51,7 @@ module.exports = {
       ],
       paras: ["Performance Max campaigns handle negatives differently from Search campaigns, so check current options in your account.", "Pair negatives with tight location targeting and ad schedules. Together, they make sure your budget goes to people who can actually become customers, in places you serve, at times you can answer."] },
     { h: "What I do in the first month",
-      paras: ["In a new account, I review search terms every few days for the first month, adding negatives as junk searches appear. I build shared lists for jobs, education, free and DIY searches, and locations outside the service area. In accounts I take over, this cleanup alone often frees a noticeable share of the budget, which can then go to the keywords that actually bring enquiries.", "Each weekly report to the client includes the negatives added and why, so they can see where money was being wasted."] },
+      paras: ["In a new account, I review search terms every few days for the first month, adding negatives as junk searches appear. I build shared lists for jobs, education, free and DIY searches, and locations outside the service area. In an account that has run without negatives, this cleanup alone can free a noticeable share of the budget, which can then go to the keywords that actually bring enquiries.", "Each weekly report to the client includes the negatives added and why, so they can see where money was being wasted."] },
   ],
   faq: [
     ["What are negative keywords in Google Ads?", "Words or phrases that stop your ads showing when they appear in a search, so you do not pay for irrelevant clicks."],

@@ -1735,7 +1735,7 @@
     "cardTitle": "The wedding reel couples share first",
     "card": "Before the full film, everyone wants the reel. How a 60-second wedding reel is chosen, cut and delivered fast.",
     "minutes": 5,
-    "words": 921
+    "words": 920
   },
   {
     "row": 240,
@@ -1757,7 +1757,7 @@
     "cardTitle": "Is your ad account actually yours?",
     "card": "Many businesses discover their ads ran from the agency's account only when they try to leave. How to make sure you own everything.",
     "minutes": 5,
-    "words": 983
+    "words": 974
   },
   {
     "row": 221,
@@ -1834,7 +1834,7 @@
     "cardTitle": "Stop paying for junk Google clicks",
     "card": "Your ad shows for \"jobs\", \"free\" and \"course\" searches, and you pay for every click. How negative keywords fix that.",
     "minutes": 5,
-    "words": 942
+    "words": 945
   },
   {
     "row": 222,
@@ -1980,6 +1980,50 @@
     "words": 928
   },
   {
+    "row": 255,
+    "date": "2026-12-18",
+    "slug": "capcut-for-business-videos",
+    "cat": "Video",
+    "title": "CapCut for Business Videos: When It's Enough, When It's Not",
+    "cardTitle": "Is CapCut enough for your business videos?",
+    "card": "Quick, free and on your phone. Where CapCut works for business reels, and where a professional edit makes the difference.",
+    "minutes": 5,
+    "words": 960
+  },
+  {
+    "row": 256,
+    "date": "2026-12-18",
+    "slug": "illustration-vs-photos",
+    "cat": "Design",
+    "title": "Illustration or Photos for Your Brand? When Each Works Best",
+    "cardTitle": "Illustration or photos for your brand?",
+    "card": "Drawn images can explain and charm; real photos build trust. How to choose, and how to use both without a messy look.",
+    "minutes": 5,
+    "words": 966
+  },
+  {
+    "row": 257,
+    "date": "2026-12-18",
+    "slug": "ad-landing-page-checklist",
+    "cat": "Ads",
+    "title": "Landing Page Checklist for Ads: What the Page Needs",
+    "cardTitle": "What the page after the ad click needs",
+    "card": "You paid for the click. The page decides whether it becomes a lead. A checklist for landing pages that convert ad traffic.",
+    "minutes": 5,
+    "words": 949
+  },
+  {
+    "row": 258,
+    "date": "2026-12-19",
+    "slug": "behind-the-scenes-videos",
+    "cat": "Video",
+    "title": "Behind-the-Scenes Videos: Show the Work Behind the Product",
+    "cardTitle": "Behind-the-scenes videos people love",
+    "card": "Customers are curious about how things are made. How to film your process on a phone and turn it into reels that build trust.",
+    "minutes": 5,
+    "words": 921
+  },
+  {
     "row": 26,
     "date": "2026-10-26",
     "slug": "product-video-for-ads",
@@ -1989,6 +2033,28 @@
     "card": "Hook in two seconds, product on screen early, captions for silent viewing, and several cuts to test against each other.",
     "minutes": 5,
     "words": 919
+  },
+  {
+    "row": 259,
+    "date": "2026-12-19",
+    "slug": "mascot-design",
+    "cat": "Design",
+    "title": "Mascot Design for Brands: A Character People Remember",
+    "cardTitle": "A brand mascot people remember",
+    "card": "A good character makes a brand friendly and memorable. When a mascot is worth it, and how to design one that lasts.",
+    "minutes": 5,
+    "words": 924
+  },
+  {
+    "row": 260,
+    "date": "2026-12-19",
+    "slug": "cost-per-lead-benchmarks",
+    "cat": "Ads",
+    "title": "What's a Good Cost per Lead in India? Judge It Properly",
+    "cardTitle": "What's a good cost per lead?",
+    "card": "₹200 a lead can be wonderful or terrible. How to judge your cost per lead against what customers are actually worth.",
+    "minutes": 5,
+    "words": 959
   },
   {
     "row": 27,

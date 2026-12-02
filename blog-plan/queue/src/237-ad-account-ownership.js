@@ -10,7 +10,7 @@ module.exports = {
   cardTitle: "Is your ad account actually yours?",
   card: "Many businesses discover their ads ran from the agency's account only when they try to leave. How to make sure you own everything.",
   h1: ["Is your ad account", "actually yours?"],
-  lede: "A clinic owner came to me after two years of Google Ads with an agency. When they decided to leave, they found the ads had been running from the agency's own account. Two years of data, conversion history, audiences and campaigns stayed with the agency. They had to start from zero. It happens more often than you would think, and it is completely avoidable if you set up ownership correctly from day one.",
+  lede: "Imagine running Google Ads with an agency for two years, then deciding to leave and discovering the ads ran from the agency's own account. Two years of data, conversion history, audiences and campaigns stay with the agency, and you start from zero. It happens more often than you would think, and it is completely avoidable if you set up ownership correctly from day one.",
   intro: [
     "Here is what you should own, how to give an agency or freelancer access safely, and how to check whether your current setup is in your name.",
   ],
