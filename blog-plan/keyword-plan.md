@@ -259,7 +259,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 210 | queued 2026-12-06 | faceless-youtube-channel-editing | faceless YouTube channel video editing | Video | Voiceover, stock and motion: editing a faceless channel well | /youtube-video-editing-chennai/ |
 | 211 | queued 2026-12-05 | ugc-ad-video-editing | UGC ad video editing for brands | Video | Turning customer-style clips into ads that convert | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
 | 212 | idea | linkedin-native-video-business | LinkedIn native video for business India | Video | Short captioned videos that get comments, not just views | /corporate-video-editing-chennai/ |
-| 213 | queued 2026-12-02 | video-editing-cost-india-2027 | video editing cost India 2027 | Video | Reels, YouTube, corporate and wedding rates side by side | /video-editing-charges-chennai/, /pricing/ |
+| 213 | done 2026-12-02 | video-editing-cost-india-2027 | video editing cost India 2027 | Video | Reels, YouTube, corporate and wedding rates side by side | /video-editing-charges-chennai/, /pricing/ |
 | 214 | queued 2026-12-04 | reels-batch-editing-monthly | monthly reels editing package what's included | Video | How many reels a month, and what a fair package covers | /reels-shorts-editing-chennai/, /pricing/ |
 | 215 | queued 2026-12-07 | year-in-review-video | year in review video for business | Video | A December recap video customers actually watch | /video-editing-chennai/ |
 | 216 | queued 2026-12-12 | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
@@ -277,8 +277,8 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 
 | # | Status | Slug | Target keyword | Category | Angle | Links to |
 |---|---|---|---|---|---|---|
-| 224 | queued 2026-12-02 | brand-guidelines-document | brand guidelines document small business | Design | A short brand guide your team and printers will actually use | /graphic-design-chennai/, /logo-design-chennai/ |
-| 225 | queued 2026-12-02 | meta-ads-cost-india | Meta ads cost India | Ads | What Facebook and Instagram ads really cost per lead | /performance-marketer-chennai/, /pricing/ |
+| 224 | done 2026-12-02 | brand-guidelines-document | brand guidelines document small business | Design | A short brand guide your team and printers will actually use | /graphic-design-chennai/, /logo-design-chennai/ |
+| 225 | done 2026-12-02 | meta-ads-cost-india | Meta ads cost India | Ads | What Facebook and Instagram ads really cost per lead | /performance-marketer-chennai/, /pricing/ |
 | 226 | queued 2026-12-03 | new-year-greeting-card-design | New Year greeting card design for clients | Design | Printed and digital greetings that do not look like templates | /social-media-creatives-chennai/, /poster-flyer-design-chennai/ |
 | 227 | queued 2026-12-03 | google-ads-cost-chennai | Google ads cost per click Chennai | Ads | Click prices, budgets and what decides them | /performance-marketer-chennai/, /pricing/ |
 | 228 | queued 2026-12-04 | bilingual-logo-design | Tamil English bilingual logo | Design | Logos that work in two scripts without looking crowded | /logo-design-chennai/ |

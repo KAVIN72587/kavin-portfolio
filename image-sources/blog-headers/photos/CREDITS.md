@@ -204,6 +204,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | design-contract-checklist | Aaron Burden | https://unsplash.com/photos/1455390582262-044cdead277a |
 | ui-ux-designer-small-business | Paper Textures | https://unsplash.com/photos/1580934174026-8142803ebb5b |
 | carousel-post-design | Jakub Żerdzicki | https://unsplash.com/photos/1759296844873-e0c694c24284 |
+| brand-guidelines-document | Lavi Perchik | https://unsplash.com/photos/1550226812-76aa0c7635a7 |
+| meta-ads-cost-india | rupixen | https://unsplash.com/photos/1565373679107-344d38dbf734 |
+| video-editing-cost-india-2027 | Indra Projects | https://unsplash.com/photos/1758109683112-de123797b54a |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -406,3 +409,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | design-contract-checklist (mid-article) | Art Lasovsky | https://unsplash.com/photos/1518674660708-0e2c0473e68e |
 | ui-ux-designer-small-business (mid-article) | Akinyemi Gbadamosi | https://unsplash.com/photos/1759868937753-34859b641bc1 |
 | carousel-post-design (mid-article) | Gilles Lambert | https://unsplash.com/photos/1423784346385-c1d4dac9893a |
+| brand-guidelines-document (mid-article) | pure julia | https://unsplash.com/photos/1742130847739-f7728ae50176 |
+| meta-ads-cost-india (mid-article) | Dileesh Kumar | https://unsplash.com/photos/1729077537326-91749c1c9197 |
+| video-editing-cost-india-2027 (mid-article) | Nubelson Fernandes | https://unsplash.com/photos/1627244714766-94dab62ed964 |
