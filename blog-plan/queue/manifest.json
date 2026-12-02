@@ -2486,6 +2486,28 @@
     "words": 960
   },
   {
+    "row": 297,
+    "date": "2027-01-01",
+    "slug": "youtube-titles-descriptions",
+    "cat": "Video",
+    "title": "YouTube Titles and Descriptions That Help Videos Get Found",
+    "cardTitle": "YouTube titles that get your videos found",
+    "card": "A great video with a vague title gets few views. How to write titles and descriptions for search and clicks.",
+    "minutes": 5,
+    "words": 962
+  },
+  {
+    "row": 298,
+    "date": "2027-01-01",
+    "slug": "ebook-lead-magnet-design",
+    "cat": "Design",
+    "title": "Ebook Lead Magnet Design: A Free Guide People Actually Read",
+    "cardTitle": "A free guide people actually read",
+    "card": "A downloadable guide can bring leads for years, if it is useful and easy to read. How to design one that works.",
+    "minutes": 5,
+    "words": 947
+  },
+  {
     "row": 30,
     "date": "2026-10-30",
     "slug": "upi-payments-on-website",
@@ -2495,6 +2517,50 @@
     "card": "Payment links, buttons or a full gateway: the simplest way to take UPI and card payments on a small site, and what it costs.",
     "minutes": 5,
     "words": 936
+  },
+  {
+    "row": 299,
+    "date": "2027-01-01",
+    "slug": "real-estate-lead-ads",
+    "cat": "Ads",
+    "title": "Real Estate Lead Ads That Bring Site Visits, Not Just Forms",
+    "cardTitle": "Property ads that bring site visits",
+    "card": "Hundreds of leads, few site visits. How to run real estate ads that bring serious buyers to the project.",
+    "minutes": 5,
+    "words": 928
+  },
+  {
+    "row": 300,
+    "date": "2027-01-02",
+    "slug": "batch-shooting-day",
+    "cat": "Video",
+    "title": "Batch Shooting: Film a Month of Reels in One Day",
+    "cardTitle": "Film a month of reels in one day",
+    "card": "Filming one reel at a time eats your week. How to plan a batch shoot day and walk away with a month of content.",
+    "minutes": 5,
+    "words": 920
+  },
+  {
+    "row": 301,
+    "date": "2027-01-02",
+    "slug": "linkedin-carousel-design",
+    "cat": "Design",
+    "title": "LinkedIn Carousel Design: Document Posts Read to the End",
+    "cardTitle": "LinkedIn carousels people swipe to the end",
+    "card": "Carousels are among the most engaging LinkedIn formats. How to design slides that people actually swipe through.",
+    "minutes": 5,
+    "words": 936
+  },
+  {
+    "row": 302,
+    "date": "2027-01-02",
+    "slug": "clinic-google-ads",
+    "cat": "Ads",
+    "title": "Google Ads for Clinics: Patient Searches, Done Responsibly",
+    "cardTitle": "Google ads that bring clinic appointments",
+    "card": "Patients search by treatment and area when they need care. How clinics can use Google Ads responsibly and effectively.",
+    "minutes": 5,
+    "words": 945
   },
   {
     "row": 31,
