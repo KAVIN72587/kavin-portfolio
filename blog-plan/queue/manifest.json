@@ -2123,6 +2123,28 @@
     "words": 941
   },
   {
+    "row": 267,
+    "date": "2026-12-22",
+    "slug": "kinetic-typography-videos",
+    "cat": "Video",
+    "title": "Kinetic Typography: Moving Text Videos Without Footage",
+    "cardTitle": "Moving text videos when you have no footage",
+    "card": "No camera, no presenter, still a video. How kinetic typography turns a strong message into an eye-catching reel.",
+    "minutes": 5,
+    "words": 933
+  },
+  {
+    "row": 268,
+    "date": "2026-12-22",
+    "slug": "bakery-branding",
+    "cat": "Design",
+    "title": "Bakery Branding Ideas: Logo, Boxes and Boards That Sell",
+    "cardTitle": "Bakery branding that makes people hungry",
+    "card": "Your cakes look great; does your brand? Logo, boxes, stickers and boards for bakeries and home bakers.",
+    "minutes": 5,
+    "words": 934
+  },
+  {
     "row": 27,
     "date": "2026-10-27",
     "slug": "signs-website-needs-redesign",
@@ -2132,6 +2154,50 @@
     "card": "Seven checks you can run on your phone in ten minutes, and how to tell a quick fix from a full rebuild.",
     "minutes": 5,
     "words": 908
+  },
+  {
+    "row": 269,
+    "date": "2026-12-22",
+    "slug": "local-radius-targeting",
+    "cat": "Ads",
+    "title": "Local Ads Radius Targeting: Reach People Who Can Visit",
+    "cardTitle": "Advertising only to people who can visit",
+    "card": "Five kilometres in Chennai can mean ten minutes or an hour. How to set radius targeting for local ads.",
+    "minutes": 5,
+    "words": 925
+  },
+  {
+    "row": 270,
+    "date": "2026-12-23",
+    "slug": "sound-effects-in-videos",
+    "cat": "Video",
+    "title": "Sound Effects in Video Editing: Sound That Holds Attention",
+    "cardTitle": "The sound design that holds attention",
+    "card": "Viewers notice bad sound instantly and good sound never. How sound effects and ambience make videos feel professional.",
+    "minutes": 5,
+    "words": 921
+  },
+  {
+    "row": 271,
+    "date": "2026-12-23",
+    "slug": "jewellery-branding",
+    "cat": "Design",
+    "title": "Jewellery Shop Branding That Signals Trust and Craft",
+    "cardTitle": "Jewellery branding that builds trust",
+    "card": "Customers spend lakhs based on trust. How a jeweller's logo, packaging and photos signal quality and honesty.",
+    "minutes": 5,
+    "words": 915
+  },
+  {
+    "row": 272,
+    "date": "2026-12-23",
+    "slug": "meta-learning-phase",
+    "cat": "Ads",
+    "title": "Meta Ads Learning Phase: Why Week One Swings So Much",
+    "cardTitle": "Why Meta ads swing in the first week",
+    "card": "Day one is great, day three is terrible. What the learning phase is, and why changing ads too soon makes it worse.",
+    "minutes": 5,
+    "words": 916
   },
   {
     "row": 28,
