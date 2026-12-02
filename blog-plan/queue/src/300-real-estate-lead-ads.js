@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 299, date: "2027-01-01", slug: "real-estate-lead-ads", cat: "Ads",
+  row: 299, date: "2026-12-31", slug: "real-estate-lead-ads", cat: "Ads",
   keyword: "real estate lead generation ads",
   title: "Real Estate Lead Ads That Bring Site Visits, Not Just Forms",
   desc: "Real estate lead generation ads for Chennai projects: Meta and Google together, housing ad rules, lead quality filters, creatives, follow-up and tracking visits.",

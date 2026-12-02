@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 334, date: "2027-01-13", slug: "before-after-graphics", cat: "Design",
+  row: 334, date: "2027-01-12", slug: "before-after-graphics", cat: "Design",
   keyword: "before and after post design",
   title: "Before and After Post Design: Fair, Convincing Comparisons",
   desc: "How to design before-and-after posts that convince and stay honest: matching angles and light, layouts, labels, consent and platform rules for sensitive categories.",

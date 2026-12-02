@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 386, date: "2027-01-30", slug: "ab-testing-ads", cat: "Ads",
+  row: 386, date: "2027-01-29", slug: "ab-testing-ads", cat: "Ads",
   keyword: "A/B testing ads",
   title: "A/B Testing Ads: Test One Change at a Time to Learn",
   desc: "How to A/B test ads properly: changing one variable, enough budget and time, what to test first, platform testing tools, reading results and applying lessons.",

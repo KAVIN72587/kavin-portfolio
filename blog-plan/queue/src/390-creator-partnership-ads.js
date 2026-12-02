@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 389, date: "2027-01-31", slug: "creator-partnership-ads", cat: "Ads",
+  row: 389, date: "2027-01-30", slug: "creator-partnership-ads", cat: "Ads",
   keyword: "partnership ads creators Meta",
   title: "Partnership Ads with Creators: Run Ads Through Their Handles",
   desc: "How Meta partnership ads work with creators: running ads through a creator's handle, choosing creators, permissions, disclosure, creative, targeting and measurement.",

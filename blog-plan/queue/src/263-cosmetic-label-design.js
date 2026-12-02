@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 262, date: "2026-12-20", slug: "cosmetic-label-design", cat: "Print",
+  row: 262, date: "2026-12-19", slug: "cosmetic-label-design", cat: "Print",
   keyword: "cosmetic label design",
   title: "Cosmetic Label Design: Premium Skincare Labels, Done Right",
   desc: "How to design skincare and cosmetic labels that look premium and stay compliant: layout, ingredients, small text, materials, finishes and printing on bottles.",

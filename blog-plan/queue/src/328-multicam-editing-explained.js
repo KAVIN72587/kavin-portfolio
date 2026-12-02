@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 327, date: "2027-01-11", slug: "multicam-editing-explained", cat: "Video",
+  row: 327, date: "2027-01-10", slug: "multicam-editing-explained", cat: "Video",
   keyword: "multicam video editing",
   title: "Multicam Video Editing: What Two or Three Cameras Add",
   desc: "Multicam video editing explained: what two or three cameras add to podcasts, interviews and events, syncing footage, audio, cost and when one camera is enough.",

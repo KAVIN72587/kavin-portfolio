@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 360, date: "2027-01-22", slug: "video-dubbing-multilingual", cat: "Video",
+  row: 360, date: "2027-01-21", slug: "video-dubbing-multilingual", cat: "Video",
   keyword: "video dubbing Tamil Hindi",
   title: "Video Dubbing or Subtitles? Reaching More Languages",
   desc: "Dubbing or subtitles for business videos in Tamil, Hindi and other languages: costs, AI dubbing, translation quality, lip sync, captions and choosing per audience.",

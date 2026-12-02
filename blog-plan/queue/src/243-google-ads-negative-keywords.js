@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 245, date: "2026-12-13", slug: "google-ads-negative-keywords", cat: "Ads",
+  row: 245, date: "2026-12-12", slug: "google-ads-negative-keywords", cat: "Ads",
   keyword: "Google ads negative keywords",
   title: "Google Ads Negative Keywords: Stop Paying for Junk Clicks",
   desc: "How Google Ads negative keywords stop junk clicks: finding wasted searches in the search terms report, common negatives for Indian businesses and match types.",

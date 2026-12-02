@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 265, date: "2026-12-21", slug: "tea-coffee-packaging-design", cat: "Print",
+  row: 265, date: "2026-12-20", slug: "tea-coffee-packaging-design", cat: "Print",
   keyword: "tea and coffee packaging design",
   title: "Tea and Coffee Packaging Design: Freshness, Origin and Taste",
   desc: "How to design tea and coffee packaging that shows freshness, origin and taste: pouch and tin options, valves, labels, roast and flavour cues, and range systems.",

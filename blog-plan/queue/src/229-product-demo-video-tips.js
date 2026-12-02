@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 217, date: "2026-12-09", slug: "product-demo-video-tips", cat: "Video",
+  row: 217, date: "2026-12-08", slug: "product-demo-video-tips", cat: "Video",
   keyword: "product demo video tips",
   title: "Product Demo Videos: Show How It Works in 90 Seconds",
   desc: "Product demo video tips for small businesses: structure, length, filming close-ups, screen recordings, captions and editing so customers understand in 90 seconds.",

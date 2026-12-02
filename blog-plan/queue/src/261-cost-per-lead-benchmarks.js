@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 260, date: "2026-12-19", slug: "cost-per-lead-benchmarks", cat: "Ads",
+  row: 260, date: "2026-12-18", slug: "cost-per-lead-benchmarks", cat: "Ads",
   keyword: "good cost per lead India",
   title: "What's a Good Cost per Lead in India? Judge It Properly",
   desc: "What counts as a good cost per lead in India: why industry benchmarks mislead, how to judge cost per lead against customer value, lead quality and follow-up.",

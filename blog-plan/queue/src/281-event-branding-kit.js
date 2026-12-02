@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 280, date: "2026-12-26", slug: "event-branding-kit", cat: "Design",
+  row: 280, date: "2026-12-25", slug: "event-branding-kit", cat: "Design",
   keyword: "event branding kit",
   title: "Event Branding Kit: One Look for Invites, Signs and Screens",
   desc: "What an event branding kit includes: invites, social posts, standees, backdrops, badges, screens and signage designed in one look for conferences and launches.",

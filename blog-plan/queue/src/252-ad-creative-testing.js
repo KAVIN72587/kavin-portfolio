@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 251, date: "2026-12-16", slug: "ad-creative-testing", cat: "Ads",
+  row: 251, date: "2026-12-15", slug: "ad-creative-testing", cat: "Ads",
   keyword: "how many ad creatives to test",
   title: "How Many Ad Creatives Should You Test at Once?",
   desc: "How many ad creatives to test on Meta and Google without spreading your budget too thin: how to vary them, when to judge results and how to keep winning ads fresh.",

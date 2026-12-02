@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 308, date: "2027-01-04", slug: "restaurant-meta-ads", cat: "Ads",
+  row: 308, date: "2027-01-03", slug: "restaurant-meta-ads", cat: "Ads",
   keyword: "restaurant Facebook Instagram ads",
   title: "Restaurant Facebook and Instagram Ads That Fill Tables",
   desc: "How restaurants and cafés can use Facebook and Instagram ads: tight local targeting, food videos, offers, WhatsApp and delivery links, timing and tracking visits.",

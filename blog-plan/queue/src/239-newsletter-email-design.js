@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 242, date: "2026-12-12", slug: "newsletter-email-design", cat: "Design",
+  row: 242, date: "2026-12-11", slug: "newsletter-email-design", cat: "Design",
   keyword: "email newsletter design",
   title: "Email Newsletter Design: Emails People Read on Their Phone",
   desc: "How to design an email newsletter people open and read on their phone: layout, width, fonts, images, buttons, dark mode and a template you can reuse each month.",

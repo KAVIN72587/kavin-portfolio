@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 281, date: "2026-12-26", slug: "youtube-ads-small-business", cat: "Ads",
+  row: 281, date: "2026-12-25", slug: "youtube-ads-small-business", cat: "Ads",
   keyword: "YouTube ads for small business",
   title: "YouTube Ads for Small Business: Video Ads People Watch",
   desc: "YouTube ads for small businesses: skippable ads, Shorts ads and bumpers, the first five seconds, targeting, budgets and how to measure results beyond views.",

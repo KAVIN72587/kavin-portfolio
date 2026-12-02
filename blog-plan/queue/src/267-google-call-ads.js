@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 266, date: "2026-12-21", slug: "google-call-ads", cat: "Ads",
+  row: 266, date: "2026-12-20", slug: "google-call-ads", cat: "Ads",
   keyword: "Google call ads",
   title: "Google Call Ads: Make the Phone Ring, and Track Every Call",
   desc: "How Google call ads and call assets work for local businesses: who should use them, scheduling for open hours, tracking calls and handling missed calls.",

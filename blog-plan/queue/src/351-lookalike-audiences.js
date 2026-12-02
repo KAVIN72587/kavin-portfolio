@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 350, date: "2027-01-18", slug: "lookalike-audiences", cat: "Ads",
+  row: 350, date: "2027-01-17", slug: "lookalike-audiences", cat: "Ads",
   keyword: "lookalike audiences",
   title: "Lookalike Audiences: Reach People Like Your Best Customers",
   desc: "Lookalike audiences explained: building them from customers and leads, source quality, size and location, privacy, how they compare with broad targeting and testing.",

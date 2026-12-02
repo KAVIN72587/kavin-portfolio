@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 287, date: "2026-12-28", slug: "why-ads-stopped-working", cat: "Ads",
+  row: 287, date: "2026-12-27", slug: "why-ads-stopped-working", cat: "Ads",
   keyword: "why my ads stopped working",
   title: "Why Did My Ads Stop Working? Diagnosing a Sudden Drop",
   desc: "Why ads suddenly stop working and how to diagnose it: tracking breaks, fatigue, seasonality, competition, website changes, policy issues and platform updates.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 291, date: "2026-12-30", slug: "video-publish-checklist", cat: "Video",
+  row: 291, date: "2026-12-29", slug: "video-publish-checklist", cat: "Video",
   keyword: "video checklist before publishing",
   title: "Video Checklist Before Publishing: 12 Checks to Make",
   desc: "A video checklist before publishing: audio, captions, spelling, music licences, safe zones, export settings, thumbnail, title, description and links checked.",

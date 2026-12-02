@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 216, date: "2026-12-13", slug: "new-year-video-greetings-business", cat: "Video",
+  row: 216, date: "2026-12-12", slug: "new-year-video-greetings-business", cat: "Video",
   keyword: "New Year video greeting for clients",
   title: "New Year Video Greetings for Clients That Feel Personal",
   desc: "How to make a New Year video greeting for clients that feels personal: ideas, length, filming the team on a phone, music, captions and when and where to send it.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 249, date: "2026-12-15", slug: "linkedin-ads-worth-it", cat: "Ads",
+  row: 249, date: "2026-12-14", slug: "linkedin-ads-worth-it", cat: "Ads",
   keyword: "are LinkedIn ads worth it India",
   title: "Are LinkedIn Ads Worth It in India? When Costly Clicks Pay",
   desc: "Are LinkedIn ads worth it for Indian businesses? When expensive clicks pay off, who should use them, targeting by job title, formats, budgets and lead quality.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 254, date: "2026-12-17", slug: "retargeting-ads-basics", cat: "Ads",
+  row: 254, date: "2026-12-16", slug: "retargeting-ads-basics", cat: "Ads",
   keyword: "retargeting ads small business",
   title: "Retargeting Ads: Reach People Who Visited but Didn't Enquire",
   desc: "Retargeting ads explained for small businesses: reaching website visitors, video viewers and Instagram engagers again, audiences, messages, frequency and budgets.",

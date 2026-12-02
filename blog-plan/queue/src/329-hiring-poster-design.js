@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 328, date: "2027-01-11", slug: "hiring-poster-design", cat: "Design",
+  row: 328, date: "2027-01-10", slug: "hiring-poster-design", cat: "Design",
   keyword: "we are hiring poster design",
   title: "We Are Hiring Poster Design: Job Posts That Attract",
   desc: "How to design \"we are hiring\" posters and job posts that attract the right applicants: clear role, key details, salary range, how to apply and brand consistency.",

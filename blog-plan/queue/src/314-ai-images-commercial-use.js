@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 313, date: "2027-01-06", slug: "ai-images-commercial-use", cat: "Design",
+  row: 313, date: "2027-01-05", slug: "ai-images-commercial-use", cat: "Design",
   keyword: "can I use AI generated images commercially",
   title: "Can You Use AI-Generated Images Commercially? Know the Risks",
   desc: "Can businesses use AI-generated images commercially? Tool terms, copyright uncertainty, look-alikes, misleading visuals and where AI images are safer to use.",

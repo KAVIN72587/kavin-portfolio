@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 239, date: "2026-12-10", slug: "ads-agency-vs-freelancer", cat: "Ads",
+  row: 239, date: "2026-12-09", slug: "ads-agency-vs-freelancer", cat: "Ads",
   keyword: "ads agency vs freelancer",
   title: "Ads Agency or Freelancer: Who Should Run Your Ads?",
   desc: "Ads agency vs freelance performance marketer: who actually runs your account, costs, communication, creatives, ownership and how to choose for a small business.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 279, date: "2026-12-26", slug: "online-course-video-editing", cat: "Video",
+  row: 279, date: "2026-12-25", slug: "online-course-video-editing", cat: "Video",
   keyword: "online course video editing",
   title: "Online Course Video Editing: Lessons Students Finish",
   desc: "How to edit online course videos students finish: lesson length, slides and screen work, talking-head setup, captions, templates and consistent audio across modules.",

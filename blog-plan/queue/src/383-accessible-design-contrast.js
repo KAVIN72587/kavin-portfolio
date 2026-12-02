@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 382, date: "2027-01-29", slug: "accessible-design-contrast", cat: "Design",
+  row: 382, date: "2027-01-28", slug: "accessible-design-contrast", cat: "Design",
   keyword: "accessible design colour contrast",
   title: "Accessible Design: Text Everyone Can Read",
   desc: "Accessible design basics for businesses: colour contrast, text size, colour-blind friendly choices and Tamil and English readability on posters, posts and screens.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 294, date: "2026-12-31", slug: "fashion-reels-editing", cat: "Video",
+  row: 294, date: "2026-12-30", slug: "fashion-reels-editing", cat: "Video",
   keyword: "fashion reels editing",
   title: "Fashion Reels Editing: Show Fit, Fabric and Style",
   desc: "How to film and edit fashion reels for boutiques and clothing brands: showing fit and fabric, transitions, true colour, music, captions and posting rhythm.",

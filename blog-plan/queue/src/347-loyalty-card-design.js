@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 346, date: "2027-01-17", slug: "loyalty-card-design", cat: "Print",
+  row: 346, date: "2027-01-16", slug: "loyalty-card-design", cat: "Print",
   keyword: "loyalty card design",
   title: "Loyalty Card Design: Stamp Cards That Bring People Back",
   desc: "How to design loyalty and stamp cards that bring customers back: simple rewards, clear rules, card size and materials, digital alternatives and tracking results.",

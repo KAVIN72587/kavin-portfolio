@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 317, date: "2027-01-07", slug: "google-shopping-ads-india", cat: "Ads",
+  row: 317, date: "2027-01-06", slug: "google-shopping-ads-india", cat: "Ads",
   keyword: "Google Shopping ads India",
   title: "Google Shopping Ads in India: Merchant Center and Feeds",
   desc: "Google Shopping ads for Indian online stores: Merchant Center setup, product feed quality, images, prices, shipping and returns, campaigns and tracking sales.",

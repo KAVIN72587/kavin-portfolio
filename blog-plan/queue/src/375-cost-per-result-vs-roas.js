@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 374, date: "2027-01-26", slug: "cost-per-result-vs-roas", cat: "Ads",
+  row: 374, date: "2027-01-25", slug: "cost-per-result-vs-roas", cat: "Ads",
   keyword: "cost per lead vs ROAS",
   title: "Cost per Lead or ROAS: Which Number Should Judge Your Ads?",
   desc: "Cost per lead vs ROAS: which metric suits lead generation, ecommerce and services, how to connect them to profit, and why cost per customer often matters most.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 282, date: "2026-12-27", slug: "youtube-intro-outro", cat: "Video",
+  row: 282, date: "2026-12-26", slug: "youtube-intro-outro", cat: "Video",
   keyword: "YouTube intro and outro",
   title: "YouTube Intros and Outros: Short Intros, Useful Endings",
   desc: "YouTube intros and outros that help: why long intros lose viewers, what a short branded intro should do, and outros with end screens that bring the next view.",

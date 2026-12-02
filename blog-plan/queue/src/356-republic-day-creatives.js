@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 355, date: "2027-01-20", slug: "republic-day-creatives", cat: "Design",
+  row: 355, date: "2027-01-19", slug: "republic-day-creatives", cat: "Design",
   keyword: "Republic Day social media posts for business",
   title: "Republic Day Posts for Business: Respectful and On-Brand",
   desc: "How businesses can create respectful Republic Day social media posts: tone, using national symbols correctly, design ideas, offers done tastefully and timing.",

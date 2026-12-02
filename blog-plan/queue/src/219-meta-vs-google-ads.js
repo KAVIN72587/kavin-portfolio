@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 229, date: "2026-12-05", slug: "meta-vs-google-ads", cat: "Ads",
+  row: 229, date: "2026-12-04", slug: "meta-vs-google-ads", cat: "Ads",
   keyword: "Meta ads vs Google ads",
   title: "Meta Ads vs Google Ads: Which Should You Start With?",
   desc: "Meta ads vs Google ads for a small business: creating demand or catching it, which suits your type of business, typical costs, and when to run both together.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 247, date: "2026-12-14", slug: "performance-max-explained", cat: "Ads",
+  row: 247, date: "2026-12-13", slug: "performance-max-explained", cat: "Ads",
   keyword: "Performance Max explained",
   title: "Performance Max Explained: When to Use PMax, When Not To",
   desc: "Google Performance Max explained for small businesses: how PMax works across Search, YouTube and Maps, what it needs, when it helps and when Search is better.",

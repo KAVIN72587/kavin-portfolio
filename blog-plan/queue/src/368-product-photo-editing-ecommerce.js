@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 367, date: "2027-01-24", slug: "product-photo-editing-ecommerce", cat: "Design",
+  row: 367, date: "2027-01-23", slug: "product-photo-editing-ecommerce", cat: "Design",
   keyword: "product photo editing for ecommerce",
   title: "Product Photo Editing for Ecommerce: Clean and Consistent",
   desc: "Product photo editing for online stores: clean backgrounds, consistent colour and size, retouching without misleading, marketplace rules and lifestyle images.",

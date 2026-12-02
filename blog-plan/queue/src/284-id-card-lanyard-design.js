@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 283, date: "2026-12-27", slug: "id-card-lanyard-design", cat: "Print",
+  row: 283, date: "2026-12-26", slug: "id-card-lanyard-design", cat: "Print",
   keyword: "ID card design for company",
   title: "Company ID Card Design: Readable, Branded and Secure",
   desc: "Company ID card and lanyard design: layout, photo and name size, role colours, security features, printing on PVC cards and lanyards that match your brand.",

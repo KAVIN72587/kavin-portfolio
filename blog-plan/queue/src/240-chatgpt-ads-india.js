@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 243, date: "2026-12-12", slug: "chatgpt-ads-india", cat: "Ads",
+  row: 243, date: "2026-12-11", slug: "chatgpt-ads-india", cat: "Ads",
   keyword: "ChatGPT ads India",
   title: "ChatGPT Ads in India: What They Are and Who Should Test",
   desc: "ChatGPT ads in India explained: how ads inside ChatGPT work, which businesses should test them early, budgets, tracking and how they differ from Google and Meta.",

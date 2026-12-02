@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 292, date: "2026-12-30", slug: "wayfinding-signage", cat: "Print",
+  row: 292, date: "2026-12-29", slug: "wayfinding-signage", cat: "Print",
   keyword: "wayfinding signage design",
   title: "Wayfinding Signage: Signs That Stop Visitors Getting Lost",
   desc: "Wayfinding signage design for hospitals, schools, offices and complexes: sign types, placement, readable type, arrows, Tamil and English text and materials.",

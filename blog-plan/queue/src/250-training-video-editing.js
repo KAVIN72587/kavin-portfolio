@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 218, date: "2026-12-16", slug: "training-video-editing", cat: "Video",
+  row: 218, date: "2026-12-15", slug: "training-video-editing", cat: "Video",
   keyword: "employee training video editing",
   title: "Employee Training Videos Staff Actually Finish Watching",
   desc: "How to edit employee training videos staff actually finish: short modules, screen recordings, captions, quizzes, Tamil and English versions and easy updates.",

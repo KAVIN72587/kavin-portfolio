@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 290, date: "2026-12-29", slug: "ads-first-90-days", cat: "Ads",
+  row: 290, date: "2026-12-28", slug: "ads-first-90-days", cat: "Ads",
   keyword: "what to expect first 3 months of ads",
   title: "The First 90 Days of Ads: What to Expect, Week by Week",
   desc: "What to expect in the first three months of running ads: setup, tracking, testing, learning, optimising and scaling, with realistic timelines and checkpoints.",

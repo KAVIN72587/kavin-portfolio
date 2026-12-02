@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 358, date: "2027-01-21", slug: "logo-on-dark-backgrounds", cat: "Design",
+  row: 358, date: "2027-01-20", slug: "logo-on-dark-backgrounds", cat: "Design",
   keyword: "logo on dark background version",
   title: "Logo Versions for Dark Backgrounds: Reversed and Mono",
   desc: "Why your logo needs reversed, single-colour and black versions: dark backgrounds, photos, embroidery, stamps and dark mode, and how to create them properly.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 255, date: "2026-12-18", slug: "capcut-for-business-videos", cat: "Video",
+  row: 255, date: "2026-12-17", slug: "capcut-for-business-videos", cat: "Video",
   keyword: "CapCut for business videos",
   title: "CapCut for Business Videos: When It's Enough, When It's Not",
   desc: "Is CapCut good enough for business videos? What it does well for quick reels, its limits on branding, audio and consistency, and when to hire an editor.",

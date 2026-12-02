@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 223, date: "2026-12-15", slug: "video-editor-trial-task", cat: "Video",
+  row: 223, date: "2026-12-14", slug: "video-editor-trial-task", cat: "Video",
   keyword: "paid test edit video editor",
   title: "Why a Paid Test Edit Beats a Free Sample from an Editor",
   desc: "Hiring a video editor? Why a small paid test edit beats asking for a free sample: what to send, how to judge the result, fair pricing and red flags to watch for.",

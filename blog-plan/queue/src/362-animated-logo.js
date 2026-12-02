@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 361, date: "2027-01-22", slug: "animated-logo", cat: "Design",
+  row: 361, date: "2027-01-21", slug: "animated-logo", cat: "Design",
   keyword: "animated logo for business",
   title: "Animated Logos for Business: Short Intros for Videos",
   desc: "Animated logos for businesses: where to use them, keeping them short, matching the brand, sound, formats for YouTube, reels and presentations, and costs.",

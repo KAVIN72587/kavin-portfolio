@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 222, date: "2026-12-14", slug: "regional-language-video-captions", cat: "Video",
+  row: 222, date: "2026-12-13", slug: "regional-language-video-captions", cat: "Video",
   keyword: "Tamil captions for videos",
   title: "Tamil Captions for Videos: Reach More Local Viewers",
   desc: "How Tamil and bilingual captions help business videos reach more local viewers: when to use them, fonts, accuracy, Tanglish, timing and caption files for YouTube.",

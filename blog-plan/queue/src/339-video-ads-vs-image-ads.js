@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 338, date: "2027-01-14", slug: "video-ads-vs-image-ads", cat: "Ads",
+  row: 338, date: "2027-01-13", slug: "video-ads-vs-image-ads", cat: "Ads",
   keyword: "video ads vs image ads",
   title: "Video Ads vs Image Ads: Which Format to Run, and When",
   desc: "Video ads vs image ads on Meta and Google: what each format does best, cost and production, testing both, placements and how to choose for your business and offer.",

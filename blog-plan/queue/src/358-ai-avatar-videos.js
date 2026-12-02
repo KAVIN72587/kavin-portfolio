@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 357, date: "2027-01-21", slug: "ai-avatar-videos", cat: "Video",
+  row: 357, date: "2027-01-20", slug: "ai-avatar-videos", cat: "Video",
   keyword: "AI avatar video for business",
   title: "AI Avatar Videos for Business: Uses, Limits and Trust",
   desc: "AI avatar presenter videos for business: where they work for training and updates, where they hurt trust, disclosure, language quality, rights and editing tips.",

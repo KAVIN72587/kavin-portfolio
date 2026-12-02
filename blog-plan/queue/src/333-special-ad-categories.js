@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 332, date: "2027-01-12", slug: "special-ad-categories", cat: "Ads",
+  row: 332, date: "2027-01-11", slug: "special-ad-categories", cat: "Ads",
   keyword: "Meta special ad categories housing employment",
   title: "Meta Special Ad Categories: Property, Jobs and Credit Ads",
   desc: "Meta special ad categories explained: which ads count as housing, employment, credit or social issues, targeting limits, how to set them up and what still works.",

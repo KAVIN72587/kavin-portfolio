@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 324, date: "2027-01-10", slug: "pongal-reels-ideas", cat: "Video",
+  row: 324, date: "2027-01-09", slug: "pongal-reels-ideas", cat: "Video",
   keyword: "Pongal reels ideas for business",
   title: "Pongal Reels Ideas for Business: Local, Warm and Selling",
   desc: "Pongal reel ideas for businesses: festive greetings with your team, offer reels, behind-the-scenes preparation, traditions and customer moments, filmed simply.",

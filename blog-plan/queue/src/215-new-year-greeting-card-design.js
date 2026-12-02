@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 226, date: "2026-12-04", slug: "new-year-greeting-card-design", cat: "Design",
+  row: 226, date: "2026-12-03", slug: "new-year-greeting-card-design", cat: "Design",
   keyword: "New Year greeting card design for clients",
   title: "New Year Greeting Cards for Clients That Feel Personal",
   desc: "How to design New Year greeting cards for clients that feel personal: printed or digital, what to write, design ideas beyond templates, and when to send them.",

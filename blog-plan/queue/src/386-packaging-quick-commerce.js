@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 385, date: "2027-01-30", slug: "packaging-quick-commerce", cat: "Print",
+  row: 385, date: "2027-01-29", slug: "packaging-quick-commerce", cat: "Print",
   keyword: "packaging design for quick commerce apps",
   title: "Packaging Design for Quick Commerce: Readable as a Thumbnail",
   desc: "How to design packaging that sells on quick commerce and delivery apps: readable as a small thumbnail, clear product names, variants, front-of-pack info and photos.",

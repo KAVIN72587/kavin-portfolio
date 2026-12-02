@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 228, date: "2026-12-05", slug: "bilingual-logo-design", cat: "Design",
+  row: 228, date: "2026-12-04", slug: "bilingual-logo-design", cat: "Design",
   keyword: "Tamil English bilingual logo",
   title: "Tamil and English Bilingual Logos That Don't Look Crowded",
   desc: "How to design a Tamil and English bilingual logo that stays clear: layout options, matching fonts across scripts, sizes, and versions for boards, packs and screens.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 339, date: "2027-01-15", slug: "vlog-editing", cat: "Video",
+  row: 339, date: "2027-01-14", slug: "vlog-editing", cat: "Video",
   keyword: "vlog editing tips",
   title: "Vlog Editing Tips: Turning Hours of Footage into a Story",
   desc: "Vlog editing tips for creators and businesses: finding the story in hours of footage, structure, pacing, b-roll, music, captions and keeping the personality.",

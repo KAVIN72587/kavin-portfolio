@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 253, date: "2026-12-17", slug: "icon-set-design", cat: "Design",
+  row: 253, date: "2026-12-16", slug: "icon-set-design", cat: "Design",
   keyword: "custom icon design for website and brand",
   title: "Custom Icon Sets for Your Website and Brand Materials",
   desc: "Why a consistent custom icon set makes websites, brochures and social posts look professional: styles, sizes, formats, when free icons are fine and what it costs.",

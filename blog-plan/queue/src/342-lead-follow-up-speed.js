@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 341, date: "2027-01-15", slug: "lead-follow-up-speed", cat: "Ads",
+  row: 341, date: "2027-01-14", slug: "lead-follow-up-speed", cat: "Ads",
   keyword: "lead follow up speed",
   title: "Lead Follow-Up Speed: Why Calling in 5 Minutes Wins",
   desc: "Why lead follow-up speed matters more than cheaper leads: how quickly to call, WhatsApp templates, automation, follow-up sequences and tracking response times.",

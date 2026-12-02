@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 224, date: "2026-12-03", slug: "brand-guidelines-document", cat: "Design",
+  row: 224, date: "2026-12-02", slug: "brand-guidelines-document", cat: "Design",
   keyword: "brand guidelines document small business",
   title: "Brand Guidelines for Small Businesses: What to Include",
   desc: "What a small business brand guidelines document should include: logo rules, colours, fonts, photos, tone and templates, kept short enough that people use it.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 268, date: "2026-12-22", slug: "bakery-branding", cat: "Design",
+  row: 268, date: "2026-12-21", slug: "bakery-branding", cat: "Design",
   keyword: "bakery branding ideas",
   title: "Bakery Branding Ideas: Logo, Boxes and Boards That Sell",
   desc: "Bakery branding ideas for small and home bakers: logo styles, colours, cake boxes, stickers, menu boards, Instagram templates and festival packaging that sells.",

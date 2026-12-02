@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 351, date: "2027-01-19", slug: "documentary-brand-video", cat: "Video",
+  row: 351, date: "2027-01-18", slug: "documentary-brand-video", cat: "Video",
   keyword: "documentary style brand video",
   title: "Documentary-Style Brand Videos: Real People, Real Work",
   desc: "Documentary-style brand videos for businesses: real people instead of scripts, interviews, observational footage, story structure, sound and where to use them.",

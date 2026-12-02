@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 289, date: "2026-12-29", slug: "office-wall-graphics", cat: "Print",
+  row: 289, date: "2026-12-28", slug: "office-wall-graphics", cat: "Print",
   keyword: "office wall graphics",
   title: "Office Wall Graphics: Branding That Makes a Space Yours",
   desc: "Office wall graphics ideas: reception branding, values walls, timelines, meeting room names and glass frosting, with materials, sizes and installation tips.",

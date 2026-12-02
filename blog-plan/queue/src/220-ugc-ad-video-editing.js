@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 211, date: "2026-12-06", slug: "ugc-ad-video-editing", cat: "Video",
+  row: 211, date: "2026-12-05", slug: "ugc-ad-video-editing", cat: "Video",
   keyword: "UGC ad video editing for brands",
   title: "UGC Ad Video Editing: Customer-Style Clips That Sell",
   desc: "How UGC ad videos are edited for brands: hooks, pacing, captions and proof, turning phone clips from customers or creators into ads that feel real and convert.",

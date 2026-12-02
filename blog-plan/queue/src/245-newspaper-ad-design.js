@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 246, date: "2026-12-14", slug: "newspaper-ad-design", cat: "Print",
+  row: 246, date: "2026-12-13", slug: "newspaper-ad-design", cat: "Print",
   keyword: "newspaper ad design",
   title: "Newspaper Ad Design: Print Ads That Stand Out on the Page",
   desc: "Newspaper ad design tips: standing out on a crowded page, headlines, sizes in column centimetres, newsprint colour, Tamil and English papers and a clear response.",

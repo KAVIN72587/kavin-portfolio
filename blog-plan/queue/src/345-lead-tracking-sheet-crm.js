@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 344, date: "2027-01-16", slug: "lead-tracking-sheet-crm", cat: "Ads",
+  row: 344, date: "2027-01-15", slug: "lead-tracking-sheet-crm", cat: "Ads",
   keyword: "lead tracking sheet CRM small business",
   title: "A Simple Lead Tracking Sheet That Shows Which Ads Work",
   desc: "A simple lead tracking sheet or CRM for small businesses: columns to include, recording source and outcome, follow-up status, monthly reviews and when to upgrade.",

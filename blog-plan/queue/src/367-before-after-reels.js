@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 366, date: "2027-01-24", slug: "before-after-reels", cat: "Video",
+  row: 366, date: "2027-01-23", slug: "before-after-reels", cat: "Video",
   keyword: "before and after reels",
   title: "Before and After Reels: Transformation Videos That Convert",
   desc: "How to film and edit before-and-after reels for salons, clinics, renovators and cleaners: matching shots, reveal transitions, honest results, consent and ad rules.",

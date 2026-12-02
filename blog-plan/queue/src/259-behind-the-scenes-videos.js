@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 258, date: "2026-12-19", slug: "behind-the-scenes-videos", cat: "Video",
+  row: 258, date: "2026-12-18", slug: "behind-the-scenes-videos", cat: "Video",
   keyword: "behind the scenes video ideas business",
   title: "Behind-the-Scenes Videos: Show the Work Behind the Product",
   desc: "Behind-the-scenes video ideas for small businesses: showing how products are made, the team, preparation and process, filming on a phone and editing it into reels.",

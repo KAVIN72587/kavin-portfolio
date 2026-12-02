@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 373, date: "2027-01-26", slug: "typography-hierarchy", cat: "Design",
+  row: 373, date: "2027-01-25", slug: "typography-hierarchy", cat: "Design",
   keyword: "typography hierarchy in design",
   title: "Typography Hierarchy: Make People Read the Right Thing First",
   desc: "Typography hierarchy explained for business designs: size, weight, colour and spacing to guide readers through posters, posts and websites in order.",

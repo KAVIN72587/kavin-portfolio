@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 335, date: "2027-01-13", slug: "ad-copy-that-converts", cat: "Ads",
+  row: 335, date: "2027-01-12", slug: "ad-copy-that-converts", cat: "Ads",
   keyword: "ad copy that converts",
   title: "Ad Copy That Converts: Headlines and Text That Bring Leads",
   desc: "How to write ad copy that brings the right people: clear headlines, specific benefits, proof, offers, calls to action and testing variations on Meta and Google.",

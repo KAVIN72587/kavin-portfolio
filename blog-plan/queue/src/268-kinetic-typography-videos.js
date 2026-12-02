@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 267, date: "2026-12-22", slug: "kinetic-typography-videos", cat: "Video",
+  row: 267, date: "2026-12-21", slug: "kinetic-typography-videos", cat: "Video",
   keyword: "kinetic typography video",
   title: "Kinetic Typography: Moving Text Videos Without Footage",
   desc: "Kinetic typography videos for brands with no footage: when moving text works, scripts, fonts, pacing, music and voiceover, and where to use these videos.",

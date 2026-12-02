@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 329, date: "2027-01-11", slug: "meta-ad-account-restricted", cat: "Ads",
+  row: 329, date: "2027-01-10", slug: "meta-ad-account-restricted", cat: "Ads",
   keyword: "Meta ad account restricted",
   title: "Meta Ad Account Restricted? What to Do When Ads Are Blocked",
   desc: "What to do when Meta rejects ads or restricts your ad account: common reasons, checking policies, requesting a review, fixing ads and avoiding future problems.",

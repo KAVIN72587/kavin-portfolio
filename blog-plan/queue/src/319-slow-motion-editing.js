@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 318, date: "2027-01-08", slug: "slow-motion-editing", cat: "Video",
+  row: 318, date: "2027-01-07", slug: "slow-motion-editing", cat: "Video",
   keyword: "slow motion video editing",
   title: "Slow Motion Video: Shoot and Edit It So It Looks Smooth",
   desc: "How to shoot and edit slow motion that looks smooth: high frame rates, enough light, what to film in slow motion, speed ramps and when slow motion is overused.",

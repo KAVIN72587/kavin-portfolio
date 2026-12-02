@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 333, date: "2027-01-13", slug: "google-business-profile-videos", cat: "Video",
+  row: 333, date: "2027-01-12", slug: "google-business-profile-videos", cat: "Video",
   keyword: "Google Business Profile video",
   title: "Google Business Profile Videos That Win More Calls",
   desc: "How to add videos to your Google Business Profile: what to film, length and format, showing your premises, team and services, and keeping videos fresh.",

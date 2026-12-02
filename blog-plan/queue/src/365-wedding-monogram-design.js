@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 364, date: "2027-01-23", slug: "wedding-monogram-design", cat: "Design",
+  row: 364, date: "2027-01-22", slug: "wedding-monogram-design", cat: "Design",
   keyword: "wedding monogram design",
   title: "Wedding Monogram Design for Invites, Decor and Favours",
   desc: "How to design a wedding monogram couples love: initials and Tamil or English letters, styles, colours, and using it on invitations, decor, favours and social media.",

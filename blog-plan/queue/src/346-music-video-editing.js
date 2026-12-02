@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 345, date: "2027-01-17", slug: "music-video-editing", cat: "Video",
+  row: 345, date: "2027-01-16", slug: "music-video-editing", cat: "Video",
   keyword: "music video editing",
   title: "Music Video Editing for Independent Artists: Cut to the Beat",
   desc: "Music video editing for independent artists: cutting to the beat, performance and story footage, lip sync, colour, effects, vertical versions and release planning.",

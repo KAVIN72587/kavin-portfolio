@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 215, date: "2026-12-08", slug: "year-in-review-video", cat: "Video",
+  row: 215, date: "2026-12-07", slug: "year-in-review-video", cat: "Video",
   keyword: "year in review video for business",
   title: "Year in Review Videos for Business: Recaps People Watch",
   desc: "How to make a year in review video for your business that customers actually watch: what to include, length, footage to gather, music and where to post it.",

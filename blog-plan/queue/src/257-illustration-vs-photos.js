@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 256, date: "2026-12-18", slug: "illustration-vs-photos", cat: "Design",
+  row: 256, date: "2026-12-17", slug: "illustration-vs-photos", cat: "Design",
   keyword: "illustration vs photos for branding",
   title: "Illustration or Photos for Your Brand? When Each Works Best",
   desc: "Illustration vs photos for branding: when drawn images beat photos, when real photos build more trust, costs, consistency and how to mix both without confusion.",

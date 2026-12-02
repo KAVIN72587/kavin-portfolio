@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 381, date: "2027-01-29", slug: "meta-video-ad-editing", cat: "Video",
+  row: 381, date: "2027-01-28", slug: "meta-video-ad-editing", cat: "Video",
   keyword: "editing video ads for Facebook and Instagram",
   title: "Editing Meta Video Ads: One Shoot, Many Cuts",
   desc: "How to edit video ads for Facebook and Instagram: hooks, lengths, vertical and square cuts, captions, safe zones, sound-off viewing and versions for testing.",

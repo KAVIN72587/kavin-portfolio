@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 315, date: "2027-01-07", slug: "frame-rate-explained", cat: "Video",
+  row: 315, date: "2027-01-06", slug: "frame-rate-explained", cat: "Video",
   keyword: "24 vs 30 vs 60 fps video",
   title: "24 vs 30 vs 60 fps: Frame Rates Explained in Plain Words",
   desc: "Frame rates explained simply: what 24, 30 and 60 fps mean, how each looks, which to choose for reels, YouTube and corporate videos, and slow motion.",

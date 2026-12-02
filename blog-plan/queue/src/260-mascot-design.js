@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 259, date: "2026-12-19", slug: "mascot-design", cat: "Design",
+  row: 259, date: "2026-12-18", slug: "mascot-design", cat: "Design",
   keyword: "mascot design for brand",
   title: "Mascot Design for Brands: A Character People Remember",
   desc: "Mascot design for small brands: when a character helps, designing one that works in print, video and social media, poses and expressions, costs and pitfalls.",

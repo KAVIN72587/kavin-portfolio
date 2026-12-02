@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 233, date: "2026-12-07", slug: "conversion-tracking-basics", cat: "Ads",
+  row: 233, date: "2026-12-06", slug: "conversion-tracking-basics", cat: "Ads",
   keyword: "conversion tracking pixel setup",
   title: "Conversion Tracking for Ads: Why It Comes Before Spend",
   desc: "Conversion tracking explained for small businesses: what pixels and Conversions API do, which actions to track, and why ads without tracking waste money.",

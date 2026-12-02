@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 348, date: "2027-01-18", slug: "short-film-editing", cat: "Video",
+  row: 348, date: "2027-01-17", slug: "short-film-editing", cat: "Video",
   keyword: "short film editing",
   title: "Short Film Editing: What an Editor Does and the Workflow",
   desc: "What a short film editor does: assembly, rough cut, fine cut, pacing, performances, sound, colour, subtitles and festival or YouTube deliverables.",

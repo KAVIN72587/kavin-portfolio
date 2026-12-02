@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 363, date: "2027-01-23", slug: "unboxing-video-editing", cat: "Video",
+  row: 363, date: "2027-01-22", slug: "unboxing-video-editing", cat: "Video",
   keyword: "unboxing video editing",
   title: "Unboxing Videos That Sell the Product, Not Just the Box",
   desc: "How to film and edit unboxing videos that sell: packaging reveal, first look at the product, close-ups, in-use shots, pacing, sound and versions for reels and ads.",

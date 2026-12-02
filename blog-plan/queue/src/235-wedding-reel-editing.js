@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 220, date: "2026-12-11", slug: "wedding-reel-editing", cat: "Video",
+  row: 220, date: "2026-12-10", slug: "wedding-reel-editing", cat: "Video",
   keyword: "wedding reel editing style",
   title: "Wedding Reel Editing: The 60-Second Reel Couples Share",
   desc: "How wedding reels are edited: the 60-second reel couples share first, choosing moments, music, pacing, colour, captions and delivering it quickly after the wedding.",

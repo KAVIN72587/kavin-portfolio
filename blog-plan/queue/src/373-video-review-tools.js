@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 372, date: "2027-01-26", slug: "video-review-tools", cat: "Video",
+  row: 372, date: "2027-01-25", slug: "video-review-tools", cat: "Video",
   keyword: "video review feedback tools",
   title: "Video Review Tools: Timestamped Feedback Without Chaos",
   desc: "How to give video feedback without endless WhatsApp voice notes: timestamped review tools, shared folders, consolidated notes and a simple approval process.",

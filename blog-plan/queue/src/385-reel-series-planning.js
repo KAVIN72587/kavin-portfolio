@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 384, date: "2027-01-30", slug: "reel-series-planning", cat: "Video",
+  row: 384, date: "2027-01-29", slug: "reel-series-planning", cat: "Video",
   keyword: "reel series ideas",
   title: "Reel Series Ideas: Weekly Formats People Come Back For",
   desc: "How to plan a weekly reel series for your business: choosing a format, naming, consistent style, batching episodes, examples by industry and measuring what works.",

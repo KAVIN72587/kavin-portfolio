@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 359, date: "2027-01-21", slug: "competitor-keywords-ads", cat: "Ads",
+  row: 359, date: "2027-01-20", slug: "competitor-keywords-ads", cat: "Ads",
   keyword: "bidding on competitor keywords",
   title: "Bidding on Competitor Keywords: When It Works, and the Rules",
   desc: "Should you bid on competitors' names in Google Ads? When it works, costs and Quality Score, trademark rules for ad text, ethical limits and better alternatives.",

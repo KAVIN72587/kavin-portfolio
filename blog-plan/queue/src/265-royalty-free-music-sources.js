@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 264, date: "2026-12-21", slug: "royalty-free-music-sources", cat: "Video",
+  row: 264, date: "2026-12-20", slug: "royalty-free-music-sources", cat: "Video",
   keyword: "royalty free music for YouTube business videos",
   title: "Royalty-Free Music for Business Videos: What's Actually Safe",
   desc: "Where safe music for YouTube and business videos comes from: royalty-free versus copyright-free, music libraries, licences for ads and Content ID claims.",

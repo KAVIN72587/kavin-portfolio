@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 362, date: "2027-01-22", slug: "linkedin-lead-gen-forms", cat: "Ads",
+  row: 362, date: "2027-01-21", slug: "linkedin-lead-gen-forms", cat: "Ads",
   keyword: "LinkedIn lead gen forms",
   title: "LinkedIn Lead Gen Forms: Pre-Filled Forms for B2B Leads",
   desc: "How LinkedIn Lead Gen Forms work for B2B: pre-filled profile data, which fields to ask, offers that convert, syncing leads to a CRM and following up fast.",

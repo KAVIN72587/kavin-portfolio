@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 306, date: "2027-01-04", slug: "interior-design-reels", cat: "Video",
+  row: 306, date: "2027-01-03", slug: "interior-design-reels", cat: "Video",
   keyword: "interior design reels",
   title: "Interior Design Reels: Before-and-After and Walkthroughs",
   desc: "Reel ideas for interior designers: before-and-after transformations, walkthroughs, material close-ups, process reels and client stories, filmed and edited well.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 330, date: "2027-01-12", slug: "software-tutorial-video", cat: "Video",
+  row: 330, date: "2027-01-11", slug: "software-tutorial-video", cat: "Video",
   keyword: "software tutorial video editing",
   title: "Software Tutorial Videos: Screen Recordings People Follow",
   desc: "How to make software tutorial videos customers can follow: planning steps, clean screen recordings, zooms and highlights, voiceover, captions and short chapters.",

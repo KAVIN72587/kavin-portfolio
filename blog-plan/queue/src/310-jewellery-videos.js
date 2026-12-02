@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 309, date: "2027-01-05", slug: "jewellery-videos", cat: "Video",
+  row: 309, date: "2027-01-04", slug: "jewellery-videos", cat: "Video",
   keyword: "jewellery video editing",
   title: "Jewellery Video Editing: Sparkle, Scale and Trust in Reels",
   desc: "How to film and edit jewellery videos and reels: lighting for sparkle, showing scale on a model, true gold colour, macro details, pacing and trust for buyers.",

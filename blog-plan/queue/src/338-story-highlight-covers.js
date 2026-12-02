@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 337, date: "2027-01-14", slug: "story-highlight-covers", cat: "Design",
+  row: 337, date: "2027-01-13", slug: "story-highlight-covers", cat: "Design",
   keyword: "Instagram highlight covers design",
   title: "Instagram Highlight Covers That Work Like a Menu",
   desc: "How to design Instagram story highlight covers that work as a menu: choosing highlights, icons or text, brand colours, sizes and keeping highlights useful.",

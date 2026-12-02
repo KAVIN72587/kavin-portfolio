@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 376, date: "2027-01-27", slug: "consistent-social-feed", cat: "Design",
+  row: 376, date: "2027-01-26", slug: "consistent-social-feed", cat: "Design",
   keyword: "consistent Instagram feed design",
   title: "A Consistent Instagram Feed Without a Rigid Grid",
   desc: "How to make your Instagram feed recognisable without rigid grid layouts: brand colours, fonts, templates, photo style, content mix and keeping it easy to maintain.",

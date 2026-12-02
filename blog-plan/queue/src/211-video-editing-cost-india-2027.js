@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 213, date: "2026-12-03", slug: "video-editing-cost-india-2027", cat: "Video",
+  row: 213, date: "2026-12-02", slug: "video-editing-cost-india-2027", cat: "Video",
   keyword: "video editing cost India 2027",
   title: "Video Editing Cost in India (2027): Rates Side by Side",
   desc: "Video editing cost in India for 2027: reels, YouTube, corporate and wedding rates side by side, what changes a quote, and how to compare editors fairly.",

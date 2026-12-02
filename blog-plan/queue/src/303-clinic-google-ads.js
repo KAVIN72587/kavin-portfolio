@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 302, date: "2027-01-02", slug: "clinic-google-ads", cat: "Ads",
+  row: 302, date: "2027-01-01", slug: "clinic-google-ads", cat: "Ads",
   keyword: "Google ads for clinics and doctors",
   title: "Google Ads for Clinics: Patient Searches, Done Responsibly",
   desc: "Google Ads for clinics and doctors: treatment and locality keywords, call ads, healthcare ad policies, honest ad copy, landing pages and tracking appointments.",

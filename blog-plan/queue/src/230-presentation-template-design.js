@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 236, date: "2026-12-09", slug: "presentation-template-design", cat: "Design",
+  row: 236, date: "2026-12-08", slug: "presentation-template-design", cat: "Design",
   keyword: "PowerPoint template design for company",
   title: "Company Presentation Templates Your Team Won't Break",
   desc: "How to design a company PowerPoint or Google Slides template your team can use without breaking it: layouts, master slides, fonts, colours, charts and icons.",

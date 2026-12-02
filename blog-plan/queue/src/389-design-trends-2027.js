@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 388, date: "2027-01-31", slug: "design-trends-2027", cat: "Design",
+  row: 388, date: "2027-01-30", slug: "design-trends-2027", cat: "Design",
   keyword: "graphic design trends 2027 small business",
   title: "Design Trends for 2027: What Small Businesses Should Use",
   desc: "Which graphic design trends small businesses should use in 2027 and which will date fast: authentic photos, bold type, motion, local identity and AI-assisted work.",

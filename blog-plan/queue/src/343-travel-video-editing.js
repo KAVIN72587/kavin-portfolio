@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 342, date: "2027-01-16", slug: "travel-video-editing", cat: "Video",
+  row: 342, date: "2027-01-15", slug: "travel-video-editing", cat: "Video",
   keyword: "travel video editing",
   title: "Travel Video Editing for Hotels, Tours and Creators",
   desc: "How to edit travel videos for hotels, resorts, tour operators and creators: story and structure, pacing, drone shots, colour, music, sound and versions per platform.",

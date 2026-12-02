@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 375, date: "2027-01-27", slug: "brand-film-vs-ad", cat: "Video",
+  row: 375, date: "2027-01-26", slug: "brand-film-vs-ad", cat: "Video",
   keyword: "brand film vs ad",
   title: "Brand Film vs Ad: Different Videos for Different Jobs",
   desc: "Brand film vs ad: how they differ in purpose, length, story, call to action and measurement, when a business needs each, and how one shoot can produce both.",

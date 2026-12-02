@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 248, date: "2026-12-15", slug: "brand-naming-tips", cat: "Design",
+  row: 248, date: "2026-12-14", slug: "brand-naming-tips", cat: "Design",
   keyword: "how to name your business",
   title: "How to Name Your Business: Easy to Say, Spell and Search",
   desc: "How to name your business so it is easy to say, spell and search: naming styles, checking domains and trademarks, Tamil and English names and mistakes to avoid.",

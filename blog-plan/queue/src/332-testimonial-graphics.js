@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 331, date: "2027-01-12", slug: "testimonial-graphics", cat: "Design",
+  row: 331, date: "2027-01-11", slug: "testimonial-graphics", cat: "Design",
   keyword: "testimonial post design",
   title: "Testimonial Post Design: Reviews People Actually Trust",
   desc: "How to design testimonial and review posts people believe: choosing reviews, real names and photos with consent, layout, templates and using them in ads.",

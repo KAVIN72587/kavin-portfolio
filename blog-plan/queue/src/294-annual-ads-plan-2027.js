@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 293, date: "2026-12-30", slug: "annual-ads-plan-2027", cat: "Ads",
+  row: 293, date: "2026-12-29", slug: "annual-ads-plan-2027", cat: "Ads",
   keyword: "advertising plan 2027 small business",
   title: "Your 2027 Advertising Plan: Campaigns Around Your Seasons",
   desc: "How to plan a year of advertising for 2027: mapping your sales seasons, festivals, budgets by month, always-on campaigns, creative planning and quarterly reviews.",

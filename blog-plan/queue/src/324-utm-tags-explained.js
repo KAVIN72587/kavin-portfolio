@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 323, date: "2027-01-09", slug: "utm-tags-explained", cat: "Ads",
+  row: 323, date: "2027-01-08", slug: "utm-tags-explained", cat: "Ads",
   keyword: "UTM tags explained",
   title: "UTM Tags Explained: Know Which Ad or Post Brought the Lead",
   desc: "UTM tags explained for small businesses: what source, medium and campaign mean, how to add them to links, naming rules and reading results in Google Analytics.",

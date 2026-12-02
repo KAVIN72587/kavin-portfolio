@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 288, date: "2026-12-29", slug: "storyboard-for-reels", cat: "Video",
+  row: 288, date: "2026-12-28", slug: "storyboard-for-reels", cat: "Video",
   keyword: "storyboard for reels",
   title: "Storyboard for Reels: A One-Page Plan That Saves Hours",
   desc: "How to storyboard a reel on one page: hook, beats, shots, text and ending, with a simple template that makes filming faster and editing smoother for businesses.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 221, date: "2026-12-12", slug: "vertical-vs-horizontal-shooting", cat: "Video",
+  row: 221, date: "2026-12-11", slug: "vertical-vs-horizontal-shooting", cat: "Video",
   keyword: "shoot vertical or horizontal video for both",
   title: "Vertical or Horizontal? Shooting Once for YouTube and Reels",
   desc: "Should you shoot vertical or horizontal video? How to frame one shoot so it works for YouTube and Reels, with safe zones, 4K cropping and when to film twice.",

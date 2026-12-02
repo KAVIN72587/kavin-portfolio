@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 235, date: "2026-12-08", slug: "click-to-whatsapp-ads", cat: "Ads",
+  row: 235, date: "2026-12-07", slug: "click-to-whatsapp-ads", cat: "Ads",
   keyword: "click to WhatsApp ads",
   title: "Click-to-WhatsApp Ads: Start Chats, Then Win the Sale",
   desc: "How click-to-WhatsApp ads work for small businesses: when they beat forms, setting up the campaign, greeting messages, replying fast and tracking which chats buy.",

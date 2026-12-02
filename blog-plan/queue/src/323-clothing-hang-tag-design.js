@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 322, date: "2027-01-09", slug: "clothing-hang-tag-design", cat: "Print",
+  row: 322, date: "2027-01-08", slug: "clothing-hang-tag-design", cat: "Print",
   keyword: "clothing hang tag design",
   title: "Clothing Hang Tag Design: Tags and Labels for Your Brand",
   desc: "How to design hang tags and labels for clothing brands: what to include, size, paper and finishes, price and size details, care labels and matching your brand.",

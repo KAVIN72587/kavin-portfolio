@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 321, date: "2027-01-09", slug: "video-transitions-when-to-use", cat: "Video",
+  row: 321, date: "2027-01-08", slug: "video-transitions-when-to-use", cat: "Video",
   keyword: "video transitions when to use",
   title: "Video Transitions: Why Most Should Be Plain Cuts",
   desc: "When to use video transitions and when not to: why plain cuts work best, when dissolves and creative transitions help, and how flashy effects cheapen videos.",

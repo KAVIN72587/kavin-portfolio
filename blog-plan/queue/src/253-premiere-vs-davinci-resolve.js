@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 252, date: "2026-12-17", slug: "premiere-vs-davinci-resolve", cat: "Video",
+  row: 252, date: "2026-12-16", slug: "premiere-vs-davinci-resolve", cat: "Video",
   keyword: "Premiere Pro vs DaVinci Resolve for business videos",
   title: "Premiere Pro vs DaVinci Resolve: Which for Business Video?",
   desc: "Premiere Pro vs DaVinci Resolve for business videos: cost, learning curve, colour, audio, teamwork, and whether you need either or should hire an editor instead.",

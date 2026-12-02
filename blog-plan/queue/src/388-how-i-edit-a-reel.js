@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 387, date: "2027-01-31", slug: "how-i-edit-a-reel", cat: "Video",
+  row: 387, date: "2027-01-30", slug: "how-i-edit-a-reel", cat: "Video",
   keyword: "how a reel is edited step by step",
   title: "How a Reel Is Edited, Step by Step: Footage to Final",
   desc: "What happens between sending footage and getting a finished reel: reviewing clips, finding the hook, cutting, captions, sound, colour, exports and revisions.",

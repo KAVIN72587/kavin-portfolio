@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 336, date: "2027-01-14", slug: "whatsapp-video-quality", cat: "Video",
+  row: 336, date: "2027-01-13", slug: "whatsapp-video-quality", cat: "Video",
   keyword: "WhatsApp video quality compressed",
   title: "Blurry Videos on WhatsApp? How to Send Them Sharp",
   desc: "Why videos look blurry on WhatsApp and how to send them sharp: compression, HD and document options, export settings, cloud links and sharing with clients.",

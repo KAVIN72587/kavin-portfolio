@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 316, date: "2027-01-07", slug: "brand-photography-shot-list", cat: "Design",
+  row: 316, date: "2027-01-06", slug: "brand-photography-shot-list", cat: "Design",
   keyword: "brand photography shot list",
   title: "Brand Photography Shot List: Photos Your Design Will Need",
   desc: "A brand photography shot list for small businesses: team, workplace, products, process, customers and details, so websites, posts, ads and brochures use real images.",

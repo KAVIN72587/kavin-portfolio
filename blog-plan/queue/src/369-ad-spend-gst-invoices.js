@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 368, date: "2027-01-24", slug: "ad-spend-gst-invoices", cat: "Ads",
+  row: 368, date: "2027-01-23", slug: "ad-spend-gst-invoices", cat: "Ads",
   keyword: "GST on Facebook and Google ads India",
   title: "GST on Facebook and Google Ads in India: Keep It Tidy",
   desc: "GST on Meta and Google ad spend in India: adding your GSTIN, downloading invoices, separating ad spend from management fees and keeping records for your accountant.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 272, date: "2026-12-23", slug: "meta-learning-phase", cat: "Ads",
+  row: 272, date: "2026-12-22", slug: "meta-learning-phase", cat: "Ads",
   keyword: "Meta ads learning phase",
   title: "Meta Ads Learning Phase: Why Week One Swings So Much",
   desc: "The Meta ads learning phase explained: why results swing in the first week, what resets learning, when to make changes and how to exit learning faster.",

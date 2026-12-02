@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 301, date: "2027-01-02", slug: "linkedin-carousel-design", cat: "Design",
+  row: 301, date: "2027-01-01", slug: "linkedin-carousel-design", cat: "Design",
   keyword: "LinkedIn carousel design",
   title: "LinkedIn Carousel Design: Document Posts Read to the End",
   desc: "How to design LinkedIn carousel document posts people swipe to the end: hook slide, one idea per slide, readable type, branding, final slide and PDF export tips.",

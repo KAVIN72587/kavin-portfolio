@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 352, date: "2027-01-19", slug: "shop-window-graphics", cat: "Print",
+  row: 352, date: "2027-01-18", slug: "shop-window-graphics", cat: "Print",
   keyword: "shop window graphics",
   title: "Shop Window Graphics That Pull People In",
   desc: "How to design shop window graphics that attract passers-by without blocking the view: vinyl types, layout, offers, hours, frosting and seasonal displays.",

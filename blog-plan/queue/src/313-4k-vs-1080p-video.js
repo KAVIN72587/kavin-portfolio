@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 312, date: "2027-01-06", slug: "4k-vs-1080p-video", cat: "Video",
+  row: 312, date: "2027-01-05", slug: "4k-vs-1080p-video", cat: "Video",
   keyword: "4K vs 1080p for social media video",
   title: "4K vs 1080p for Social Media: When 4K Actually Helps",
   desc: "4K vs 1080p for business and social media videos: when shooting 4K helps with cropping and quality, when it only fills storage, and what to export for each platform.",

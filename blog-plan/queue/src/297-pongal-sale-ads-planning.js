@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 296, date: "2026-12-31", slug: "pongal-sale-ads-planning", cat: "Ads",
+  row: 296, date: "2026-12-30", slug: "pongal-sale-ads-planning", cat: "Ads",
   keyword: "Pongal sale ads",
   title: "Pongal Sale Ads: Plan Festival Campaigns Before Costs Rise",
   desc: "How to plan Pongal sale ads on Meta and Google: when to start, offers that work, creatives with local flavour, budgets, targeting and following up festival leads.",

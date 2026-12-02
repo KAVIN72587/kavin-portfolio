@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 300, date: "2027-01-02", slug: "batch-shooting-day", cat: "Video",
+  row: 300, date: "2027-01-01", slug: "batch-shooting-day", cat: "Video",
   keyword: "batch shooting content day",
   title: "Batch Shooting: Film a Month of Reels in One Day",
   desc: "How to batch shoot a month of reels in one day: planning topics, scripts and outfits, setting up once, a shot schedule, what to film and handing off to an editor.",

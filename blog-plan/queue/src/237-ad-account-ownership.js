@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 241, date: "2026-12-11", slug: "ad-account-ownership", cat: "Ads",
+  row: 241, date: "2026-12-10", slug: "ad-account-ownership", cat: "Ads",
   keyword: "who owns the ad account",
   title: "Who Owns Your Ad Account? Keep Ads in Your Business Name",
   desc: "Who should own your Meta and Google ad accounts, pixels and pages: why they must be in your business name, how to give agencies access, and how to get them back.",

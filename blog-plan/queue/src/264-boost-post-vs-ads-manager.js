@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 263, date: "2026-12-20", slug: "boost-post-vs-ads-manager", cat: "Ads",
+  row: 263, date: "2026-12-19", slug: "boost-post-vs-ads-manager", cat: "Ads",
   keyword: "boost post vs Ads Manager",
   title: "Boost Post vs Ads Manager: Why Boosting Usually Costs More",
   desc: "Boost post vs Meta Ads Manager: what the Boost button does, why it often brings likes instead of leads, when boosting is fine and what Ads Manager does better.",

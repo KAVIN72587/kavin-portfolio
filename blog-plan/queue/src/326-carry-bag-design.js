@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 325, date: "2027-01-10", slug: "carry-bag-design", cat: "Print",
+  row: 325, date: "2027-01-09", slug: "carry-bag-design", cat: "Print",
   keyword: "carry bag design for shop",
   title: "Carry Bag Design for Shops: Bags That Act as Walking Adverts",
   desc: "How to design carry bags for shops: materials, sizes, logo placement, colours, reusability, printing methods and local rules, so every bag advertises your brand.",

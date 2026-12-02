@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 276, date: "2026-12-25", slug: "green-screen-editing", cat: "Video",
+  row: 276, date: "2026-12-24", slug: "green-screen-editing", cat: "Video",
   keyword: "green screen video editing tips",
   title: "Green Screen Video Tips: Light and Shoot for a Clean Key",
   desc: "Green screen tips for business videos: lighting the screen and the presenter, distance, clothing, camera settings and editing for a clean, natural-looking key.",

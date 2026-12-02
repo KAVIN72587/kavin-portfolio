@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 383, date: "2027-01-29", slug: "ad-scheduling-dayparting", cat: "Ads",
+  row: 383, date: "2027-01-28", slug: "ad-scheduling-dayparting", cat: "Ads",
   keyword: "ad scheduling dayparting",
   title: "Ad Scheduling: Run Ads at the Hours You Can Answer",
   desc: "Ad scheduling and dayparting explained: matching ads to the hours you can answer, finding the best times from data, and Meta and Google options and limits.",

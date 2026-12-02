@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 244, date: "2026-12-13", slug: "hoarding-billboard-design", cat: "Print",
+  row: 244, date: "2026-12-12", slug: "hoarding-billboard-design", cat: "Print",
   keyword: "hoarding design tips",
   title: "Hoarding Design Tips: Billboards Read in Three Seconds",
   desc: "Hoarding and billboard design tips: a few words, huge text, strong contrast, one image and a simple call to action that drivers can read in three seconds in traffic.",

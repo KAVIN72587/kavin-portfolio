@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 354, date: "2027-01-20", slug: "ai-voiceover-vs-human", cat: "Video",
+  row: 354, date: "2027-01-19", slug: "ai-voiceover-vs-human", cat: "Video",
   keyword: "AI voiceover vs human voice",
   title: "AI Voiceover vs a Human Voice: Where Each Works",
   desc: "AI voiceover vs human voice artists for business videos: where AI voices are good enough, where people notice, Tamil and English quality, rights and costs.",

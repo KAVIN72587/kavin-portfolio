@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 320, date: "2027-01-08", slug: "ga4-key-events-for-ads", cat: "Ads",
+  row: 320, date: "2027-01-07", slug: "ga4-key-events-for-ads", cat: "Ads",
   keyword: "GA4 key events for ads",
   title: "GA4 Key Events for Ads: Mark the Actions That Matter",
   desc: "How to set up GA4 key events for ads: choosing which actions count, forms, calls, WhatsApp and purchases, linking to Google Ads and avoiding misleading conversions.",

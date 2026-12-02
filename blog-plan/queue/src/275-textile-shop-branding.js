@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 274, date: "2026-12-24", slug: "textile-shop-branding", cat: "Design",
+  row: 274, date: "2026-12-23", slug: "textile-shop-branding", cat: "Design",
   keyword: "textile shop branding",
   title: "Textile Shop Branding: Bags, Boards and Tags That Sell",
   desc: "Branding for saree and clothing shops: logo, signboards, carry bags, price tags, festival campaigns, WhatsApp catalogues and Instagram for textile retailers.",

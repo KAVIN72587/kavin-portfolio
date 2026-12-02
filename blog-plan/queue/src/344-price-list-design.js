@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 343, date: "2027-01-16", slug: "price-list-design", cat: "Design",
+  row: 343, date: "2027-01-15", slug: "price-list-design", cat: "Design",
   keyword: "price list design",
   title: "Price List Design: Rate Cards Customers Understand",
   desc: "How to design price lists and rate cards customers understand: grouping, clear prices, packages, inclusions, notes and versions for print, WhatsApp and Instagram.",

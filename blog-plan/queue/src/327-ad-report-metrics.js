@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 326, date: "2027-01-10", slug: "ad-report-metrics", cat: "Ads",
+  row: 326, date: "2027-01-09", slug: "ad-report-metrics", cat: "Ads",
   keyword: "how to read an ads report",
   title: "How to Read an Ads Report: The Five Numbers That Matter",
   desc: "How to read a weekly ads report: the five numbers that matter, spend, results, cost per result, conversion rate and revenue, and which vanity metrics to ignore.",

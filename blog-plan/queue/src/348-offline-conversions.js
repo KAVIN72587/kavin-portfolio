@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 347, date: "2027-01-17", slug: "offline-conversions", cat: "Ads",
+  row: 347, date: "2027-01-16", slug: "offline-conversions", cat: "Ads",
   keyword: "offline conversions Meta Google",
   title: "Offline Conversions: Tell Meta and Google Which Leads Paid",
   desc: "Offline conversions explained: how telling Meta and Google which leads became customers improves targeting, what data is needed, privacy, setup and common pitfalls.",

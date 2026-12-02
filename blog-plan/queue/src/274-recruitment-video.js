@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 273, date: "2026-12-24", slug: "recruitment-video", cat: "Video",
+  row: 273, date: "2026-12-23", slug: "recruitment-video", cat: "Video",
   keyword: "recruitment video for company",
   title: "Recruitment Videos That Show Real Teams and Real Work",
   desc: "How to make a recruitment video that attracts the right candidates: real teams, real work, honest culture, length, filming tips and where to post hiring videos.",

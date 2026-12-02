@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 269, date: "2026-12-22", slug: "local-radius-targeting", cat: "Ads",
+  row: 269, date: "2026-12-21", slug: "local-radius-targeting", cat: "Ads",
   keyword: "local ads radius targeting",
   title: "Local Ads Radius Targeting: Reach People Who Can Visit",
   desc: "How radius targeting works for local Meta and Google ads: choosing the right distance, Chennai traffic realities, pin drops, excluding areas and testing results.",

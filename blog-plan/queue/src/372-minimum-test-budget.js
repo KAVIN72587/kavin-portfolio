@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 371, date: "2027-01-25", slug: "minimum-test-budget", cat: "Ads",
+  row: 371, date: "2027-01-24", slug: "minimum-test-budget", cat: "Ads",
   keyword: "minimum budget to test ads",
   title: "Minimum Budget to Test Ads: How Small Can You Start?",
   desc: "How small an ad test budget can be and still teach you something: enough results to learn, one channel and offer, test length, and what a failed test reveals.",

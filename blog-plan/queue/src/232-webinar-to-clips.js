@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 219, date: "2026-12-10", slug: "webinar-to-clips", cat: "Video",
+  row: 219, date: "2026-12-09", slug: "webinar-to-clips", cat: "Video",
   keyword: "turn webinar into short clips",
   title: "Turning a Webinar into Short Clips: Ten from One Session",
   desc: "How to turn a recorded webinar, talk or live session into ten useful short clips: finding moments, reframing, captions, hooks and a posting plan that works.",

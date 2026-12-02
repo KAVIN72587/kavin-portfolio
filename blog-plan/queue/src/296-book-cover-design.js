@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 295, date: "2026-12-31", slug: "book-cover-design", cat: "Design",
+  row: 295, date: "2026-12-30", slug: "book-cover-design", cat: "Design",
   keyword: "book cover design India",
   title: "Book Cover Design: Covers That Sell as Thumbnails Too",
   desc: "Book cover design for Indian authors: genre cues, titles readable as thumbnails, Tamil and English covers, spine and back cover, print specs and ebook versions.",

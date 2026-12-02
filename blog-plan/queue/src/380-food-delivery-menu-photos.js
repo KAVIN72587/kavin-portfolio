@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 379, date: "2027-01-28", slug: "food-delivery-menu-photos", cat: "Design",
+  row: 379, date: "2027-01-27", slug: "food-delivery-menu-photos", cat: "Design",
   keyword: "food delivery app menu images",
   title: "Food Delivery Menu Images: Dish Photos That Get Orders",
   desc: "How restaurants can design menu images and banners for food delivery apps: dish photos, consistency, thumbnails, offers, platform rules and honest portions.",

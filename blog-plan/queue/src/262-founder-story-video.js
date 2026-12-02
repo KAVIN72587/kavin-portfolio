@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 261, date: "2026-12-20", slug: "founder-story-video", cat: "Video",
+  row: 261, date: "2026-12-19", slug: "founder-story-video", cat: "Video",
   keyword: "founder story video",
   title: "Founder Story Videos That Sound Like a Real Person",
   desc: "How to make a founder story video that sounds like a real person: finding the story, interview questions, filming on a budget, b-roll, length and editing tips.",

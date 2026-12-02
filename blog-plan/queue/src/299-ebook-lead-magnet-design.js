@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 298, date: "2027-01-01", slug: "ebook-lead-magnet-design", cat: "Design",
+  row: 298, date: "2026-12-31", slug: "ebook-lead-magnet-design", cat: "Design",
   keyword: "ebook lead magnet design",
   title: "Ebook Lead Magnet Design: A Free Guide People Actually Read",
   desc: "How to design an ebook or PDF lead magnet people download and read: choosing a useful topic, structure, layout, phone-friendly pages, cover and calls to action.",

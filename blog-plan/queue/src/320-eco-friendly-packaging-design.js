@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 319, date: "2027-01-08", slug: "eco-friendly-packaging-design", cat: "Print",
+  row: 319, date: "2027-01-07", slug: "eco-friendly-packaging-design", cat: "Print",
   keyword: "eco friendly packaging design India",
   title: "Eco-Friendly Packaging Design: Greener, Not Greenwashed",
   desc: "Eco-friendly packaging design for Indian brands: materials, reducing packaging, inks and finishes, honest environmental claims, cost and what customers notice.",

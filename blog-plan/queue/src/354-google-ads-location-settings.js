@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 353, date: "2027-01-19", slug: "google-ads-location-settings", cat: "Ads",
+  row: 353, date: "2027-01-18", slug: "google-ads-location-settings", cat: "Ads",
   keyword: "Google ads location targeting presence",
   title: "Google Ads Location Settings: Stop Paying for Wrong Cities",
   desc: "The Google Ads location setting that wastes budget: presence versus interest, checking where clicks come from, exclusions and local settings.",

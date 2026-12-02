@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 378, date: "2027-01-28", slug: "wedding-functions-video-edits", cat: "Video",
+  row: 378, date: "2027-01-27", slug: "wedding-functions-video-edits", cat: "Video",
   keyword: "haldi mehendi sangeet video edits",
   title: "Wedding Function Videos: Separate Edits for Every Event",
   desc: "How to edit videos for every wedding function: engagement, haldi, mehendi, sangeet, wedding and reception, with reels, highlights, music and delivery timelines.",

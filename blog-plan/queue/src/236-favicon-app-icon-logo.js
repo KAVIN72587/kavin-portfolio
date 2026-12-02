@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 240, date: "2026-12-11", slug: "favicon-app-icon-logo", cat: "Design",
+  row: 240, date: "2026-12-10", slug: "favicon-app-icon-logo", cat: "Design",
   keyword: "favicon and app icon from logo",
   title: "Favicons and App Icons: Making Your Logo Work at 16px",
   desc: "How to turn your logo into a favicon, app icon and profile picture that stay clear at tiny sizes: simplifying, sizes and formats, padding and testing on phones.",

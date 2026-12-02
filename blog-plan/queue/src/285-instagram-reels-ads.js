@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 284, date: "2026-12-27", slug: "instagram-reels-ads", cat: "Ads",
+  row: 284, date: "2026-12-26", slug: "instagram-reels-ads", cat: "Ads",
   keyword: "Instagram Reels ads",
   title: "Instagram Reels Ads: Ads That Look Like Reels, Not Ads",
   desc: "How Instagram Reels ads work: native-looking creative, hooks, captions, safe zones, music licensing, turning organic reels into ads and measuring results.",

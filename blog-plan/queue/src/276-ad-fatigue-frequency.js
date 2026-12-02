@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 275, date: "2026-12-24", slug: "ad-fatigue-frequency", cat: "Ads",
+  row: 275, date: "2026-12-23", slug: "ad-fatigue-frequency", cat: "Ads",
   keyword: "ad fatigue frequency",
   title: "Ad Fatigue and Frequency: When People Tire of Your Ads",
   desc: "Ad fatigue explained: how frequency affects Meta ad results, signs people are tired of your ad, and how to refresh creatives and audiences before costs climb.",

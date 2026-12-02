@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 232, date: "2026-12-07", slug: "colour-codes-cmyk-rgb-pantone", cat: "Design",
+  row: 232, date: "2026-12-06", slug: "colour-codes-cmyk-rgb-pantone", cat: "Design",
   keyword: "CMYK RGB HEX Pantone explained",
   title: "CMYK, RGB, HEX and Pantone Explained for Business Owners",
   desc: "CMYK, RGB, HEX and Pantone explained simply: which colour code goes where, why brand colours shift between screen and print, and how to keep them consistent.",

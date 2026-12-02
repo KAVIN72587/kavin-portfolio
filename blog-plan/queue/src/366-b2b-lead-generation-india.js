@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 365, date: "2027-01-23", slug: "b2b-lead-generation-india", cat: "Ads",
+  row: 365, date: "2027-01-22", slug: "b2b-lead-generation-india", cat: "Ads",
   keyword: "B2B lead generation India",
   title: "B2B Lead Generation in India: Ads, Content and Follow-Up",
   desc: "B2B lead generation for Indian businesses: Google Search, LinkedIn ads, content offers, account-based targeting, long sales cycles, nurturing and measuring pipeline.",

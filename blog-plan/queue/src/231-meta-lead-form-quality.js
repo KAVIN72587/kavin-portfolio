@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 237, date: "2026-12-09", slug: "meta-lead-form-quality", cat: "Ads",
+  row: 237, date: "2026-12-08", slug: "meta-lead-form-quality", cat: "Ads",
   keyword: "Facebook lead ads junk leads",
   title: "Facebook Lead Ads Bringing Junk Leads? How to Fix It",
   desc: "Why Facebook and Instagram lead ads bring fake or junk leads, and how to fix it: higher-intent forms, qualifying questions, better targeting and faster follow-up.",

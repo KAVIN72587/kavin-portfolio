@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 307, date: "2027-01-04", slug: "logo-trademark-search-india", cat: "Design",
+  row: 307, date: "2027-01-03", slug: "logo-trademark-search-india", cat: "Design",
   keyword: "trademark search before logo design India",
   title: "Trademark Search Before Logo Design in India: Check First",
   desc: "Why to check trademarks before investing in a name and logo in India: searching the registry, similar marks, classes, when to hire an attorney and what designers do.",

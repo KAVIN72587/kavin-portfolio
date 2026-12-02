@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 311, date: "2027-01-05", slug: "ecommerce-roas-explained", cat: "Ads",
+  row: 311, date: "2027-01-04", slug: "ecommerce-roas-explained", cat: "Ads",
   keyword: "ROAS explained ecommerce",
   title: "ROAS Explained for Ecommerce: Margins and Break-Even",
   desc: "ROAS explained for ecommerce stores: how return on ad spend is calculated, why margins decide your break-even ROAS, repeat customers and judging ads properly.",

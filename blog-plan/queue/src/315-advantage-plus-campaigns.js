@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 314, date: "2027-01-06", slug: "advantage-plus-campaigns", cat: "Ads",
+  row: 314, date: "2027-01-05", slug: "advantage-plus-campaigns", cat: "Ads",
   keyword: "Advantage+ campaigns explained",
   title: "Meta Advantage+ Campaigns Explained: When to Trust Them",
   desc: "Meta Advantage+ campaigns explained for small businesses: what the automation decides, what it needs to work, when it beats manual setups and when to keep control.",

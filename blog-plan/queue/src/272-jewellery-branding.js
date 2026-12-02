@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 271, date: "2026-12-23", slug: "jewellery-branding", cat: "Design",
+  row: 271, date: "2026-12-22", slug: "jewellery-branding", cat: "Design",
   keyword: "jewellery shop branding",
   title: "Jewellery Shop Branding That Signals Trust and Craft",
   desc: "Jewellery shop branding that signals trust and craft: logo, colours, packaging, certificates, showroom signage, photography and social media for jewellers.",

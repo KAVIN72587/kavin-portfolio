@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 303, date: "2027-01-03", slug: "gym-fitness-reels", cat: "Video",
+  row: 303, date: "2027-01-02", slug: "gym-fitness-reels", cat: "Video",
   keyword: "gym reels ideas",
   title: "Gym Reels Ideas That Bring Walk-Ins in January",
   desc: "Gym and fitness reel ideas that bring enquiries: trainer tips, member stories, class previews, facility tours, challenges and how to film and edit them well.",

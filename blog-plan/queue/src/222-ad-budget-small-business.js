@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 231, date: "2026-12-06", slug: "ad-budget-small-business", cat: "Ads",
+  row: 231, date: "2026-12-05", slug: "ad-budget-small-business", cat: "Ads",
   keyword: "how much to spend on ads small business",
   title: "How Much Should a Small Business Spend on Ads?",
   desc: "How much a small business should spend on ads each month: working backwards from customer value, test budgets, management fees and when to increase spend.",

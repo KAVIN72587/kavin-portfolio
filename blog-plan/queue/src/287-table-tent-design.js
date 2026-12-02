@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 286, date: "2026-12-28", slug: "table-tent-design", cat: "Print",
+  row: 286, date: "2026-12-27", slug: "table-tent-design", cat: "Print",
   keyword: "table tent design for restaurants",
   title: "Table Tent Design: Small Cards That Sell Specials",
   desc: "Table tent design for restaurants and cafés: what to promote, sizes, readable layouts, QR codes for menus and reviews, durable materials and seasonal swaps.",

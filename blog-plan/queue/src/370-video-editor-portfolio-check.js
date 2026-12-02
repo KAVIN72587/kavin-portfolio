@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 369, date: "2027-01-25", slug: "video-editor-portfolio-check", cat: "Video",
+  row: 369, date: "2027-01-24", slug: "video-editor-portfolio-check", cat: "Video",
   keyword: "how to check a video editor portfolio",
   title: "How to Check a Video Editor's Portfolio Before Hiring",
   desc: "How to judge a video editor's portfolio: relevance to your videos, hooks, pacing, audio, captions, colour, consistency, and questions to ask before hiring.",

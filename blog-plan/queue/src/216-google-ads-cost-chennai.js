@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 227, date: "2026-12-04", slug: "google-ads-cost-chennai", cat: "Ads",
+  row: 227, date: "2026-12-03", slug: "google-ads-cost-chennai", cat: "Ads",
   keyword: "Google ads cost per click Chennai",
   title: "Google Ads Cost per Click in Chennai: What Decides It",
   desc: "What Google Ads cost per click in Chennai: why some keywords cost ₹10 and others ₹200, what decides the price, and how to set a monthly budget that brings leads.",

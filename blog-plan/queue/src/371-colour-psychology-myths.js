@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 370, date: "2027-01-25", slug: "colour-psychology-myths", cat: "Design",
+  row: 370, date: "2027-01-24", slug: "colour-psychology-myths", cat: "Design",
   keyword: "colour psychology in branding",
   title: "Colour Psychology in Branding: What's Real and What's Myth",
   desc: "Colour psychology in branding without the myths: what colour really influences, cultural meanings in India, standing out from competitors and practical choices.",

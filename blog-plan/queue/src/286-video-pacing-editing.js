@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 285, date: "2026-12-28", slug: "video-pacing-editing", cat: "Video",
+  row: 285, date: "2026-12-27", slug: "video-pacing-editing", cat: "Video",
   keyword: "video pacing editing",
   title: "Video Pacing: Why Some Videos Feel Slow and How Cuts Fix It",
   desc: "Why some videos feel slow and others fly by: pacing in editing, cutting pauses, varying shots, rhythm with music, when to slow down and pacing for each platform.",

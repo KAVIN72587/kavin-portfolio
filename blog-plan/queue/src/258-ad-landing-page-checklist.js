@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 257, date: "2026-12-18", slug: "ad-landing-page-checklist", cat: "Ads",
+  row: 257, date: "2026-12-17", slug: "ad-landing-page-checklist", cat: "Ads",
   keyword: "landing page for ads checklist",
   title: "Landing Page Checklist for Ads: What the Page Needs",
   desc: "A landing page checklist for Meta and Google ads: matching the ad, one clear offer, speed, proof, forms, WhatsApp and call buttons, tracking and mobile layout.",

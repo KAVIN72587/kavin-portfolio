@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 214, date: "2026-12-05", slug: "reels-batch-editing-monthly", cat: "Video",
+  row: 214, date: "2026-12-04", slug: "reels-batch-editing-monthly", cat: "Video",
   keyword: "monthly reels editing package what's included",
   title: "Monthly Reels Editing Packages: What a Fair One Covers",
   desc: "What a fair monthly reels editing package includes: how many reels a month, captions, music, revisions and turnaround, and how to tell if a package suits you.",

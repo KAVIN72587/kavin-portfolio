@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 250, date: "2026-12-16", slug: "tagline-writing", cat: "Design",
+  row: 250, date: "2026-12-15", slug: "tagline-writing", cat: "Design",
   keyword: "how to write a business tagline",
   title: "How to Write a Business Tagline That Says What You Do",
   desc: "How to write a business tagline that says what you do: clear over clever, length, Tamil and English lines, strong and weak examples, and where to use them.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 278, date: "2026-12-25", slug: "google-ads-quality-score", cat: "Ads",
+  row: 278, date: "2026-12-24", slug: "google-ads-quality-score", cat: "Ads",
   keyword: "Google ads Quality Score",
   title: "Google Ads Quality Score: Pay Less by Being More Relevant",
   desc: "Google Ads Quality Score explained: expected click-through rate, ad relevance and landing page experience, and practical ways to raise it and lower your costs.",

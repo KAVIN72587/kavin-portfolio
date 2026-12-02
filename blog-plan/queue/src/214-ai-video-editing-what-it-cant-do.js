@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 209, date: "2026-12-04", slug: "ai-video-editing-what-it-cant-do", cat: "Video",
+  row: 209, date: "2026-12-03", slug: "ai-video-editing-what-it-cant-do", cat: "Video",
   keyword: "AI video editing vs human editor",
   title: "AI Video Editing vs a Human Editor: What AI Can't Do",
   desc: "AI video editing vs a human editor: what AI tools now do well, where they still fall short on story, taste and judgement, and how to combine the two sensibly.",

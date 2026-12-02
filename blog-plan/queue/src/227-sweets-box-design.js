@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 234, date: "2026-12-08", slug: "sweets-box-design", cat: "Print",
+  row: 234, date: "2026-12-07", slug: "sweets-box-design", cat: "Print",
   keyword: "sweet box design",
   title: "Sweet Box Design for Pongal, Weddings and Gifting",
   desc: "How to design sweet boxes for Pongal, Diwali, weddings and corporate gifting: box types, branding, labels, food safety details and designs people keep and reuse.",

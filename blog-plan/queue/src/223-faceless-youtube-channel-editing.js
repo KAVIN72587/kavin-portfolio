@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 210, date: "2026-12-07", slug: "faceless-youtube-channel-editing", cat: "Video",
+  row: 210, date: "2026-12-06", slug: "faceless-youtube-channel-editing", cat: "Video",
   keyword: "faceless YouTube channel video editing",
   title: "Editing a Faceless YouTube Channel: Voice, Stock, Motion",
   desc: "How to edit videos for a faceless YouTube channel: voiceover, stock footage, motion graphics, pacing and avoiding the reused-content problems that hurt channels.",

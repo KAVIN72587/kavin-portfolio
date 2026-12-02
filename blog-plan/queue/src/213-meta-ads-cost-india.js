@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 225, date: "2026-12-03", slug: "meta-ads-cost-india", cat: "Ads",
+  row: 225, date: "2026-12-02", slug: "meta-ads-cost-india", cat: "Ads",
   keyword: "Meta ads cost India",
   title: "Meta Ads Cost in India: What You Really Pay per Lead",
   desc: "What Facebook and Instagram ads really cost in India: how Meta's auction sets prices, cost per lead by type of business, and how to set a budget that can work.",

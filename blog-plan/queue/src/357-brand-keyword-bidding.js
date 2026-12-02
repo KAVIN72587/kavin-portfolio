@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 356, date: "2027-01-20", slug: "brand-keyword-bidding", cat: "Ads",
+  row: 356, date: "2027-01-19", slug: "brand-keyword-bidding", cat: "Ads",
   keyword: "should I bid on my brand name Google ads",
   title: "Should You Bid on Your Own Brand Name in Google Ads?",
   desc: "Should you pay for ads on your own brand name? When brand campaigns protect you from competitors, when they waste money, costs, testing and measuring true value.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 340, date: "2027-01-15", slug: "google-business-profile-photos", cat: "Design",
+  row: 340, date: "2027-01-14", slug: "google-business-profile-photos", cat: "Design",
   keyword: "Google Business Profile photos and cover",
   title: "Google Business Profile Photos That Bring More Calls",
   desc: "Which photos to add to your Google Business Profile: logo, cover, exterior, interior, team, products and work, plus sizes, quality, updates and what to avoid.",

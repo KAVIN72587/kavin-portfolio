@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 230, date: "2026-12-06", slug: "email-signature-design", cat: "Design",
+  row: 230, date: "2026-12-05", slug: "email-signature-design", cat: "Design",
   keyword: "email signature design",
   title: "Email Signature Design: A Clean One for Every Inbox",
   desc: "How to design a professional email signature that works in Gmail, Outlook and on phones: what to include, logo sizes, colours, links and mistakes to avoid.",

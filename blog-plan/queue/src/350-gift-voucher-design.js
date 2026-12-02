@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 349, date: "2027-01-18", slug: "gift-voucher-design", cat: "Print",
+  row: 349, date: "2027-01-17", slug: "gift-voucher-design", cat: "Print",
   keyword: "gift voucher design",
   title: "Gift Voucher Design: Vouchers That Look Worth Giving",
   desc: "How to design gift vouchers that look worth giving: layout, value and validity, unique codes, terms, envelopes, digital vouchers and promoting them for festivals.",

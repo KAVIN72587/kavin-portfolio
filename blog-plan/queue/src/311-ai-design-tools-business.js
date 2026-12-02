@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 310, date: "2027-01-05", slug: "ai-design-tools-business", cat: "Design",
+  row: 310, date: "2027-01-04", slug: "ai-design-tools-business", cat: "Design",
   keyword: "AI design tools for small business",
   title: "AI Design Tools for Small Business: Uses and Limits",
   desc: "What AI design tools do well for small businesses, where they fall short on brand, accuracy and originality, and how to combine them with a designer sensibly.",

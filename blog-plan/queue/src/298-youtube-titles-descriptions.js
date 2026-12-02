@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 297, date: "2027-01-01", slug: "youtube-titles-descriptions", cat: "Video",
+  row: 297, date: "2026-12-31", slug: "youtube-titles-descriptions", cat: "Video",
   keyword: "YouTube title and description SEO",
   title: "YouTube Titles and Descriptions That Help Videos Get Found",
   desc: "How to write YouTube titles, descriptions and tags that help videos get found: keywords, curiosity, length, chapters, links and matching the thumbnail promise.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 377, date: "2027-01-27", slug: "google-display-ads-worth-it", cat: "Ads",
+  row: 377, date: "2027-01-26", slug: "google-display-ads-worth-it", cat: "Ads",
   keyword: "Google display ads worth it",
   title: "Are Google Display Ads Worth It? Where Banner Ads Help",
   desc: "Are Google Display ads worth it for small businesses? Where banner ads help, such as retargeting and awareness, where they waste money, placements and creatives.",

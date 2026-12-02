@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 380, date: "2027-01-28", slug: "meta-ads-placements", cat: "Ads",
+  row: 380, date: "2027-01-27", slug: "meta-ads-placements", cat: "Ads",
   keyword: "Meta ads placements",
   title: "Meta Ads Placements: Feed, Stories, Reels and the Rest",
   desc: "Meta ads placements explained: Facebook and Instagram feeds, Stories, Reels, Messenger and Audience Network, automatic vs manual placements and creatives for each.",

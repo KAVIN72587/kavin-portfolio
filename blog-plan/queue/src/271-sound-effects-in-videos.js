@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 270, date: "2026-12-23", slug: "sound-effects-in-videos", cat: "Video",
+  row: 270, date: "2026-12-22", slug: "sound-effects-in-videos", cat: "Video",
   keyword: "sound effects in video editing",
   title: "Sound Effects in Video Editing: Sound That Holds Attention",
   desc: "How sound effects improve business videos: whooshes, pops, room tone and ambience, when to use them, when they distract, and mixing them with voice and music.",

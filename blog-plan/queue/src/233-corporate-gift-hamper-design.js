@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 238, date: "2026-12-10", slug: "corporate-gift-hamper-design", cat: "Print",
+  row: 238, date: "2026-12-09", slug: "corporate-gift-hamper-design", cat: "Print",
   keyword: "corporate gift hamper design",
   title: "Corporate Gift Hamper Design That Isn't Promotional Junk",
   desc: "How to design corporate gift hampers that clients keep: box and sleeve design, subtle branding, the card inside, packing, Pongal and New Year timing, and budgets.",

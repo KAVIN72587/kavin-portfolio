@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 304, date: "2027-01-03", slug: "annual-report-design", cat: "Print",
+  row: 304, date: "2027-01-02", slug: "annual-report-design", cat: "Print",
   keyword: "annual report design",
   title: "Annual Report Design: Reports People Can Actually Follow",
   desc: "How to design annual and CSR reports people can follow: structure, highlights, charts, photos, typography, accessible PDFs and print versions for stakeholders.",

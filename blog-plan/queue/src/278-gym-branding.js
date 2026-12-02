@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 277, date: "2026-12-25", slug: "gym-branding", cat: "Design",
+  row: 277, date: "2026-12-24", slug: "gym-branding", cat: "Design",
   keyword: "gym branding and logo",
   title: "Gym Branding and Logo: An Identity for Walls, Tees and Reels",
   desc: "Gym branding and logo design: choosing a personality, logos that work on walls and T-shirts, colours, signage, merchandise and social media templates for gyms.",

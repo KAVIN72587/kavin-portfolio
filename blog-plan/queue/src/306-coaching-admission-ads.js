@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 305, date: "2027-01-03", slug: "coaching-admission-ads", cat: "Ads",
+  row: 305, date: "2027-01-02", slug: "coaching-admission-ads", cat: "Ads",
   keyword: "coaching centre admission ads",
   title: "Coaching Centre Admission Ads: Plan Around the Season",
   desc: "How coaching centres and tuition classes can plan admission ads: timing around exams and results, Meta and Google, parent-focused creatives, demos and follow-up.",
