@@ -2343,6 +2343,50 @@
     "words": 900
   },
   {
+    "row": 285,
+    "date": "2026-12-28",
+    "slug": "video-pacing-editing",
+    "cat": "Video",
+    "title": "Video Pacing: Why Some Videos Feel Slow and How Cuts Fix It",
+    "cardTitle": "Why your video feels slow",
+    "card": "Same footage, same length, but one version drags and the other flies. Pacing is the difference.",
+    "minutes": 5,
+    "words": 918
+  },
+  {
+    "row": 286,
+    "date": "2026-12-28",
+    "slug": "table-tent-design",
+    "cat": "Print",
+    "title": "Table Tent Design: Small Cards That Sell Specials",
+    "cardTitle": "Table tents that sell while guests wait",
+    "card": "Guests look at the table while waiting for food. How a small table card can sell specials, desserts and reviews.",
+    "minutes": 5,
+    "words": 912
+  },
+  {
+    "row": 287,
+    "date": "2026-12-28",
+    "slug": "why-ads-stopped-working",
+    "cat": "Ads",
+    "title": "Why Did My Ads Stop Working? Diagnosing a Sudden Drop",
+    "cardTitle": "When ads suddenly stop working",
+    "card": "Leads were steady, then they dropped. A step-by-step way to find out why before you change everything.",
+    "minutes": 5,
+    "words": 951
+  },
+  {
+    "row": 288,
+    "date": "2026-12-29",
+    "slug": "storyboard-for-reels",
+    "cat": "Video",
+    "title": "Storyboard for Reels: A One-Page Plan That Saves Hours",
+    "cardTitle": "A one-page storyboard for every reel",
+    "card": "Filming without a plan means hours of footage and missing shots. A simple one-page storyboard fixes both.",
+    "minutes": 5,
+    "words": 949
+  },
+  {
     "row": 29,
     "date": "2026-10-29",
     "slug": "website-content-what-to-write",
@@ -2352,6 +2396,28 @@
     "card": "Page-by-page prompts for the content only you can provide, so your website launches on time and actually says something.",
     "minutes": 5,
     "words": 904
+  },
+  {
+    "row": 289,
+    "date": "2026-12-29",
+    "slug": "office-wall-graphics",
+    "cat": "Print",
+    "title": "Office Wall Graphics: Branding That Makes a Space Yours",
+    "cardTitle": "Office walls that feel like your brand",
+    "card": "Blank walls make any office feel temporary. How wall graphics, glass frosting and signs make a space your own.",
+    "minutes": 5,
+    "words": 970
+  },
+  {
+    "row": 290,
+    "date": "2026-12-29",
+    "slug": "ads-first-90-days",
+    "cat": "Ads",
+    "title": "The First 90 Days of Ads: What to Expect, Week by Week",
+    "cardTitle": "What the first 90 days of ads look like",
+    "card": "Ads rarely work perfectly from day one. A realistic timeline for setup, testing and improving in the first three months.",
+    "minutes": 5,
+    "words": 950
   },
   {
     "row": 30,
