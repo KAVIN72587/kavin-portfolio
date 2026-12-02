@@ -3432,6 +3432,72 @@
     "words": 935
   },
   {
+    "row": 381,
+    "date": "2027-01-29",
+    "slug": "meta-video-ad-editing",
+    "cat": "Video",
+    "title": "Editing Meta Video Ads: One Shoot, Many Cuts",
+    "cardTitle": "One shoot, cut into ads for every placement",
+    "card": "A single video rarely fits every Meta placement. How to edit one shoot into hooks, lengths and formats that perform.",
+    "minutes": 5,
+    "words": 919
+  },
+  {
+    "row": 382,
+    "date": "2027-01-29",
+    "slug": "accessible-design-contrast",
+    "cat": "Design",
+    "title": "Accessible Design: Text Everyone Can Read",
+    "cardTitle": "Designs everyone can actually read",
+    "card": "Light grey text on white looks elegant and reads badly. How contrast and accessible design make your materials work for everyone.",
+    "minutes": 4,
+    "words": 881
+  },
+  {
+    "row": 383,
+    "date": "2027-01-29",
+    "slug": "ad-scheduling-dayparting",
+    "cat": "Ads",
+    "title": "Ad Scheduling: Run Ads at the Hours You Can Answer",
+    "cardTitle": "Running ads when someone can answer",
+    "card": "A call ad ringing an empty office at midnight wastes money. How to schedule ads around when you can respond.",
+    "minutes": 5,
+    "words": 922
+  },
+  {
+    "row": 384,
+    "date": "2027-01-30",
+    "slug": "reel-series-planning",
+    "cat": "Video",
+    "title": "Reel Series Ideas: Weekly Formats People Come Back For",
+    "cardTitle": "A weekly reel series people come back for",
+    "card": "Random one-off reels are hard to sustain. A recurring series makes planning easier and gives followers a reason to return.",
+    "minutes": 5,
+    "words": 902
+  },
+  {
+    "row": 385,
+    "date": "2027-01-30",
+    "slug": "packaging-quick-commerce",
+    "cat": "Print",
+    "title": "Packaging Design for Quick Commerce: Readable as a Thumbnail",
+    "cardTitle": "Packaging that sells as a tiny thumbnail",
+    "card": "On quick commerce apps, your pack is a small square among dozens. How to design packaging that still reads at that size.",
+    "minutes": 5,
+    "words": 934
+  },
+  {
+    "row": 386,
+    "date": "2027-01-30",
+    "slug": "ab-testing-ads",
+    "cat": "Ads",
+    "title": "A/B Testing Ads: Test One Change at a Time to Learn",
+    "cardTitle": "A/B tests that actually teach you something",
+    "card": "Changing five things at once tells you nothing. How to run simple ad tests that give clear, useful answers.",
+    "minutes": 5,
+    "words": 917
+  },
+  {
     "row": 49,
     "date": "2026-10-06",
     "slug": "web-hosting-explained",
