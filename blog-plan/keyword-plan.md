@@ -255,7 +255,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 206 | idea | website-for-freelancers-consultants | personal website for consultants and freelancers | Web | A simple site that turns LinkedIn profile views into calls | /low-cost-website-design-chennai/, /web-design-chennai/ |
 | 207 | idea | manufacturer-website-must-haves | manufacturing company website India | Web | What buyers and distributors look for on a factory website | /web-design-chennai/ |
 | 208 | idea | hotel-resort-website-direct-booking | hotel website direct booking vs OTA | Web | Cutting OTA commission with a booking-ready site (pairs with homestay post) | /web-design-chennai/ |
-| 209 | queued 2026-12-03 | ai-video-editing-what-it-cant-do | AI video editing vs human editor | Video | What AI tools do well, and where a human edit still wins | /video-editing-chennai/, /video-editing-charges-chennai/ |
+| 209 | done 2026-12-03 | ai-video-editing-what-it-cant-do | AI video editing vs human editor | Video | What AI tools do well, and where a human edit still wins | /video-editing-chennai/, /video-editing-charges-chennai/ |
 | 210 | queued 2026-12-06 | faceless-youtube-channel-editing | faceless YouTube channel video editing | Video | Voiceover, stock and motion: editing a faceless channel well | /youtube-video-editing-chennai/ |
 | 211 | queued 2026-12-05 | ugc-ad-video-editing | UGC ad video editing for brands | Video | Turning customer-style clips into ads that convert | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
 | 212 | idea | linkedin-native-video-business | LinkedIn native video for business India | Video | Short captioned videos that get comments, not just views | /corporate-video-editing-chennai/ |
@@ -279,8 +279,8 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 |---|---|---|---|---|---|---|
 | 224 | done 2026-12-02 | brand-guidelines-document | brand guidelines document small business | Design | A short brand guide your team and printers will actually use | /graphic-design-chennai/, /logo-design-chennai/ |
 | 225 | done 2026-12-02 | meta-ads-cost-india | Meta ads cost India | Ads | What Facebook and Instagram ads really cost per lead | /performance-marketer-chennai/, /pricing/ |
-| 226 | queued 2026-12-03 | new-year-greeting-card-design | New Year greeting card design for clients | Design | Printed and digital greetings that do not look like templates | /social-media-creatives-chennai/, /poster-flyer-design-chennai/ |
-| 227 | queued 2026-12-03 | google-ads-cost-chennai | Google ads cost per click Chennai | Ads | Click prices, budgets and what decides them | /performance-marketer-chennai/, /pricing/ |
+| 226 | done 2026-12-03 | new-year-greeting-card-design | New Year greeting card design for clients | Design | Printed and digital greetings that do not look like templates | /social-media-creatives-chennai/, /poster-flyer-design-chennai/ |
+| 227 | done 2026-12-03 | google-ads-cost-chennai | Google ads cost per click Chennai | Ads | Click prices, budgets and what decides them | /performance-marketer-chennai/, /pricing/ |
 | 228 | queued 2026-12-04 | bilingual-logo-design | Tamil English bilingual logo | Design | Logos that work in two scripts without looking crowded | /logo-design-chennai/ |
 | 229 | queued 2026-12-04 | meta-vs-google-ads | Meta ads vs Google ads | Ads | Creating demand or catching it: which to start with | /performance-marketer-chennai/ |
 | 230 | queued 2026-12-05 | email-signature-design | email signature design | Design | A clean signature that works in every inbox | /graphic-design-chennai/ |

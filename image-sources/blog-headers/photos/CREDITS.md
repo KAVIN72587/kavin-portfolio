@@ -207,6 +207,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | brand-guidelines-document | Lavi Perchik | https://unsplash.com/photos/1550226812-76aa0c7635a7 |
 | meta-ads-cost-india | rupixen | https://unsplash.com/photos/1565373679107-344d38dbf734 |
 | video-editing-cost-india-2027 | Indra Projects | https://unsplash.com/photos/1758109683112-de123797b54a |
+| ai-video-editing-what-it-cant-do | Peter Stumpf | https://unsplash.com/photos/1574717024239-25253f4ef40a |
+| new-year-greeting-card-design | Annie Spratt | https://unsplash.com/photos/1481011784351-b0227b9f4a80 |
+| google-ads-cost-chennai | John | https://unsplash.com/photos/1516321318423-f06f85e504b3 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -412,3 +415,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | brand-guidelines-document (mid-article) | pure julia | https://unsplash.com/photos/1742130847739-f7728ae50176 |
 | meta-ads-cost-india (mid-article) | Dileesh Kumar | https://unsplash.com/photos/1729077537326-91749c1c9197 |
 | video-editing-cost-india-2027 (mid-article) | Nubelson Fernandes | https://unsplash.com/photos/1627244714766-94dab62ed964 |
+| ai-video-editing-what-it-cant-do (mid-article) | GR Stocks | https://unsplash.com/photos/1598899134739-24c46f58b8c0 |
+| new-year-greeting-card-design (mid-article) | Kate Macate | https://unsplash.com/photos/1566125882500-87e10f726cdc |
+| google-ads-cost-chennai (mid-article) | Towfiqu barbhuiya | https://unsplash.com/photos/1633158829585-23ba8f7c8caf |
