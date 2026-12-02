@@ -2706,6 +2706,72 @@
     "words": 919
   },
   {
+    "row": 315,
+    "date": "2027-01-07",
+    "slug": "frame-rate-explained",
+    "cat": "Video",
+    "title": "24 vs 30 vs 60 fps: Frame Rates Explained in Plain Words",
+    "cardTitle": "24, 30 or 60 fps: which should you use?",
+    "card": "Your phone offers several frame rates. What they mean, how they change the look, and which to choose for business videos.",
+    "minutes": 5,
+    "words": 1013
+  },
+  {
+    "row": 316,
+    "date": "2027-01-07",
+    "slug": "brand-photography-shot-list",
+    "cat": "Design",
+    "title": "Brand Photography Shot List: Photos Your Design Will Need",
+    "cardTitle": "The photos every brand should have",
+    "card": "Good design needs good images. A shot list for one photoshoot that covers your website, posts, ads and brochures.",
+    "minutes": 5,
+    "words": 939
+  },
+  {
+    "row": 317,
+    "date": "2027-01-07",
+    "slug": "google-shopping-ads-india",
+    "cat": "Ads",
+    "title": "Google Shopping Ads in India: Merchant Center and Feeds",
+    "cardTitle": "Google Shopping ads for your online store",
+    "card": "Shoppers see your product, price and photo right in Google. How Shopping ads work and why the product feed matters most.",
+    "minutes": 5,
+    "words": 953
+  },
+  {
+    "row": 318,
+    "date": "2027-01-08",
+    "slug": "slow-motion-editing",
+    "cat": "Video",
+    "title": "Slow Motion Video: Shoot and Edit It So It Looks Smooth",
+    "cardTitle": "Slow motion that looks smooth, not choppy",
+    "card": "Slowed-down normal footage stutters. How to shoot and edit slow motion that looks cinematic and purposeful.",
+    "minutes": 5,
+    "words": 965
+  },
+  {
+    "row": 319,
+    "date": "2027-01-08",
+    "slug": "eco-friendly-packaging-design",
+    "cat": "Print",
+    "title": "Eco-Friendly Packaging Design: Greener, Not Greenwashed",
+    "cardTitle": "Greener packaging without the greenwashing",
+    "card": "Customers increasingly care about packaging waste. How to design greener packs and talk about them honestly.",
+    "minutes": 5,
+    "words": 901
+  },
+  {
+    "row": 320,
+    "date": "2027-01-08",
+    "slug": "ga4-key-events-for-ads",
+    "cat": "Ads",
+    "title": "GA4 Key Events for Ads: Mark the Actions That Matter",
+    "cardTitle": "Set up GA4 so your ads learn properly",
+    "card": "If GA4 counts page views as conversions, your ads chase the wrong people. How to mark the actions that really matter.",
+    "minutes": 5,
+    "words": 937
+  },
+  {
     "row": 49,
     "date": "2026-10-06",
     "slug": "web-hosting-explained",
