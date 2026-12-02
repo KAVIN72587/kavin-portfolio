@@ -1914,6 +1914,72 @@
     "words": 968
   },
   {
+    "row": 218,
+    "date": "2026-12-16",
+    "slug": "training-video-editing",
+    "cat": "Video",
+    "title": "Employee Training Videos Staff Actually Finish Watching",
+    "cardTitle": "Training videos staff actually finish",
+    "card": "An hour-long recorded session nobody watches twice. How to turn training into short, clear videos your team uses.",
+    "minutes": 5,
+    "words": 919
+  },
+  {
+    "row": 250,
+    "date": "2026-12-16",
+    "slug": "tagline-writing",
+    "cat": "Design",
+    "title": "How to Write a Business Tagline That Says What You Do",
+    "cardTitle": "A tagline that says what you do",
+    "card": "\"Excellence in everything\" says nothing. How to write a short line that tells customers what you do and why you.",
+    "minutes": 5,
+    "words": 917
+  },
+  {
+    "row": 251,
+    "date": "2026-12-16",
+    "slug": "ad-creative-testing",
+    "cat": "Ads",
+    "title": "How Many Ad Creatives Should You Test at Once?",
+    "cardTitle": "How many ad creatives to test",
+    "card": "One ad is a guess. Twenty ads on a small budget is noise. How many creatives to test, and how to learn from them.",
+    "minutes": 5,
+    "words": 904
+  },
+  {
+    "row": 252,
+    "date": "2026-12-17",
+    "slug": "premiere-vs-davinci-resolve",
+    "cat": "Video",
+    "title": "Premiere Pro vs DaVinci Resolve: Which for Business Video?",
+    "cardTitle": "Premiere Pro or DaVinci Resolve?",
+    "card": "The two editors most professionals use. How they compare for business videos, and when you need neither.",
+    "minutes": 5,
+    "words": 929
+  },
+  {
+    "row": 253,
+    "date": "2026-12-17",
+    "slug": "icon-set-design",
+    "cat": "Design",
+    "title": "Custom Icon Sets for Your Website and Brand Materials",
+    "cardTitle": "Icons that look like one family",
+    "card": "Five icons from five different websites make a page look patched together. How a consistent icon set lifts your brand.",
+    "minutes": 5,
+    "words": 908
+  },
+  {
+    "row": 254,
+    "date": "2026-12-17",
+    "slug": "retargeting-ads-basics",
+    "cat": "Ads",
+    "title": "Retargeting Ads: Reach People Who Visited but Didn't Enquire",
+    "cardTitle": "Retargeting people who almost enquired",
+    "card": "Most visitors leave without contacting you. Retargeting brings them back with the right reminder at the right time.",
+    "minutes": 5,
+    "words": 928
+  },
+  {
     "row": 26,
     "date": "2026-10-26",
     "slug": "product-video-for-ads",
