@@ -55,7 +55,7 @@ module.exports = {
       ],
       paras: ["Check retention data after publishing. It is the most honest feedback on pacing you will get.", "Ask someone unfamiliar with the topic to watch a draft. Fresh eyes notice slow sections faster than the people who made the video."] },
     { h: "How I approach pacing",
-      paras: ["My first pass removes dead air and builds the structure. The second pass focuses on rhythm: varying shots, adding b-roll and timing cuts to music. Then I watch fresh on a phone and trim again. For regular YouTube clients, I review retention graphs and adjust pacing in future videos based on where viewers drop off. Reels start at ₹1,500 and YouTube packages at ₹12,000 a month.", "Clients often find their videos become shorter and better at the same time."] },
+      paras: ["My first pass removes dead air and builds the structure. The second pass focuses on rhythm: varying shots, adding b-roll and timing cuts to music. Then I watch fresh on a phone and trim again. For regular YouTube clients, I review retention graphs and adjust pacing in future videos based on where viewers drop off. Reels start at ₹1,500 and YouTube packages at ₹12,000 a month.", "Tighter pacing usually makes a video both shorter and better."] },
   ],
   faq: [
     ["What is pacing in video editing?", "The rhythm of a video: how long shots last, where cuts fall, how pauses are handled and how energy changes through the video."],
