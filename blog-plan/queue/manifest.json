@@ -1551,6 +1551,116 @@
     "words": 912
   },
   {
+    "row": 211,
+    "date": "2026-12-06",
+    "slug": "ugc-ad-video-editing",
+    "cat": "Video",
+    "title": "UGC Ad Video Editing: Customer-Style Clips That Sell",
+    "cardTitle": "UGC ads that feel real and still sell",
+    "card": "Phone clips from customers and creators often beat polished ads. How to edit them so they keep the honesty and add the structure.",
+    "minutes": 5,
+    "words": 951
+  },
+  {
+    "row": 230,
+    "date": "2026-12-06",
+    "slug": "email-signature-design",
+    "cat": "Design",
+    "title": "Email Signature Design: A Clean One for Every Inbox",
+    "cardTitle": "An email signature that doesn't break",
+    "card": "Huge logos, broken images and five phone numbers. How to design a signature that looks neat in Gmail, Outlook and on phones.",
+    "minutes": 5,
+    "words": 951
+  },
+  {
+    "row": 231,
+    "date": "2026-12-06",
+    "slug": "ad-budget-small-business",
+    "cat": "Ads",
+    "title": "How Much Should a Small Business Spend on Ads?",
+    "cardTitle": "How much should you spend on ads?",
+    "card": "Not a random number or whatever is left over. How to work out a monthly ad budget from what a customer is worth.",
+    "minutes": 5,
+    "words": 908
+  },
+  {
+    "row": 210,
+    "date": "2026-12-07",
+    "slug": "faceless-youtube-channel-editing",
+    "cat": "Video",
+    "title": "Editing a Faceless YouTube Channel: Voice, Stock, Motion",
+    "cardTitle": "Editing a faceless YouTube channel well",
+    "card": "No presenter, so the edit carries everything. Voiceover, visuals and pacing that keep viewers watching.",
+    "minutes": 5,
+    "words": 923
+  },
+  {
+    "row": 232,
+    "date": "2026-12-07",
+    "slug": "colour-codes-cmyk-rgb-pantone",
+    "cat": "Design",
+    "title": "CMYK, RGB, HEX and Pantone Explained for Business Owners",
+    "cardTitle": "CMYK, RGB, HEX and Pantone, in plain words",
+    "card": "Your printer asks for CMYK, your web developer for HEX, and the signboard maker for Pantone. What each one means and when to use it.",
+    "minutes": 5,
+    "words": 934
+  },
+  {
+    "row": 233,
+    "date": "2026-12-07",
+    "slug": "conversion-tracking-basics",
+    "cat": "Ads",
+    "title": "Conversion Tracking for Ads: Why It Comes Before Spend",
+    "cardTitle": "Why tracking comes before ad spend",
+    "card": "Without tracking, ad platforms optimise for clicks, not customers. What to track and how it changes your results.",
+    "minutes": 5,
+    "words": 901
+  },
+  {
+    "row": 215,
+    "date": "2026-12-08",
+    "slug": "year-in-review-video",
+    "cat": "Video",
+    "title": "Year in Review Videos for Business: Recaps People Watch",
+    "cardTitle": "A year-in-review video people actually watch",
+    "card": "Not a slideshow of every event. How to turn a year of photos and clips into a short recap that customers and staff share.",
+    "minutes": 5,
+    "words": 977
+  },
+  {
+    "row": 234,
+    "date": "2026-12-08",
+    "slug": "sweets-box-design",
+    "cat": "Print",
+    "title": "Sweet Box Design for Pongal, Weddings and Gifting",
+    "cardTitle": "Sweet boxes people remember the shop from",
+    "card": "The box travels to every home your sweets reach. How to design one that carries your name, survives the trip and gets reused.",
+    "minutes": 5,
+    "words": 972
+  },
+  {
+    "row": 235,
+    "date": "2026-12-08",
+    "slug": "click-to-whatsapp-ads",
+    "cat": "Ads",
+    "title": "Click-to-WhatsApp Ads: Start Chats, Then Win the Sale",
+    "cardTitle": "Ads that start a WhatsApp chat",
+    "card": "Many customers would rather message than fill a form. How click-to-WhatsApp ads work, and how to handle the chats they bring.",
+    "minutes": 5,
+    "words": 976
+  },
+  {
+    "row": 217,
+    "date": "2026-12-09",
+    "slug": "product-demo-video-tips",
+    "cat": "Video",
+    "title": "Product Demo Videos: Show How It Works in 90 Seconds",
+    "cardTitle": "Demo videos that show it working, fast",
+    "card": "Customers want to see the product working, not hear about features. How to plan, film and edit a demo under 90 seconds.",
+    "minutes": 5,
+    "words": 934
+  },
+  {
     "row": 23,
     "date": "2026-10-23",
     "slug": "in-vs-com-domain",
@@ -1560,6 +1670,28 @@
     "card": "Trust, Google, renewal costs and spelling. Which ending suits your business, and why buying both is often smart.",
     "minutes": 5,
     "words": 939
+  },
+  {
+    "row": 236,
+    "date": "2026-12-09",
+    "slug": "presentation-template-design",
+    "cat": "Design",
+    "title": "Company Presentation Templates Your Team Won't Break",
+    "cardTitle": "A slide template your team won't break",
+    "card": "Every sales deck looks different and fonts change on every laptop. How to build a presentation template that stays consistent.",
+    "minutes": 5,
+    "words": 952
+  },
+  {
+    "row": 237,
+    "date": "2026-12-09",
+    "slug": "meta-lead-form-quality",
+    "cat": "Ads",
+    "title": "Facebook Lead Ads Bringing Junk Leads? How to Fix It",
+    "cardTitle": "Fixing junk leads from Facebook forms",
+    "card": "Wrong numbers, people who never asked, and leads who do not pick up. Why Meta lead forms do this and how to get better leads.",
+    "minutes": 5,
+    "words": 947
   },
   {
     "row": 24,
