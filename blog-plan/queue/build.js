@@ -44,7 +44,22 @@ function extra(x) {
   return h + "    </section>\n";
 }
 
+// Service pages that are switched off (their .html moved out of the site). Posts keep their text, but links to these
+// pages are dropped: related-reading entries are swapped for a live page and inline links become plain text.
+// To switch a page back on, restore its .html to the site folder; nothing here needs changing.
+const OFF_PAGES = ["/performance-marketer-chennai/"];
+const isOff = (href) => OFF_PAGES.includes(href) && !fs.existsSync(path.join(SITE, href.replace(/^\/|\/$/g, "") + ".html"));
+const FALLBACK_RELATED = [["/pricing/", "Pricing for every service", "pricing"], ["/hire-me/", "Send me a brief", "contact"], ["/blog/", "More from the blog", "blog"]];
+function dropOffLinks(html) {
+  return html.replace(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g, (m, href, text) => (isOff(href) ? text : m));
+}
+
 function render(d, queue, mins = {}) {
+  if (d.related.some(([href]) => isOff(href))) {
+    const kept = d.related.filter(([href]) => !isOff(href));
+    for (const f of FALLBACK_RELATED) if (kept.length < d.related.length && !kept.some(([h]) => h === f[0])) kept.push(f);
+    d = { ...d, related: kept };
+  }
   const dt = new Date(d.date + "T00:00:00");
   const month = MONTHS[dt.getMonth()];
   const url = `https://kavinarulraj.com/blog/${d.slug}/`;
@@ -69,7 +84,7 @@ ${s.p.map((t) => "          " + P(t)).join("\n")}${s.note ? "\n          " + NOT
         </div>
 `).join("\n");
 
-  const body = `  <nav aria-label="Breadcrumb" style="max-width: 1240px; margin: 0 auto; padding: 20px 28px 0;">
+  let body = `  <nav aria-label="Breadcrumb" style="max-width: 1240px; margin: 0 auto; padding: 20px 28px 0;">
     <ol style="display: flex; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: oklch(0.6 0.01 85); flex-wrap: wrap;">
       <li><a href="/" style="color: oklch(0.72 0.19 240);">Home</a></li>
       <li>/</li>
@@ -147,6 +162,7 @@ ${d.related.map(([href, label, tag]) => [href, label, (/^\d+ min$/.test(tag) && 
 
   </article>`;
 
+  body = dropOffLinks(body);
   const words = strip(body.replace(/<nav[\s\S]*?<\/nav>/, "")).split(/\s+/).filter(Boolean).length;
   const minutes = Math.max(4, Math.round(words / 200));
 
