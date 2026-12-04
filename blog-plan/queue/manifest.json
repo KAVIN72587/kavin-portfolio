@@ -2013,6 +2013,17 @@
     "words": 924
   },
   {
+    "row": 260,
+    "date": "2026-12-18",
+    "slug": "local-business-schema",
+    "cat": "SEO",
+    "title": "Local Business Schema Markup, Explained Simply",
+    "cardTitle": "Schema markup, in plain English",
+    "card": "A few lines of hidden code that tell Google your name, address, hours and services. What it does, and what it does not.",
+    "minutes": 5,
+    "words": 926
+  },
+  {
     "row": 261,
     "date": "2026-12-19",
     "slug": "founder-story-video",
@@ -2035,6 +2046,17 @@
     "words": 916
   },
   {
+    "row": 263,
+    "date": "2026-12-19",
+    "slug": "more-google-reviews",
+    "cat": "SEO",
+    "title": "How to Get More Google Reviews, the Honest Way",
+    "cardTitle": "Getting more Google reviews",
+    "card": "Most happy customers never leave a review because nobody asked at the right moment. A simple system that keeps them coming.",
+    "minutes": 5,
+    "words": 927
+  },
+  {
     "row": 264,
     "date": "2026-12-20",
     "slug": "royalty-free-music-sources",
@@ -2055,6 +2077,17 @@
     "card": "Customers cannot smell your coffee through a screen. How packaging shows freshness, origin and flavour instead.",
     "minutes": 5,
     "words": 903
+  },
+  {
+    "row": 266,
+    "date": "2026-12-20",
+    "slug": "internal-linking-seo",
+    "cat": "SEO",
+    "title": "Internal Linking for SEO: Help the Right Pages Rank",
+    "cardTitle": "Linking your pages so the right ones rank",
+    "card": "The links between your own pages tell Google what matters most. A simple way to use them on a small business site.",
+    "minutes": 5,
+    "words": 933
   },
   {
     "row": 267,
@@ -2090,6 +2123,17 @@
     "words": 908
   },
   {
+    "row": 269,
+    "date": "2026-12-21",
+    "slug": "seo-content-writing",
+    "cat": "SEO",
+    "title": "How to Write Website Content That Ranks on Google",
+    "cardTitle": "Writing pages that rank",
+    "card": "Repeating a keyword ten times does not work any more. What makes a page the answer Google wants to show.",
+    "minutes": 5,
+    "words": 925
+  },
+  {
     "row": 270,
     "date": "2026-12-22",
     "slug": "sound-effects-in-videos",
@@ -2110,6 +2154,17 @@
     "card": "Customers spend lakhs based on trust. How a jeweller's logo, packaging and photos signal quality and honesty.",
     "minutes": 5,
     "words": 915
+  },
+  {
+    "row": 272,
+    "date": "2026-12-22",
+    "slug": "seo-friendly-urls",
+    "cat": "SEO",
+    "title": "SEO-Friendly URLs: Clean Page Addresses That Last",
+    "cardTitle": "Page addresses that help SEO",
+    "card": "yoursite.com/?p=1243 or yoursite.com/dental-implants/? How to set page addresses once and leave them alone.",
+    "minutes": 5,
+    "words": 911
   },
   {
     "row": 273,
@@ -2134,6 +2189,17 @@
     "words": 941
   },
   {
+    "row": 275,
+    "date": "2026-12-23",
+    "slug": "image-seo-alt-text",
+    "cat": "SEO",
+    "title": "Image SEO: File Names, Sizes and Alt Text That Help",
+    "cardTitle": "Images that help your SEO",
+    "card": "Huge photos slow your site, and IMG_4521.jpg tells Google nothing. Small image habits that make pages rank better.",
+    "minutes": 5,
+    "words": 923
+  },
+  {
     "row": 276,
     "date": "2026-12-24",
     "slug": "green-screen-editing",
@@ -2154,6 +2220,17 @@
     "card": "A great gym brand ends up on members' T-shirts and Instagram stories. How to design one that works everywhere.",
     "minutes": 5,
     "words": 917
+  },
+  {
+    "row": 278,
+    "date": "2026-12-24",
+    "slug": "core-web-vitals-explained",
+    "cat": "SEO",
+    "title": "Core Web Vitals Explained: LCP, INP and CLS Made Simple",
+    "cardTitle": "Core Web Vitals, in plain English",
+    "card": "Three scores Google uses to judge how your site feels to use. What they mean, how much they matter and how to fix them.",
+    "minutes": 5,
+    "words": 914
   },
   {
     "row": 28,
@@ -2187,6 +2264,17 @@
     "card": "Invites from one designer, standees from another, slides from a third. How an event branding kit keeps it all consistent.",
     "minutes": 5,
     "words": 923
+  },
+  {
+    "row": 281,
+    "date": "2026-12-25",
+    "slug": "mobile-first-indexing",
+    "cat": "SEO",
+    "title": "Mobile-First Indexing: Google Judges Your Site on a Phone",
+    "cardTitle": "Google sees your site on a phone",
+    "card": "If your mobile site hides content or is hard to use, that is the version Google ranks. What to check and fix.",
+    "minutes": 5,
+    "words": 951
   },
   {
     "row": 282,
