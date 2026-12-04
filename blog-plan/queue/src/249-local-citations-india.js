@@ -59,12 +59,12 @@ module.exports = {
     ["Should I pay for premium directory listings?", "Only if the platform brings real enquiries in your industry. For SEO alone, free accurate listings are usually enough."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/google-business-profile-ranking/", "Getting your listing into the map pack", "5 min"],
     ["/blog/local-seo-near-me/", "Showing up for near me searches", "5 min"],
   ],
   cta: {
     h: "Want your listings cleaned up?",
-    p: `I manage citations and listings as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your business details")} for a free review.`,
+    p: `I manage citations and listings as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your business details")} for a free review.`,
   },
 };

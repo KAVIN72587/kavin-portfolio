@@ -67,6 +67,6 @@ module.exports = {
   ],
   cta: {
     h: "Want your WordPress SEO set up properly?",
-    p: `I configure SEO plugins and handle the rest of the work in my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I configure SEO plugins and handle the rest of the work in my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

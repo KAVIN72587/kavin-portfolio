@@ -61,12 +61,12 @@ module.exports = {
     ["Do featured snippets bring more clicks?", "Often, but sometimes the answer satisfies people without a click. They still build visibility and trust."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-content-writing/", "Writing pages that rank", "5 min"],
     ["/blog/website-faq-section/", "A website FAQ section that helps", "5 min"],
   ],
   cta: {
     h: "Want your answers to stand out in Google?",
-    p: `I structure content for snippets and AI answers as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I structure content for snippets and AI answers as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

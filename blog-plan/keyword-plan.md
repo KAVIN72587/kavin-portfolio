@@ -273,7 +273,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 
 ## December 2026 – January 2027 — queued (owner, 2026-12-02: video editing + design + performance marketing, three posts a day; Ads replaced by SEO on 2026-12-04)
 
-Owner's change on 2026-12-04: all Ads (performance marketing) posts removed. The three live ones (rows 225, 227, 229) were deleted and 301-redirected to /blog/; the 57 queued Ads rows were rewritten as SEO posts on the same dates (category "SEO"; SEO service from ₹20,000 a month, listed on /pricing/). Daily mix is now Video + Design/Print + SEO.
+Owner's change on 2026-12-04: all Ads (performance marketing) posts removed. The three live ones (rows 225, 227, 229) were deleted and 301-redirected to /blog/; the 57 queued Ads rows were rewritten as SEO posts on the same dates (category "SEO"; SEO service from ₹20,000 a month, listed on /pricing/). On 2026-12-04 the /freelance-seo-specialist-chennai/ service page went up and every queued SEO post's CTA and related link were repointed from /pricing/ to it. Daily mix is now Video + Design/Print + SEO.
 
 Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (Ads), three posts a day for 2 Dec 2026 – 30 Jan 2027, one of each per day. Web rows 194–208 and 212 stay as ideas for later. Ads posts use the new "Ads" blog category and link to /performance-marketer-chennai/. Video rows 209–223 above are reused. Header and mid photos are added by the daily publish run (step 2b) as each post goes live.
 

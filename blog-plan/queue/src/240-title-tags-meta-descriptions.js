@@ -59,12 +59,12 @@ module.exports = {
     ["Should I include my business name in the title?", "On the homepage, yes. On service pages, add it at the end if there is room; the keyword and benefit matter more."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/on-page-seo-checklist/", "The on-page SEO checklist", "5 min"],
     ["/blog/search-console-setup/", "Setting up Search Console", "5 min"],
   ],
   cta: {
     h: "Want your titles rewritten properly?",
-    p: `I rewrite titles and descriptions as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I rewrite titles and descriptions as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

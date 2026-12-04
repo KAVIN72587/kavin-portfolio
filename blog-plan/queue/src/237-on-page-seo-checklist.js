@@ -59,12 +59,12 @@ module.exports = {
     ["Does keyword density still matter?", "Not as a number. Use the main keyword naturally in the title, H1 and early text, and write the rest for people."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/keyword-research-small-business/", "Keyword research without paid tools", "5 min"],
     ["/blog/website-content-what-to-write/", "What to write on your website", "5 min"],
   ],
   cta: {
     h: "Want your key pages checked?",
-    p: `I improve on-page SEO as part of my monthly service, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I improve on-page SEO as part of my monthly service, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

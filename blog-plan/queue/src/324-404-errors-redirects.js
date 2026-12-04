@@ -59,12 +59,12 @@ module.exports = {
     ["Should I redirect all 404s to the homepage?", "No. Redirect to the most relevant page, or leave the 404 if there is no good match."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/redesign-without-losing-seo/", "Redesign without losing SEO", "5 min"],
     ["/blog/seo-friendly-urls/", "Page addresses that help SEO", "5 min"],
   ],
   cta: {
     h: "Worried about broken pages?",
-    p: `I find and fix broken pages and redirects as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I find and fix broken pages and redirects as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

@@ -61,12 +61,12 @@ module.exports = {
     ["Do keywords in URLs help rankings?", "Slightly. They mainly help people understand the page before clicking, which can improve clicks."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/redesign-without-losing-seo/", "Redesign without losing SEO", "5 min"],
     ["/blog/technical-seo-basics/", "Technical SEO, without the jargon", "5 min"],
   ],
   cta: {
     h: "Want your site structure checked?",
-    p: `I review URLs, redirects and site structure as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I review URLs, redirects and site structure as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

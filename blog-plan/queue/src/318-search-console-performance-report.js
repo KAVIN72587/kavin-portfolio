@@ -59,12 +59,12 @@ module.exports = {
     ["How often should I check Search Console?", "A quick monthly check is enough for most small businesses, plus a look after any major website change."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/search-console-setup/", "Setting up Search Console", "5 min"],
     ["/blog/title-tags-meta-descriptions/", "Titles and descriptions that get clicked", "5 min"],
   ],
   cta: {
     h: "Want someone to read the numbers for you?",
-    p: `I review Search Console every month and act on it, as part of my SEO service from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I review Search Console every month and act on it, as part of my SEO service from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

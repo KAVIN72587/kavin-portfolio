@@ -61,12 +61,12 @@ module.exports = {
     ["Does real estate SEO take long?", "Competitive searches take months. Project name and brand searches can improve much faster with good pages."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/builder-website-must-haves/", "What a builder's website needs", "5 min"],
     ["/blog/service-area-pages/", "Area pages that actually help", "5 min"],
   ],
   cta: {
     h: "Want your projects to rank?",
-    p: `I offer SEO for builders and real estate businesses in Chennai, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I offer SEO for builders and real estate businesses in Chennai, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

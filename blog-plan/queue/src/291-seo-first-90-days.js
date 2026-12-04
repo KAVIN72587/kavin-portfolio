@@ -59,12 +59,12 @@ module.exports = {
     ["What should I provide to my SEO provider?", "Account access, quick approvals, real photos, service and pricing details and help collecting customer reviews."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/how-long-does-seo-take/", "How long SEO really takes", "5 min"],
     ["/blog/seo-report-what-to-check/", "Reading an SEO report properly", "5 min"],
   ],
   cta: {
     h: "Want a clear 90-day SEO plan?",
-    p: `I start every SEO client with a written plan for the first three months, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I start every SEO client with a written plan for the first three months, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

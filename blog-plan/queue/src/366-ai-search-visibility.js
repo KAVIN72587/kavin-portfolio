@@ -61,12 +61,12 @@ module.exports = {
     ["How do I know if AI tools mention my business?", "Ask several AI assistants about your service and area, and about your business name, and note the answers."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/ai-overviews-seo/", "What AI answers mean for your SEO", "5 min"],
     ["/blog/nap-consistency/", "One name, address and phone everywhere", "5 min"],
   ],
   cta: {
     h: "Want to be found in AI search too?",
-    p: `I build visibility for Google and AI search together, as part of my monthly SEO from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I build visibility for Google and AI search together, as part of my monthly SEO from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

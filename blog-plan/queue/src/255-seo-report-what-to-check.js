@@ -59,12 +59,12 @@ module.exports = {
     ["Why did my SEO traffic drop this month?", "Seasonal changes, holidays, Google updates or technical problems are common causes. A good report should explain the likely reason."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/google-analytics-small-business/", "Google Analytics for small businesses", "5 min"],
     ["/blog/seo-guarantee-red-flags/", "SEO promises that should worry you", "5 min"],
   ],
   cta: {
     h: "Want SEO reports that make sense?",
-    p: `I send plain monthly reports with work done and enquiries, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I send plain monthly reports with work done and enquiries, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

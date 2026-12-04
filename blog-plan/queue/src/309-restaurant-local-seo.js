@@ -61,12 +61,12 @@ module.exports = {
     ["Do delivery apps affect my Google ranking?", "Not directly, but consistent details across delivery apps and Google help customers and support local trust."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/restaurant-website-must-haves/", "What a restaurant website needs", "5 min"],
     ["/blog/more-google-reviews/", "Getting more Google reviews", "5 min"],
   ],
   cta: {
     h: "Want more diners from Google?",
-    p: `I offer local SEO for restaurants and cafés in Chennai, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your listing")} for a free review.`,
+    p: `I offer local SEO for restaurants and cafés in Chennai, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your listing")} for a free review.`,
   },
 };

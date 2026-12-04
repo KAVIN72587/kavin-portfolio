@@ -59,12 +59,12 @@ module.exports = {
     ["Why does my ranking change in different areas?", "Distance from the searcher is a ranking factor, so your position changes depending on where people search from."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/google-business-profile-vs-website/", "Business Profile or website?", "5 min"],
     ["/blog/google-review-qr-standee/", "A review QR standee that works", "5 min"],
   ],
   cta: {
     h: "Want your listing to rank higher?",
-    p: `I manage Google Business Profiles as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your listing")} for a free review.`,
+    p: `I manage Google Business Profiles as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your listing")} for a free review.`,
   },
 };

@@ -61,12 +61,12 @@ module.exports = {
     ["Are similar area pages duplicate content?", "If they only change the area name, yes. Make each one unique with local information or combine them."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/service-area-pages/", "Area pages that actually help", "5 min"],
     ["/blog/technical-seo-basics/", "Technical SEO, without the jargon", "5 min"],
   ],
   cta: {
     h: "Want duplicate content cleaned up?",
-    p: `I fix duplicate and thin content as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I fix duplicate and thin content as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

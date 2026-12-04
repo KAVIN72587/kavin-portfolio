@@ -61,12 +61,12 @@ module.exports = {
     ["What should I do with out-of-stock products?", "Keep the page live with alternatives if it may return. Redirect permanently discontinued products to a similar item or category."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/shopify-vs-woocommerce-india/", "Shopify or WooCommerce in India?", "5 min"],
     ["/blog/image-seo-alt-text/", "Images that help your SEO", "5 min"],
   ],
   cta: {
     h: "Want your store to rank better?",
-    p: `I offer SEO for small online stores, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your store link")} for a free review.`,
+    p: `I offer SEO for small online stores, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your store link")} for a free review.`,
   },
 };

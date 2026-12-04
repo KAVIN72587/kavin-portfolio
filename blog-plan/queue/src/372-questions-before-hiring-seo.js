@@ -69,6 +69,6 @@ module.exports = {
   ],
   cta: {
     h: "Ask me these questions too.",
-    p: `I am happy to answer every one of them before you decide. My SEO starts from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "book a call")}.`,
+    p: `I am happy to answer every one of them before you decide. My SEO starts from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "book a call")}.`,
   },
 };

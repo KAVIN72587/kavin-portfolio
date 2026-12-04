@@ -59,12 +59,12 @@ module.exports = {
     ["Can I create pages for areas where I have no office?", "Yes, if you genuinely serve customers there, but never claim a fake address or office."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/local-seo-near-me/", "Showing up for near me searches", "5 min"],
     ["/blog/on-page-seo-checklist/", "The on-page SEO checklist", "5 min"],
   ],
   cta: {
     h: "Want area pages that are worth having?",
-    p: `I plan and write location pages as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I plan and write location pages as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

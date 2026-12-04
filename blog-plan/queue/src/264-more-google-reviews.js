@@ -59,12 +59,12 @@ module.exports = {
     ["Should I reply to negative reviews?", "Yes. A calm, helpful reply shows future customers how you handle problems and can sometimes turn the situation around."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/google-review-qr-standee/", "A review QR standee that works", "5 min"],
     ["/blog/google-business-profile-ranking/", "Getting your listing into the map pack", "5 min"],
   ],
   cta: {
     h: "Want a review system that runs itself?",
-    p: `I set up review systems and manage Business Profiles as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your listing")}.`,
+    p: `I set up review systems and manage Business Profiles as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your listing")}.`,
   },
 };

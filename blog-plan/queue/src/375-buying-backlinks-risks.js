@@ -61,12 +61,12 @@ module.exports = {
     ["How do I remove bad backlinks?", "Ask site owners to remove them, and use Google's disavow tool for clearly harmful links you cannot remove."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/backlinks-explained/", "Backlinks, explained for local businesses", "5 min"],
     ["/blog/seo-guarantee-red-flags/", "SEO promises that should worry you", "5 min"],
   ],
   cta: {
     h: "Want safe, genuine link building?",
-    p: `I earn relevant local links as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I earn relevant local links as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

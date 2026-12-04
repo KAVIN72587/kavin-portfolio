@@ -61,12 +61,12 @@ module.exports = {
     ["Do I need a separate mobile website?", "No. A responsive website that adapts to every screen is simpler and is what Google recommends."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/slow-website-mobile/", "Why your website is slow on mobile", "5 min"],
     ["/blog/core-web-vitals-explained/", "Core Web Vitals, in plain English", "5 min"],
   ],
   cta: {
     h: "Want your mobile site checked?",
-    p: `I review and fix mobile SEO issues as part of my monthly service, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I review and fix mobile SEO issues as part of my monthly service, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

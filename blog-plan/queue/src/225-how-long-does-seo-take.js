@@ -57,12 +57,12 @@ module.exports = {
     ["Why does SEO take so long?", "Google needs time to crawl changes, test pages and build trust in a site. Competitors are also working on their rankings."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-cost-chennai/", "What SEO really costs in Chennai", "5 min"],
     ["/blog/search-console-setup/", "Setting up Search Console", "5 min"],
   ],
   cta: {
     h: "Want a realistic SEO plan?",
-    p: `I offer monthly SEO for Chennai businesses, from ₹20,000 a month, with clear goals for each stage. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I offer monthly SEO for Chennai businesses, from ₹20,000 a month, with clear goals for each stage. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

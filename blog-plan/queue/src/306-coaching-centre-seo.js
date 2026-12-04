@@ -61,12 +61,12 @@ module.exports = {
     ["Should I show student results on my website?", "Yes, if they are genuine and shared with permission. Avoid claims you cannot prove."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/coaching-centre-website/", "What a coaching centre website needs", "5 min"],
     ["/blog/seasonal-seo-festivals/", "Ranking before the festival rush", "5 min"],
   ],
   cta: {
     h: "Want more admission enquiries?",
-    p: `I offer SEO for coaching centres in Chennai, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review before admissions open.`,
+    p: `I offer SEO for coaching centres in Chennai, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review before admissions open.`,
   },
 };

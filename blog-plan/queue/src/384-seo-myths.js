@@ -63,12 +63,12 @@ module.exports = {
     ["Is SEO a one-time task?", "Some setup is, but ongoing work is needed to keep up with competitors, Google changes and your business."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-mistakes-small-business/", "SEO mistakes small businesses make", "5 min"],
     ["/blog/seo-guarantee-red-flags/", "SEO promises that should worry you", "5 min"],
   ],
   cta: {
     h: "Want SEO without the myths?",
-    p: `I focus on the work that actually moves local rankings, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I focus on the work that actually moves local rankings, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

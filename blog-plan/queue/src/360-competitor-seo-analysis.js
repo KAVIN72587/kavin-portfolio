@@ -59,12 +59,12 @@ module.exports = {
     ["Should I copy my competitors' pages?", "No. Learn what they cover, then create something more useful and specific using your own experience."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-audit-explained/", "What a useful SEO audit covers", "5 min"],
     ["/blog/keyword-research-small-business/", "Keyword research without paid tools", "5 min"],
   ],
   cta: {
     h: "Want to know why competitors outrank you?",
-    p: `I review competitors as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I review competitors as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

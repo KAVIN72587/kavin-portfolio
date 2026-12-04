@@ -59,12 +59,12 @@ module.exports = {
     ["Does my Business Profile help with festival searches?", "Yes. Seasonal posts, correct holiday hours and quick replies help you capture local festival searches."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-plan-2027/", "Your SEO plan for 2027", "5 min"],
     ["/blog/pongal-creatives-early/", "Plan Pongal creatives early", "5 min"],
   ],
   cta: {
     h: "Want your seasonal pages ready in time?",
-    p: `I plan and build seasonal pages as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I plan and build seasonal pages as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

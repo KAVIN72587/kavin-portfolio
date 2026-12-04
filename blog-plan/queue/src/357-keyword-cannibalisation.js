@@ -59,12 +59,12 @@ module.exports = {
     ["Should I delete competing pages?", "Usually merge them into the stronger page and redirect, rather than deleting without a redirect."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/search-console-performance-report/", "Reading your Search Console report", "5 min"],
     ["/blog/internal-linking-seo/", "Linking your pages so the right ones rank", "5 min"],
   ],
   cta: {
     h: "Pages competing with each other?",
-    p: `I find and fix cannibalisation as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I find and fix cannibalisation as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

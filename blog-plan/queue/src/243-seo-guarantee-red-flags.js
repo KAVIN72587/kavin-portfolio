@@ -59,12 +59,12 @@ module.exports = {
     ["What should an SEO provider show me each month?", "Work completed, clicks and enquiries from Google, any problems found, and the plan for next month."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-cost-chennai/", "What SEO really costs in Chennai", "5 min"],
     ["/blog/freelancer-red-flags/", "Freelancer red flags to watch for", "5 min"],
   ],
   cta: {
     h: "Want SEO without the false promises?",
-    p: `I offer honest monthly SEO for Chennai businesses, from ₹20,000 a month, with clear work and plain reports. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I offer honest monthly SEO for Chennai businesses, from ₹20,000 a month, with clear work and plain reports. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

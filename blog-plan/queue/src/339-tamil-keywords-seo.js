@@ -61,12 +61,12 @@ module.exports = {
     ["Can I use machine translation for Tamil pages?", "It is better to have pages written or edited by a fluent Tamil writer, so they read naturally and build trust."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/tamil-english-website/", "Building a Tamil and English website", "5 min"],
     ["/blog/keyword-research-small-business/", "Keyword research without paid tools", "5 min"],
   ],
   cta: {
     h: "Want to reach Tamil-speaking customers?",
-    p: `I research bilingual keywords and plan Tamil content as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I research bilingual keywords and plan Tamil content as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

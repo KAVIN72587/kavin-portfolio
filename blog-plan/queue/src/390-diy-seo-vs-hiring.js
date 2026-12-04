@@ -65,6 +65,6 @@ module.exports = {
   ],
   cta: {
     h: "Want help with the parts you cannot do?",
-    p: `I work alongside owners on SEO, handling the technical and strategic work, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I work alongside owners on SEO, handling the technical and strategic work, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

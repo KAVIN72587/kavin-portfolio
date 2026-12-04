@@ -55,12 +55,12 @@ module.exports = {
     ["Do I need SEO every month?", "After an initial clean-up, regular work keeps you ahead of competitors and Google changes. Some businesses pause after a strong year, but rankings tend to slide without attention."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/local-seo-near-me/", "Showing up for near me searches", "5 min"],
     ["/blog/website-not-showing-on-google/", "Why your website is not on Google", "5 min"],
   ],
   cta: {
     h: "Want an honest SEO quote?",
-    p: `I offer monthly SEO for Chennai businesses, from ₹20,000 a month, with a clear list of work and plain reports. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I offer monthly SEO for Chennai businesses, from ₹20,000 a month, with a clear list of work and plain reports. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

@@ -61,12 +61,12 @@ module.exports = {
     ["Do image file names matter for SEO?", "A little. Descriptive file names help Google understand images and make your media library easier to manage."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/website-image-sizes/", "Website image sizes explained", "5 min"],
     ["/blog/on-page-seo-checklist/", "The on-page SEO checklist", "5 min"],
   ],
   cta: {
     h: "Want your images optimised properly?",
-    p: `I fix image sizes, names and alt text as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I fix image sizes, names and alt text as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

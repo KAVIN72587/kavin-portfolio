@@ -63,12 +63,12 @@ module.exports = {
     ["How long should a service page be?", "Long enough to answer customers' main questions, usually several hundred words or more with clear sections."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/on-page-seo-checklist/", "The on-page SEO checklist", "5 min"],
     ["/blog/website-call-to-action/", "Website calls to action that work", "5 min"],
   ],
   cta: {
     h: "Want service pages that bring enquiries?",
-    p: `I plan and improve service pages as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I plan and improve service pages as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

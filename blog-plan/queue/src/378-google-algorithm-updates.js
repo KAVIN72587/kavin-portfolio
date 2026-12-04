@@ -61,12 +61,12 @@ module.exports = {
     ["How long does recovery from a core update take?", "It varies. Improvements may take months to show, sometimes not until the next core update."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-traffic-dropped/", "When Google traffic suddenly drops", "5 min"],
     ["/blog/seo-content-writing/", "Writing pages that rank", "5 min"],
   ],
   cta: {
     h: "Rankings moved after an update?",
-    p: `I review update impacts and improve content as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I review update impacts and improve content as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

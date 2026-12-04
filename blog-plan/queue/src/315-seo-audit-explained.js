@@ -61,12 +61,12 @@ module.exports = {
     ["How often should I get an SEO audit?", "A full audit once a year is enough for most small sites, with lighter checks every few months."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/technical-seo-basics/", "Technical SEO, without the jargon", "5 min"],
     ["/blog/seo-first-90-days/", "The first 90 days of SEO", "5 min"],
   ],
   cta: {
     h: "Want a clear, honest SEO audit?",
-    p: `I start every SEO client with a focused audit and action list, as part of my monthly service from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I start every SEO client with a focused audit and action list, as part of my monthly service from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

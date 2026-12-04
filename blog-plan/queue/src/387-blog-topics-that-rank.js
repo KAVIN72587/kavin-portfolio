@@ -63,12 +63,12 @@ module.exports = {
     ["Should I post company news on my blog?", "Occasionally is fine, but news rarely brings search visitors. Focus the blog on helpful customer questions."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/small-business-blog-worth-it/", "Is a business blog worth the effort?", "5 min"],
     ["/blog/keyword-research-small-business/", "Keyword research without paid tools", "5 min"],
   ],
   cta: {
     h: "Want a blog plan that brings enquiries?",
-    p: `I plan and write blog content that supports your services as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I plan and write blog content that supports your services as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };

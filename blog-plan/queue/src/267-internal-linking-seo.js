@@ -59,12 +59,12 @@ module.exports = {
     ["Does anchor text matter for internal links?", "Yes. Descriptive anchor text helps Google understand the linked page. Avoid 'click here' and avoid stuffing the same keyword everywhere."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/on-page-seo-checklist/", "The on-page SEO checklist", "5 min"],
     ["/blog/homepage-structure/", "How to structure a homepage", "5 min"],
   ],
   cta: {
     h: "Want your site linked up properly?",
-    p: `I improve internal linking as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I improve internal linking as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

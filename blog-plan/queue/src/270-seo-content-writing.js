@@ -59,12 +59,12 @@ module.exports = {
     ["How often should I update my content?", "Review key pages at least once a year, and update prices, processes and photos whenever they change."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/website-content-what-to-write/", "What to write on your website", "5 min"],
     ["/blog/keyword-research-small-business/", "Keyword research without paid tools", "5 min"],
   ],
   cta: {
     h: "Want pages that rank and convert?",
-    p: `I plan and write SEO content as part of my monthly service, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I plan and write SEO content as part of my monthly service, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

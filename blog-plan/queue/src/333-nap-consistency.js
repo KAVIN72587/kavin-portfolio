@@ -59,12 +59,12 @@ module.exports = {
     ["What should I do after moving premises?", "Update your Business Profile and website first, then every directory and social profile, and look for old listings to correct."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/local-citations-india/", "Directory listings that still matter", "5 min"],
     ["/blog/local-business-schema/", "Schema markup, in plain English", "5 min"],
   ],
   cta: {
     h: "Want your listings made consistent?",
-    p: `I clean up business details across the web as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your business details")}.`,
+    p: `I clean up business details across the web as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your business details")}.`,
   },
 };

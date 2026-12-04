@@ -61,12 +61,12 @@ module.exports = {
     ["Can I add a phone number in a post?", "It is better to use the call button. Posts with phone numbers in the text are sometimes rejected."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/google-business-profile-ranking/", "Getting your listing into the map pack", "5 min"],
     ["/blog/seasonal-seo-festivals/", "Ranking before the festival rush", "5 min"],
   ],
   cta: {
     h: "Want your listing kept active?",
-    p: `I manage Business Profile posts and updates as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your listing")}.`,
+    p: `I manage Business Profile posts and updates as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your listing")}.`,
   },
 };

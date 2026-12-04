@@ -59,12 +59,12 @@ module.exports = {
     ["Can schema cause problems?", "Only if it contains wrong or misleading information, such as fake reviews or details not shown on the page."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/technical-seo-basics/", "Technical SEO, without the jargon", "5 min"],
     ["/blog/local-citations-india/", "Directory listings that still matter", "5 min"],
   ],
   cta: {
     h: "Want your schema set up properly?",
-    p: `I add and test schema as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I add and test schema as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

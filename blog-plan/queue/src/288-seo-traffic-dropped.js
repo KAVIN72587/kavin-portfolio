@@ -59,12 +59,12 @@ module.exports = {
     ["Should I redesign my site after a traffic drop?", "Not until you know the cause. A redesign done in panic can make the problem worse."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-report-what-to-check/", "Reading an SEO report properly", "5 min"],
     ["/blog/domain-expired-what-happens/", "What happens when a domain expires", "5 min"],
   ],
   cta: {
     h: "Traffic dropped and not sure why?",
-    p: `I diagnose and fix traffic drops as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a review.`,
+    p: `I diagnose and fix traffic drops as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a review.`,
   },
 };

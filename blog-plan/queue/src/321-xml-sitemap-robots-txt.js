@@ -61,12 +61,12 @@ module.exports = {
     ["Where do I find my sitemap?", "Usually at yoursite.com/sitemap.xml or a similar address. Your SEO plugin or platform settings will show the exact location."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/technical-seo-basics/", "Technical SEO, without the jargon", "5 min"],
     ["/blog/search-console-setup/", "Setting up Search Console", "5 min"],
   ],
   cta: {
     h: "Want your technical setup checked?",
-    p: `I check sitemaps, robots files and indexing as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I check sitemaps, robots files and indexing as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

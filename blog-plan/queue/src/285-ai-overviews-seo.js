@@ -59,12 +59,12 @@ module.exports = {
     ["Is SEO still worth it with AI search?", "Yes, especially for local businesses. People still need to choose and contact a real business, and that happens through search."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-content-writing/", "Writing pages that rank", "5 min"],
     ["/blog/google-business-profile-ranking/", "Getting your listing into the map pack", "5 min"],
   ],
   cta: {
     h: "Want SEO that adapts to AI search?",
-    p: `I keep local SEO up to date with how people search now, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I keep local SEO up to date with how people search now, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

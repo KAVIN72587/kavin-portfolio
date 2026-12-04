@@ -61,12 +61,12 @@ module.exports = {
     ["How do I improve my Core Web Vitals?", "Compress images, reduce plugins and scripts, set image dimensions and use reliable hosting. These fix most small-site problems."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/pagespeed-score-explained/", "What your PageSpeed score means", "5 min"],
     ["/blog/image-seo-alt-text/", "Images that help your SEO", "5 min"],
   ],
   cta: {
     h: "Want a faster, smoother site?",
-    p: `I fix speed and Core Web Vitals issues as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I fix speed and Core Web Vitals issues as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

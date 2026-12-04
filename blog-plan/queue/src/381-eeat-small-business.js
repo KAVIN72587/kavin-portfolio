@@ -63,12 +63,12 @@ module.exports = {
     ["How can a small business improve E-E-A-T?", "Show real work, team and qualifications, keep information accurate, collect genuine reviews and be transparent about who you are."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/about-page-small-business/", "An about page that builds trust", "5 min"],
     ["/blog/seo-content-writing/", "Writing pages that rank", "5 min"],
   ],
   cta: {
     h: "Want your site to show real trust?",
-    p: `I strengthen trust signals and content as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I strengthen trust signals and content as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

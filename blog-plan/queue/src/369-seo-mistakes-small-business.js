@@ -63,12 +63,12 @@ module.exports = {
     ["How quickly can fixing mistakes help?", "Fixes like titles, Business Profile updates and technical issues can show improvements within weeks."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/service-page-seo/", "Service pages that rank and sell", "5 min"],
     ["/blog/website-copy-mistakes/", "Website copy mistakes to avoid", "5 min"],
   ],
   cta: {
     h: "Want to know which mistakes your site has?",
-    p: `I review and fix common SEO problems as part of my monthly service, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I review and fix common SEO problems as part of my monthly service, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

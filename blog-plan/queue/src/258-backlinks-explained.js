@@ -59,12 +59,12 @@ module.exports = {
     ["Is it safe to buy backlinks?", "Buying links breaks Google's guidelines and often brings low-quality links that do not help or cause penalties."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/local-citations-india/", "Directory listings that still matter", "5 min"],
     ["/blog/seo-guarantee-red-flags/", "SEO promises that should worry you", "5 min"],
   ],
   cta: {
     h: "Want help earning good links?",
-    p: `I plan safe, local link building as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I plan safe, local link building as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

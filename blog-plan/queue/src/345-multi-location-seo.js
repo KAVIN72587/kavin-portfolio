@@ -63,12 +63,12 @@ module.exports = {
     ["Can branch pages have the same content?", "Avoid it. Make each page unique with local details, photos, team and reviews for that branch."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/service-area-pages/", "Area pages that actually help", "5 min"],
     ["/blog/nap-consistency/", "One name, address and phone everywhere", "5 min"],
   ],
   cta: {
     h: "Want every branch to rank locally?",
-    p: `I manage SEO for multi-branch businesses, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your branch details")} for a free review.`,
+    p: `I manage SEO for multi-branch businesses, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your branch details")} for a free review.`,
   },
 };

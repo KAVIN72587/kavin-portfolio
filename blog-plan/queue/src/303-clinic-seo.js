@@ -61,12 +61,12 @@ module.exports = {
     ["Can I reply to patient reviews?", "Yes, but never share medical or personal details. Thank them and invite them to contact the clinic privately."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/clinic-website-must-haves/", "What a clinic website needs", "5 min"],
     ["/blog/more-google-reviews/", "Getting more Google reviews", "5 min"],
   ],
   cta: {
     h: "Want more patients from Google?",
-    p: `I offer SEO for clinics and doctors in Chennai, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your clinic's website")} for a free review.`,
+    p: `I offer SEO for clinics and doctors in Chennai, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your clinic's website")} for a free review.`,
   },
 };

@@ -59,12 +59,12 @@ module.exports = {
     ["How much time does SEO take each month?", "The basics take about twenty minutes a month. Bigger improvements, like new pages, take more time and can be planned for quieter months."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-first-90-days/", "The first 90 days of SEO", "5 min"],
     ["/blog/festival-creatives-planning/", "Planning festival creatives ahead", "5 min"],
   ],
   cta: {
     h: "Want your 2027 SEO plan done for you?",
-    p: `I plan and run SEO through the year for Chennai businesses, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I plan and run SEO through the year for Chennai businesses, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

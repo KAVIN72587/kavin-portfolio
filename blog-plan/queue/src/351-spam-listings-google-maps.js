@@ -59,12 +59,12 @@ module.exports = {
     ["Should I add keywords to my name to compete?", "No. It breaks Google's guidelines and risks suspension of your genuine listing."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/google-business-profile-suspended/", "When your Google listing is suspended", "5 min"],
     ["/blog/google-business-profile-ranking/", "Getting your listing into the map pack", "5 min"],
   ],
   cta: {
     h: "Losing out to spam listings?",
-    p: `I strengthen legitimate listings and report spam as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your listing")}.`,
+    p: `I strengthen legitimate listings and report spam as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your listing")}.`,
   },
 };

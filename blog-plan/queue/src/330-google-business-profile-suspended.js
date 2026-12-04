@@ -59,12 +59,12 @@ module.exports = {
     ["Will I lose my reviews after suspension?", "Reviews are usually restored when a suspended listing is reinstated. Creating a new listing would start from zero."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/google-business-profile-ranking/", "Getting your listing into the map pack", "5 min"],
     ["/blog/google-business-profile-vs-website/", "Business Profile or website?", "5 min"],
   ],
   cta: {
     h: "Listing suspended or at risk?",
-    p: `I manage Business Profiles safely as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your listing")} for a review.`,
+    p: `I manage Business Profiles safely as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your listing")} for a review.`,
   },
 };

@@ -59,12 +59,12 @@ module.exports = {
     ["Should I target high-volume keywords?", "Only if you can realistically compete. Specific, lower-volume keywords with buying intent usually bring better results for small businesses."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/search-console-setup/", "Setting up Search Console", "5 min"],
     ["/blog/local-seo-near-me/", "Showing up for near me searches", "5 min"],
   ],
   cta: {
     h: "Want a keyword plan for your business?",
-    p: `I research keywords and improve pages as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
+    p: `I research keywords and improve pages as part of my monthly SEO, from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")} for a free review.`,
   },
 };

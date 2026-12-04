@@ -63,12 +63,12 @@ module.exports = {
     ["How do I track enquiries from SEO?", "Track form submissions and click-to-call in Analytics, check Business Profile actions and ask new customers how they found you."],
   ],
   related: [
-    ["/pricing/", "Pricing for every service", "pricing"],
+    ["/freelance-seo-specialist-chennai/", "SEO packages from ₹20,000 a month", "service"],
     ["/blog/seo-report-what-to-check/", "Reading an SEO report properly", "5 min"],
     ["/blog/search-console-performance-report/", "Reading your Search Console report", "5 min"],
   ],
   cta: {
     h: "Want SEO measured by results?",
-    p: `I report on enquiries and clicks, not vanity scores, as part of my monthly SEO from ₹20,000 a month. See ${ctaLink("/pricing/", "my pricing")} or ${ctaLink("/hire-me/", "send me your website")}.`,
+    p: `I report on enquiries and clicks, not vanity scores, as part of my monthly SEO from ₹20,000 a month. See ${ctaLink("/freelance-seo-specialist-chennai/", "my SEO packages")} or ${ctaLink("/hire-me/", "send me your website")}.`,
   },
 };
