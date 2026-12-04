@@ -260,7 +260,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 211 | queued 2026-12-05 | ugc-ad-video-editing | UGC ad video editing for brands | Video | Turning customer-style clips into ads that convert | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
 | 212 | idea | linkedin-native-video-business | LinkedIn native video for business India | Video | Short captioned videos that get comments, not just views | /corporate-video-editing-chennai/ |
 | 213 | done 2026-12-02 | video-editing-cost-india-2027 | video editing cost India 2027 | Video | Reels, YouTube, corporate and wedding rates side by side | /video-editing-charges-chennai/, /pricing/ |
-| 214 | queued 2026-12-04 | reels-batch-editing-monthly | monthly reels editing package what's included | Video | How many reels a month, and what a fair package covers | /reels-shorts-editing-chennai/, /pricing/ |
+| 214 | done 2026-12-04 | reels-batch-editing-monthly | monthly reels editing package what's included | Video | How many reels a month, and what a fair package covers | /reels-shorts-editing-chennai/, /pricing/ |
 | 215 | queued 2026-12-07 | year-in-review-video | year in review video for business | Video | A December recap video customers actually watch | /video-editing-chennai/ |
 | 216 | queued 2026-12-12 | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
 | 217 | queued 2026-12-08 | product-demo-video-tips | product demo video tips | Video | Showing how it works in under 90 seconds | /corporate-video-editing-chennai/ |
@@ -281,8 +281,8 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 225 | done 2026-12-02 | meta-ads-cost-india | Meta ads cost India | Ads | What Facebook and Instagram ads really cost per lead | /performance-marketer-chennai/, /pricing/ |
 | 226 | done 2026-12-03 | new-year-greeting-card-design | New Year greeting card design for clients | Design | Printed and digital greetings that do not look like templates | /social-media-creatives-chennai/, /poster-flyer-design-chennai/ |
 | 227 | done 2026-12-03 | google-ads-cost-chennai | Google ads cost per click Chennai | Ads | Click prices, budgets and what decides them | /performance-marketer-chennai/, /pricing/ |
-| 228 | queued 2026-12-04 | bilingual-logo-design | Tamil English bilingual logo | Design | Logos that work in two scripts without looking crowded | /logo-design-chennai/ |
-| 229 | queued 2026-12-04 | meta-vs-google-ads | Meta ads vs Google ads | Ads | Creating demand or catching it: which to start with | /performance-marketer-chennai/ |
+| 228 | done 2026-12-04 | bilingual-logo-design | Tamil English bilingual logo | Design | Logos that work in two scripts without looking crowded | /logo-design-chennai/ |
+| 229 | done 2026-12-04 | meta-vs-google-ads | Meta ads vs Google ads | Ads | Creating demand or catching it: which to start with | /performance-marketer-chennai/ |
 | 230 | queued 2026-12-05 | email-signature-design | email signature design | Design | A clean signature that works in every inbox | /graphic-design-chennai/ |
 | 231 | queued 2026-12-05 | ad-budget-small-business | how much to spend on ads small business | Ads | Working out a monthly ad budget from your numbers | /performance-marketer-chennai/, /pricing/ |
 | 232 | queued 2026-12-06 | colour-codes-cmyk-rgb-pantone | CMYK RGB HEX Pantone explained | Design | Which colour code goes where, and why colours shift | /graphic-design-chennai/ |

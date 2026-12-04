@@ -210,6 +210,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | ai-video-editing-what-it-cant-do | Peter Stumpf | https://unsplash.com/photos/1574717024239-25253f4ef40a |
 | new-year-greeting-card-design | Annie Spratt | https://unsplash.com/photos/1481011784351-b0227b9f4a80 |
 | google-ads-cost-chennai | John | https://unsplash.com/photos/1516321318423-f06f85e504b3 |
+| reels-batch-editing-monthly | Yianni Mathioudakis | https://unsplash.com/photos/1697649272441-be6e4a563e9b |
+| bilingual-logo-design | Frank Rolando Romero | https://unsplash.com/photos/1574835486463-8772346a453b |
+| meta-vs-google-ads | Jakub Żerdzicki | https://unsplash.com/photos/1707157281599-d155d1da5b4c |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -418,3 +421,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | ai-video-editing-what-it-cant-do (mid-article) | GR Stocks | https://unsplash.com/photos/1598899134739-24c46f58b8c0 |
 | new-year-greeting-card-design (mid-article) | Kate Macate | https://unsplash.com/photos/1566125882500-87e10f726cdc |
 | google-ads-cost-chennai (mid-article) | Towfiqu barbhuiya | https://unsplash.com/photos/1633158829585-23ba8f7c8caf |
+| reels-batch-editing-monthly (mid-article) | Aditya Chinchure | https://unsplash.com/photos/1558383745-6274e5c505c5 |
+| bilingual-logo-design (mid-article) | Alexandre Pascal | https://unsplash.com/photos/1685661241913-84a6468c8ff2 |
+| meta-vs-google-ads (mid-article) | Agence Olloweb | https://unsplash.com/photos/1516383274235-5f42d6c6426d |
