@@ -1463,17 +1463,6 @@
     "words": 916
   },
   {
-    "row": 225,
-    "date": "2026-12-02",
-    "slug": "meta-ads-cost-india",
-    "cat": "Ads",
-    "title": "Meta Ads Cost in India: What You Really Pay per Lead",
-    "cardTitle": "What Meta ads really cost per lead",
-    "card": "There is no fixed price for Facebook and Instagram ads. How the auction works, and how to tell whether your cost per lead is good.",
-    "minutes": 5,
-    "words": 986
-  },
-  {
     "row": 209,
     "date": "2026-12-03",
     "slug": "ai-video-editing-what-it-cant-do",
@@ -1496,17 +1485,6 @@
     "words": 928
   },
   {
-    "row": 227,
-    "date": "2026-12-03",
-    "slug": "google-ads-cost-chennai",
-    "cat": "Ads",
-    "title": "Google Ads Cost per Click in Chennai: What Decides It",
-    "cardTitle": "Why one Google click costs ₹10 and another ₹200",
-    "card": "Google Ads has no fixed price. What decides your cost per click in Chennai, and how to budget so the clicks turn into enquiries.",
-    "minutes": 5,
-    "words": 942
-  },
-  {
     "row": 214,
     "date": "2026-12-04",
     "slug": "reels-batch-editing-monthly",
@@ -1527,17 +1505,6 @@
     "card": "Two scripts, one logo, and no clutter. How to pair Tamil and English so both read clearly on boards, packs and phones.",
     "minutes": 5,
     "words": 925
-  },
-  {
-    "row": 229,
-    "date": "2026-12-04",
-    "slug": "meta-vs-google-ads",
-    "cat": "Ads",
-    "title": "Meta Ads vs Google Ads: Which Should You Start With?",
-    "cardTitle": "Meta or Google: which ads first?",
-    "card": "One platform creates demand, the other catches it. How to choose where your first ad rupee goes.",
-    "minutes": 5,
-    "words": 915
   },
   {
     "row": 22,
@@ -1575,13 +1542,13 @@
   {
     "row": 231,
     "date": "2026-12-05",
-    "slug": "ad-budget-small-business",
-    "cat": "Ads",
-    "title": "How Much Should a Small Business Spend on Ads?",
-    "cardTitle": "How much should you spend on ads?",
-    "card": "Not a random number or whatever is left over. How to work out a monthly ad budget from what a customer is worth.",
+    "slug": "seo-cost-chennai",
+    "cat": "SEO",
+    "title": "How Much Does SEO Cost in Chennai? A Fair Monthly Fee",
+    "cardTitle": "What SEO really costs in Chennai",
+    "card": "₹3,000 packages and ₹1 lakh retainers both exist. What a fair monthly SEO fee should pay for, and how to compare quotes.",
     "minutes": 5,
-    "words": 908
+    "words": 988
   },
   {
     "row": 210,
@@ -1608,13 +1575,13 @@
   {
     "row": 233,
     "date": "2026-12-06",
-    "slug": "conversion-tracking-basics",
-    "cat": "Ads",
-    "title": "Conversion Tracking for Ads: Why It Comes Before Spend",
-    "cardTitle": "Why tracking comes before ad spend",
-    "card": "Without tracking, ad platforms optimise for clicks, not customers. What to track and how it changes your results.",
+    "slug": "how-long-does-seo-take",
+    "cat": "SEO",
+    "title": "How Long Does SEO Take? Realistic Timelines for 2027",
+    "cardTitle": "How long SEO really takes",
+    "card": "Not two weeks, not two years. What to expect in month one, three, six and twelve, and what changes the pace.",
     "minutes": 5,
-    "words": 901
+    "words": 987
   },
   {
     "row": 215,
@@ -1641,13 +1608,13 @@
   {
     "row": 235,
     "date": "2026-12-07",
-    "slug": "click-to-whatsapp-ads",
-    "cat": "Ads",
-    "title": "Click-to-WhatsApp Ads: Start Chats, Then Win the Sale",
-    "cardTitle": "Ads that start a WhatsApp chat",
-    "card": "Many customers would rather message than fill a form. How click-to-WhatsApp ads work, and how to handle the chats they bring.",
+    "slug": "seo-freelancer-vs-agency",
+    "cat": "SEO",
+    "title": "SEO Freelancer vs Agency: Which Suits a Small Business?",
+    "cardTitle": "SEO freelancer or agency?",
+    "card": "Who actually works on your site, what you pay for, and the questions that show whether either option is right for you.",
     "minutes": 5,
-    "words": 976
+    "words": 981
   },
   {
     "row": 217,
@@ -1685,13 +1652,13 @@
   {
     "row": 237,
     "date": "2026-12-08",
-    "slug": "meta-lead-form-quality",
-    "cat": "Ads",
-    "title": "Facebook Lead Ads Bringing Junk Leads? How to Fix It",
-    "cardTitle": "Fixing junk leads from Facebook forms",
-    "card": "Wrong numbers, people who never asked, and leads who do not pick up. Why Meta lead forms do this and how to get better leads.",
+    "slug": "keyword-research-small-business",
+    "cat": "SEO",
+    "title": "Keyword Research for Small Business, Without Paid Tools",
+    "cardTitle": "Keyword research without paid tools",
+    "card": "The words you use for your business are not always the words customers type. How to find theirs, for free.",
     "minutes": 5,
-    "words": 947
+    "words": 932
   },
   {
     "row": 219,
@@ -1718,13 +1685,13 @@
   {
     "row": 239,
     "date": "2026-12-09",
-    "slug": "ads-agency-vs-freelancer",
-    "cat": "Ads",
-    "title": "Ads Agency or Freelancer: Who Should Run Your Ads?",
-    "cardTitle": "Agency or freelancer for your ads?",
-    "card": "The person who pitched you is rarely the one running your ads. What changes between an agency and a freelance performance marketer.",
+    "slug": "google-business-profile-ranking",
+    "cat": "SEO",
+    "title": "How to Rank Your Google Business Profile in the Map Pack",
+    "cardTitle": "Getting your listing into the map pack",
+    "card": "The three map results get most of the local clicks. What decides who appears there, and what you can change.",
     "minutes": 5,
-    "words": 974
+    "words": 937
   },
   {
     "row": 220,
@@ -1747,17 +1714,6 @@
     "card": "Browser tabs, app icons and WhatsApp profile pictures show your logo tiny. How to create a small version that still reads.",
     "minutes": 5,
     "words": 946
-  },
-  {
-    "row": 241,
-    "date": "2026-12-10",
-    "slug": "ad-account-ownership",
-    "cat": "Ads",
-    "title": "Who Owns Your Ad Account? Keep Ads in Your Business Name",
-    "cardTitle": "Is your ad account actually yours?",
-    "card": "Many businesses discover their ads ran from the agency's account only when they try to leave. How to make sure you own everything.",
-    "minutes": 5,
-    "words": 974
   },
   {
     "row": 221,
@@ -1793,17 +1749,6 @@
     "words": 932
   },
   {
-    "row": 243,
-    "date": "2026-12-11",
-    "slug": "chatgpt-ads-india",
-    "cat": "Ads",
-    "title": "ChatGPT Ads in India: What They Are and Who Should Test",
-    "cardTitle": "ChatGPT ads: should you test them yet?",
-    "card": "People now ask ChatGPT what to buy and who to hire. What ads inside ChatGPT are, and which Chennai businesses should try them early.",
-    "minutes": 5,
-    "words": 939
-  },
-  {
     "row": 216,
     "date": "2026-12-12",
     "slug": "new-year-video-greetings-business",
@@ -1824,17 +1769,6 @@
     "card": "Drivers on OMR or Anna Salai give your hoarding a glance, not a read. How to design one that works at speed.",
     "minutes": 5,
     "words": 926
-  },
-  {
-    "row": 245,
-    "date": "2026-12-12",
-    "slug": "google-ads-negative-keywords",
-    "cat": "Ads",
-    "title": "Google Ads Negative Keywords: Stop Paying for Junk Clicks",
-    "cardTitle": "Stop paying for junk Google clicks",
-    "card": "Your ad shows for \"jobs\", \"free\" and \"course\" searches, and you pay for every click. How negative keywords fix that.",
-    "minutes": 5,
-    "words": 945
   },
   {
     "row": 222,
@@ -1859,17 +1793,6 @@
     "words": 936
   },
   {
-    "row": 247,
-    "date": "2026-12-13",
-    "slug": "performance-max-explained",
-    "cat": "Ads",
-    "title": "Performance Max Explained: When to Use PMax, When Not To",
-    "cardTitle": "Performance Max: when it helps, when it hurts",
-    "card": "Google keeps recommending Performance Max. What it actually does, what it needs to work, and when a plain Search campaign is better.",
-    "minutes": 5,
-    "words": 917
-  },
-  {
     "row": 223,
     "date": "2026-12-14",
     "slug": "video-editor-trial-task",
@@ -1890,17 +1813,6 @@
     "card": "If customers cannot spell it, they cannot search for it. How to choose a name that works on signboards, phones and Google.",
     "minutes": 5,
     "words": 921
-  },
-  {
-    "row": 249,
-    "date": "2026-12-14",
-    "slug": "linkedin-ads-worth-it",
-    "cat": "Ads",
-    "title": "Are LinkedIn Ads Worth It in India? When Costly Clicks Pay",
-    "cardTitle": "When LinkedIn ads are worth the price",
-    "card": "LinkedIn clicks cost far more than Meta clicks. When that is still a bargain, and when your money is better spent elsewhere.",
-    "minutes": 5,
-    "words": 923
   },
   {
     "row": 25,
@@ -1936,17 +1848,6 @@
     "words": 917
   },
   {
-    "row": 251,
-    "date": "2026-12-15",
-    "slug": "ad-creative-testing",
-    "cat": "Ads",
-    "title": "How Many Ad Creatives Should You Test at Once?",
-    "cardTitle": "How many ad creatives to test",
-    "card": "One ad is a guess. Twenty ads on a small budget is noise. How many creatives to test, and how to learn from them.",
-    "minutes": 5,
-    "words": 904
-  },
-  {
     "row": 252,
     "date": "2026-12-16",
     "slug": "premiere-vs-davinci-resolve",
@@ -1969,17 +1870,6 @@
     "words": 908
   },
   {
-    "row": 254,
-    "date": "2026-12-16",
-    "slug": "retargeting-ads-basics",
-    "cat": "Ads",
-    "title": "Retargeting Ads: Reach People Who Visited but Didn't Enquire",
-    "cardTitle": "Retargeting people who almost enquired",
-    "card": "Most visitors leave without contacting you. Retargeting brings them back with the right reminder at the right time.",
-    "minutes": 5,
-    "words": 928
-  },
-  {
     "row": 255,
     "date": "2026-12-17",
     "slug": "capcut-for-business-videos",
@@ -2000,17 +1890,6 @@
     "card": "Drawn images can explain and charm; real photos build trust. How to choose, and how to use both without a messy look.",
     "minutes": 5,
     "words": 966
-  },
-  {
-    "row": 257,
-    "date": "2026-12-17",
-    "slug": "ad-landing-page-checklist",
-    "cat": "Ads",
-    "title": "Landing Page Checklist for Ads: What the Page Needs",
-    "cardTitle": "What the page after the ad click needs",
-    "card": "You paid for the click. The page decides whether it becomes a lead. A checklist for landing pages that convert ad traffic.",
-    "minutes": 5,
-    "words": 949
   },
   {
     "row": 258,
@@ -2046,17 +1925,6 @@
     "words": 924
   },
   {
-    "row": 260,
-    "date": "2026-12-18",
-    "slug": "cost-per-lead-benchmarks",
-    "cat": "Ads",
-    "title": "What's a Good Cost per Lead in India? Judge It Properly",
-    "cardTitle": "What's a good cost per lead?",
-    "card": "₹200 a lead can be wonderful or terrible. How to judge your cost per lead against what customers are actually worth.",
-    "minutes": 5,
-    "words": 959
-  },
-  {
     "row": 261,
     "date": "2026-12-19",
     "slug": "founder-story-video",
@@ -2079,17 +1947,6 @@
     "words": 916
   },
   {
-    "row": 263,
-    "date": "2026-12-19",
-    "slug": "boost-post-vs-ads-manager",
-    "cat": "Ads",
-    "title": "Boost Post vs Ads Manager: Why Boosting Usually Costs More",
-    "cardTitle": "Why the Boost button wastes money",
-    "card": "Boosting is easy, and that is the problem. What happens when you boost a post, and why Ads Manager usually brings better results.",
-    "minutes": 5,
-    "words": 949
-  },
-  {
     "row": 264,
     "date": "2026-12-20",
     "slug": "royalty-free-music-sources",
@@ -2110,17 +1967,6 @@
     "card": "Customers cannot smell your coffee through a screen. How packaging shows freshness, origin and flavour instead.",
     "minutes": 5,
     "words": 903
-  },
-  {
-    "row": 266,
-    "date": "2026-12-20",
-    "slug": "google-call-ads",
-    "cat": "Ads",
-    "title": "Google Call Ads: Make the Phone Ring, and Track Every Call",
-    "cardTitle": "Google ads that make the phone ring",
-    "card": "For urgent services, customers want to call, not fill in a form. How call ads and call tracking work on Google.",
-    "minutes": 5,
-    "words": 941
   },
   {
     "row": 267,
@@ -2156,17 +2002,6 @@
     "words": 908
   },
   {
-    "row": 269,
-    "date": "2026-12-21",
-    "slug": "local-radius-targeting",
-    "cat": "Ads",
-    "title": "Local Ads Radius Targeting: Reach People Who Can Visit",
-    "cardTitle": "Advertising only to people who can visit",
-    "card": "Five kilometres in Chennai can mean ten minutes or an hour. How to set radius targeting for local ads.",
-    "minutes": 5,
-    "words": 925
-  },
-  {
     "row": 270,
     "date": "2026-12-22",
     "slug": "sound-effects-in-videos",
@@ -2187,17 +2022,6 @@
     "card": "Customers spend lakhs based on trust. How a jeweller's logo, packaging and photos signal quality and honesty.",
     "minutes": 5,
     "words": 915
-  },
-  {
-    "row": 272,
-    "date": "2026-12-22",
-    "slug": "meta-learning-phase",
-    "cat": "Ads",
-    "title": "Meta Ads Learning Phase: Why Week One Swings So Much",
-    "cardTitle": "Why Meta ads swing in the first week",
-    "card": "Day one is great, day three is terrible. What the learning phase is, and why changing ads too soon makes it worse.",
-    "minutes": 5,
-    "words": 916
   },
   {
     "row": 273,
@@ -2222,17 +2046,6 @@
     "words": 941
   },
   {
-    "row": 275,
-    "date": "2026-12-23",
-    "slug": "ad-fatigue-frequency",
-    "cat": "Ads",
-    "title": "Ad Fatigue and Frequency: When People Tire of Your Ads",
-    "cardTitle": "When people get tired of your ads",
-    "card": "A winning ad slowly stops winning. How to spot ad fatigue early and refresh before costs climb.",
-    "minutes": 5,
-    "words": 916
-  },
-  {
     "row": 276,
     "date": "2026-12-24",
     "slug": "green-screen-editing",
@@ -2253,17 +2066,6 @@
     "card": "A great gym brand ends up on members' T-shirts and Instagram stories. How to design one that works everywhere.",
     "minutes": 5,
     "words": 917
-  },
-  {
-    "row": 278,
-    "date": "2026-12-24",
-    "slug": "google-ads-quality-score",
-    "cat": "Ads",
-    "title": "Google Ads Quality Score: Pay Less by Being More Relevant",
-    "cardTitle": "Pay less per click with better Quality Score",
-    "card": "Google rewards relevance with cheaper clicks. What Quality Score measures and how to improve it.",
-    "minutes": 5,
-    "words": 900
   },
   {
     "row": 28,
@@ -2299,17 +2101,6 @@
     "words": 923
   },
   {
-    "row": 281,
-    "date": "2026-12-25",
-    "slug": "youtube-ads-small-business",
-    "cat": "Ads",
-    "title": "YouTube Ads for Small Business: Video Ads People Watch",
-    "cardTitle": "YouTube ads people don't skip",
-    "card": "Viewers can skip after five seconds. How small businesses use YouTube ads well, and what the first five seconds need.",
-    "minutes": 5,
-    "words": 946
-  },
-  {
     "row": 282,
     "date": "2026-12-26",
     "slug": "youtube-intro-outro",
@@ -2332,17 +2123,6 @@
     "words": 901
   },
   {
-    "row": 284,
-    "date": "2026-12-26",
-    "slug": "instagram-reels-ads",
-    "cat": "Ads",
-    "title": "Instagram Reels Ads: Ads That Look Like Reels, Not Ads",
-    "cardTitle": "Reels ads that don't look like ads",
-    "card": "People scroll past anything that looks like an advert. How to make Reels ads that feel native and still sell.",
-    "minutes": 5,
-    "words": 900
-  },
-  {
     "row": 285,
     "date": "2026-12-27",
     "slug": "video-pacing-editing",
@@ -2363,17 +2143,6 @@
     "card": "Guests look at the table while waiting for food. How a small table card can sell specials, desserts and reviews.",
     "minutes": 5,
     "words": 912
-  },
-  {
-    "row": 287,
-    "date": "2026-12-27",
-    "slug": "why-ads-stopped-working",
-    "cat": "Ads",
-    "title": "Why Did My Ads Stop Working? Diagnosing a Sudden Drop",
-    "cardTitle": "When ads suddenly stop working",
-    "card": "Leads were steady, then they dropped. A step-by-step way to find out why before you change everything.",
-    "minutes": 5,
-    "words": 951
   },
   {
     "row": 288,
@@ -2409,17 +2178,6 @@
     "words": 970
   },
   {
-    "row": 290,
-    "date": "2026-12-28",
-    "slug": "ads-first-90-days",
-    "cat": "Ads",
-    "title": "The First 90 Days of Ads: What to Expect, Week by Week",
-    "cardTitle": "What the first 90 days of ads look like",
-    "card": "Ads rarely work perfectly from day one. A realistic timeline for setup, testing and improving in the first three months.",
-    "minutes": 5,
-    "words": 950
-  },
-  {
     "row": 291,
     "date": "2026-12-29",
     "slug": "video-publish-checklist",
@@ -2442,17 +2200,6 @@
     "words": 951
   },
   {
-    "row": 293,
-    "date": "2026-12-29",
-    "slug": "annual-ads-plan-2027",
-    "cat": "Ads",
-    "title": "Your 2027 Advertising Plan: Campaigns Around Your Seasons",
-    "cardTitle": "Plan your 2027 ads around your seasons",
-    "card": "Most small businesses advertise in panic before busy seasons. How to plan a year of campaigns in one afternoon.",
-    "minutes": 5,
-    "words": 906
-  },
-  {
     "row": 294,
     "date": "2026-12-30",
     "slug": "fashion-reels-editing",
@@ -2473,17 +2220,6 @@
     "card": "Most readers first see your book as a tiny image online. How to design a cover that works small and on a shelf.",
     "minutes": 5,
     "words": 940
-  },
-  {
-    "row": 296,
-    "date": "2026-12-30",
-    "slug": "pongal-sale-ads-planning",
-    "cat": "Ads",
-    "title": "Pongal Sale Ads: Plan Festival Campaigns Before Costs Rise",
-    "cardTitle": "Plan your Pongal ads now",
-    "card": "Pongal shopping starts earlier than most ads do. How to plan festival campaigns so they launch on time and cost less.",
-    "minutes": 5,
-    "words": 960
   },
   {
     "row": 297,
@@ -2519,17 +2255,6 @@
     "words": 936
   },
   {
-    "row": 299,
-    "date": "2026-12-31",
-    "slug": "real-estate-lead-ads",
-    "cat": "Ads",
-    "title": "Real Estate Lead Ads That Bring Site Visits, Not Just Forms",
-    "cardTitle": "Property ads that bring site visits",
-    "card": "Hundreds of leads, few site visits. How to run real estate ads that bring serious buyers to the project.",
-    "minutes": 5,
-    "words": 928
-  },
-  {
     "row": 300,
     "date": "2027-01-01",
     "slug": "batch-shooting-day",
@@ -2550,17 +2275,6 @@
     "card": "Carousels are among the most engaging LinkedIn formats. How to design slides that people actually swipe through.",
     "minutes": 5,
     "words": 936
-  },
-  {
-    "row": 302,
-    "date": "2027-01-01",
-    "slug": "clinic-google-ads",
-    "cat": "Ads",
-    "title": "Google Ads for Clinics: Patient Searches, Done Responsibly",
-    "cardTitle": "Google ads that bring clinic appointments",
-    "card": "Patients search by treatment and area when they need care. How clinics can use Google Ads responsibly and effectively.",
-    "minutes": 5,
-    "words": 945
   },
   {
     "row": 303,
@@ -2585,17 +2299,6 @@
     "words": 930
   },
   {
-    "row": 305,
-    "date": "2027-01-02",
-    "slug": "coaching-admission-ads",
-    "cat": "Ads",
-    "title": "Coaching Centre Admission Ads: Plan Around the Season",
-    "cardTitle": "Admission ads for coaching centres",
-    "card": "Admission seasons need ads planned months ahead, not the week before. How coaching centres can fill batches.",
-    "minutes": 5,
-    "words": 910
-  },
-  {
     "row": 306,
     "date": "2027-01-03",
     "slug": "interior-design-reels",
@@ -2616,17 +2319,6 @@
     "card": "Designing a logo, printing boards and building a following, then receiving a legal notice. How to avoid that with a quick check first.",
     "minutes": 5,
     "words": 931
-  },
-  {
-    "row": 308,
-    "date": "2027-01-03",
-    "slug": "restaurant-meta-ads",
-    "cat": "Ads",
-    "title": "Restaurant Facebook and Instagram Ads That Fill Tables",
-    "cardTitle": "Instagram ads that fill restaurant tables",
-    "card": "Hungry people nearby, scrolling at the right time. How restaurants can use Meta ads to bring diners and orders.",
-    "minutes": 5,
-    "words": 927
   },
   {
     "row": 31,
@@ -2662,17 +2354,6 @@
     "words": 1010
   },
   {
-    "row": 311,
-    "date": "2027-01-04",
-    "slug": "ecommerce-roas-explained",
-    "cat": "Ads",
-    "title": "ROAS Explained for Ecommerce: Margins and Break-Even",
-    "cardTitle": "What ROAS really tells you",
-    "card": "A ROAS of 3 sounds great until you check your margins. How to work out the ROAS your store actually needs.",
-    "minutes": 5,
-    "words": 949
-  },
-  {
     "row": 312,
     "date": "2027-01-05",
     "slug": "4k-vs-1080p-video",
@@ -2693,17 +2374,6 @@
     "card": "AI images are quick and cheap, but rights and trust are not always clear. Where they are safe to use, and where to be careful.",
     "minutes": 5,
     "words": 952
-  },
-  {
-    "row": 314,
-    "date": "2027-01-05",
-    "slug": "advantage-plus-campaigns",
-    "cat": "Ads",
-    "title": "Meta Advantage+ Campaigns Explained: When to Trust Them",
-    "cardTitle": "Should you trust Meta's Advantage+?",
-    "card": "Meta keeps pushing automated Advantage+ campaigns. What they decide for you, what they need, and when manual control is better.",
-    "minutes": 5,
-    "words": 919
   },
   {
     "row": 315,
@@ -2728,17 +2398,6 @@
     "words": 939
   },
   {
-    "row": 317,
-    "date": "2027-01-06",
-    "slug": "google-shopping-ads-india",
-    "cat": "Ads",
-    "title": "Google Shopping Ads in India: Merchant Center and Feeds",
-    "cardTitle": "Google Shopping ads for your online store",
-    "card": "Shoppers see your product, price and photo right in Google. How Shopping ads work and why the product feed matters most.",
-    "minutes": 5,
-    "words": 953
-  },
-  {
     "row": 318,
     "date": "2027-01-07",
     "slug": "slow-motion-editing",
@@ -2759,17 +2418,6 @@
     "card": "Customers increasingly care about packaging waste. How to design greener packs and talk about them honestly.",
     "minutes": 5,
     "words": 901
-  },
-  {
-    "row": 320,
-    "date": "2027-01-07",
-    "slug": "ga4-key-events-for-ads",
-    "cat": "Ads",
-    "title": "GA4 Key Events for Ads: Mark the Actions That Matter",
-    "cardTitle": "Set up GA4 so your ads learn properly",
-    "card": "If GA4 counts page views as conversions, your ads chase the wrong people. How to mark the actions that really matter.",
-    "minutes": 5,
-    "words": 937
   },
   {
     "row": 321,
@@ -2794,17 +2442,6 @@
     "words": 938
   },
   {
-    "row": 323,
-    "date": "2027-01-08",
-    "slug": "utm-tags-explained",
-    "cat": "Ads",
-    "title": "UTM Tags Explained: Know Which Ad or Post Brought the Lead",
-    "cardTitle": "Know exactly where your leads come from",
-    "card": "Instagram bio, WhatsApp broadcast, Google ad or QR code? UTM tags tell you which link actually brought the visitor.",
-    "minutes": 5,
-    "words": 930
-  },
-  {
     "row": 324,
     "date": "2027-01-09",
     "slug": "pongal-reels-ideas",
@@ -2813,7 +2450,7 @@
     "cardTitle": "Pongal reels that feel local and still sell",
     "card": "Everyone posts a Pongal greeting. How to make festival reels that feel personal, local and bring customers in.",
     "minutes": 5,
-    "words": 942
+    "words": 941
   },
   {
     "row": 325,
@@ -2825,17 +2462,6 @@
     "card": "Every bag that leaves your shop is carried through the city. How to design bags people keep, reuse and notice.",
     "minutes": 5,
     "words": 915
-  },
-  {
-    "row": 326,
-    "date": "2027-01-09",
-    "slug": "ad-report-metrics",
-    "cat": "Ads",
-    "title": "How to Read an Ads Report: The Five Numbers That Matter",
-    "cardTitle": "The five numbers to check in your ads report",
-    "card": "Ads reports are full of numbers. Here are the five that tell you whether your money is working, and the ones to ignore.",
-    "minutes": 5,
-    "words": 959
   },
   {
     "row": 327,
@@ -2860,17 +2486,6 @@
     "words": 933
   },
   {
-    "row": 329,
-    "date": "2027-01-10",
-    "slug": "meta-ad-account-restricted",
-    "cat": "Ads",
-    "title": "Meta Ad Account Restricted? What to Do When Ads Are Blocked",
-    "cardTitle": "When Meta blocks your ads or account",
-    "card": "A rejected ad or restricted account can stop campaigns overnight. How to find the reason, fix it and avoid it next time.",
-    "minutes": 5,
-    "words": 908
-  },
-  {
     "row": 330,
     "date": "2027-01-11",
     "slug": "software-tutorial-video",
@@ -2891,17 +2506,6 @@
     "card": "A five-star graphic with \"Great service!\" convinces nobody. How to design testimonial posts that feel real and build trust.",
     "minutes": 5,
     "words": 921
-  },
-  {
-    "row": 332,
-    "date": "2027-01-11",
-    "slug": "special-ad-categories",
-    "cat": "Ads",
-    "title": "Meta Special Ad Categories: Property, Jobs and Credit Ads",
-    "cardTitle": "Running property, job or loan ads on Meta",
-    "card": "Property, recruitment and loan ads have special rules on Meta. What changes, and how to still get good results.",
-    "minutes": 5,
-    "words": 908
   },
   {
     "row": 333,
@@ -2926,17 +2530,6 @@
     "words": 945
   },
   {
-    "row": 335,
-    "date": "2027-01-12",
-    "slug": "ad-copy-that-converts",
-    "cat": "Ads",
-    "title": "Ad Copy That Converts: Headlines and Text That Bring Leads",
-    "cardTitle": "Ad copy that brings the right people",
-    "card": "Vague slogans get ignored. How to write ad headlines and text that speak to the right customers and get them to act.",
-    "minutes": 5,
-    "words": 910
-  },
-  {
     "row": 336,
     "date": "2027-01-13",
     "slug": "whatsapp-video-quality",
@@ -2957,17 +2550,6 @@
     "card": "Highlights are the first menu visitors see on your profile. How to choose and design covers that help people find what they need.",
     "minutes": 5,
     "words": 919
-  },
-  {
-    "row": 338,
-    "date": "2027-01-13",
-    "slug": "video-ads-vs-image-ads",
-    "cat": "Ads",
-    "title": "Video Ads vs Image Ads: Which Format to Run, and When",
-    "cardTitle": "Video ads or image ads?",
-    "card": "Video gets attention, images are quick and cheap. When each format works best, and why testing both usually wins.",
-    "minutes": 5,
-    "words": 937
   },
   {
     "row": 339,
@@ -2992,17 +2574,6 @@
     "words": 922
   },
   {
-    "row": 341,
-    "date": "2027-01-14",
-    "slug": "lead-follow-up-speed",
-    "cat": "Ads",
-    "title": "Lead Follow-Up Speed: Why Calling in 5 Minutes Wins",
-    "cardTitle": "Why calling leads back fast wins customers",
-    "card": "A lead called in five minutes is far more likely to buy than one called tomorrow. How to follow up fast and well.",
-    "minutes": 5,
-    "words": 938
-  },
-  {
     "row": 342,
     "date": "2027-01-15",
     "slug": "travel-video-editing",
@@ -3023,17 +2594,6 @@
     "card": "Confusing rate cards lead to endless questions. How to design price lists that are clear, honest and help customers choose.",
     "minutes": 5,
     "words": 946
-  },
-  {
-    "row": 344,
-    "date": "2027-01-15",
-    "slug": "lead-tracking-sheet-crm",
-    "cat": "Ads",
-    "title": "A Simple Lead Tracking Sheet That Shows Which Ads Work",
-    "cardTitle": "The simple sheet that shows which ads work",
-    "card": "Without tracking leads to sales, you never know which ads pay. A simple sheet that fixes that in minutes a day.",
-    "minutes": 5,
-    "words": 907
   },
   {
     "row": 345,
@@ -3058,17 +2618,6 @@
     "words": 923
   },
   {
-    "row": 347,
-    "date": "2027-01-16",
-    "slug": "offline-conversions",
-    "cat": "Ads",
-    "title": "Offline Conversions: Tell Meta and Google Which Leads Paid",
-    "cardTitle": "Teach your ads which leads actually paid",
-    "card": "Ad platforms see form fills, not sales. Offline conversions tell them which leads became customers, so they find more like them.",
-    "minutes": 5,
-    "words": 916
-  },
-  {
     "row": 348,
     "date": "2027-01-17",
     "slug": "short-film-editing",
@@ -3089,17 +2638,6 @@
     "card": "A plain slip of paper does not feel like a present. How to design gift vouchers people are proud to give.",
     "minutes": 5,
     "words": 909
-  },
-  {
-    "row": 350,
-    "date": "2027-01-17",
-    "slug": "lookalike-audiences",
-    "cat": "Ads",
-    "title": "Lookalike Audiences: Reach People Like Your Best Customers",
-    "cardTitle": "Finding more people like your best customers",
-    "card": "Your best customers are the best guide to who to target next. How lookalike audiences work and when they help.",
-    "minutes": 5,
-    "words": 912
   },
   {
     "row": 351,
@@ -3124,17 +2662,6 @@
     "words": 938
   },
   {
-    "row": 353,
-    "date": "2027-01-18",
-    "slug": "google-ads-location-settings",
-    "cat": "Ads",
-    "title": "Google Ads Location Settings: Stop Paying for Wrong Cities",
-    "cardTitle": "The Google Ads setting that wastes local budgets",
-    "card": "Your Chennai ads may be showing in other cities. How Google's location options work and how to fix them.",
-    "minutes": 5,
-    "words": 925
-  },
-  {
     "row": 354,
     "date": "2027-01-19",
     "slug": "ai-voiceover-vs-human",
@@ -3155,17 +2682,6 @@
     "card": "National days call for respect, not just a flag on a sale banner. How to create Republic Day posts that feel right.",
     "minutes": 5,
     "words": 916
-  },
-  {
-    "row": 356,
-    "date": "2027-01-19",
-    "slug": "brand-keyword-bidding",
-    "cat": "Ads",
-    "title": "Should You Bid on Your Own Brand Name in Google Ads?",
-    "cardTitle": "Should you pay for your own brand name?",
-    "card": "People searching your name will probably find you anyway. When brand ads protect you, and when they waste money.",
-    "minutes": 5,
-    "words": 905
   },
   {
     "row": 357,
@@ -3190,17 +2706,6 @@
     "words": 920
   },
   {
-    "row": 359,
-    "date": "2027-01-20",
-    "slug": "competitor-keywords-ads",
-    "cat": "Ads",
-    "title": "Bidding on Competitor Keywords: When It Works, and the Rules",
-    "cardTitle": "Should you bid on competitors' names?",
-    "card": "Showing your ad when people search a competitor sounds smart. When it works, what it costs, and the rules to follow.",
-    "minutes": 5,
-    "words": 917
-  },
-  {
     "row": 360,
     "date": "2027-01-21",
     "slug": "video-dubbing-multilingual",
@@ -3221,17 +2726,6 @@
     "card": "A short animated logo makes videos feel finished. How to use one well without slowing your videos down.",
     "minutes": 5,
     "words": 912
-  },
-  {
-    "row": 362,
-    "date": "2027-01-21",
-    "slug": "linkedin-lead-gen-forms",
-    "cat": "Ads",
-    "title": "LinkedIn Lead Gen Forms: Pre-Filled Forms for B2B Leads",
-    "cardTitle": "LinkedIn forms that bring B2B leads",
-    "card": "Professionals rarely fill long website forms from an ad. LinkedIn's pre-filled forms make it easy. How to use them well.",
-    "minutes": 5,
-    "words": 928
   },
   {
     "row": 363,
@@ -3256,17 +2750,6 @@
     "words": 905
   },
   {
-    "row": 365,
-    "date": "2027-01-22",
-    "slug": "b2b-lead-generation-india",
-    "cat": "Ads",
-    "title": "B2B Lead Generation in India: Ads, Content and Follow-Up",
-    "cardTitle": "B2B lead generation that fills the pipeline",
-    "card": "B2B buyers research for weeks and decide in groups. How to combine ads, content and follow-up to generate real B2B leads.",
-    "minutes": 5,
-    "words": 918
-  },
-  {
     "row": 366,
     "date": "2027-01-23",
     "slug": "before-after-reels",
@@ -3287,17 +2770,6 @@
     "card": "Mismatched backgrounds and colours make an online store look messy. How consistent product photo editing builds trust.",
     "minutes": 5,
     "words": 942
-  },
-  {
-    "row": 368,
-    "date": "2027-01-23",
-    "slug": "ad-spend-gst-invoices",
-    "cat": "Ads",
-    "title": "GST on Facebook and Google Ads in India: Keep It Tidy",
-    "cardTitle": "GST on your ad spend, explained simply",
-    "card": "Ad platforms charge GST, and invoices matter for your accounts. How to keep ad spend tidy for your accountant.",
-    "minutes": 5,
-    "words": 922
   },
   {
     "row": 369,
@@ -3322,17 +2794,6 @@
     "words": 923
   },
   {
-    "row": 371,
-    "date": "2027-01-24",
-    "slug": "minimum-test-budget",
-    "cat": "Ads",
-    "title": "Minimum Budget to Test Ads: How Small Can You Start?",
-    "cardTitle": "How small can your first ad test be?",
-    "card": "Too small a budget teaches nothing; too large risks money. How to size a first ad test that gives clear answers.",
-    "minutes": 5,
-    "words": 937
-  },
-  {
     "row": 372,
     "date": "2027-01-25",
     "slug": "video-review-tools",
@@ -3353,17 +2814,6 @@
     "card": "When every line shouts, nothing gets read. How typography hierarchy guides readers through your designs in the right order.",
     "minutes": 5,
     "words": 927
-  },
-  {
-    "row": 374,
-    "date": "2027-01-25",
-    "slug": "cost-per-result-vs-roas",
-    "cat": "Ads",
-    "title": "Cost per Lead or ROAS: Which Number Should Judge Your Ads?",
-    "cardTitle": "Cost per lead or ROAS: which matters?",
-    "card": "Service businesses watch cost per lead; online stores watch ROAS. When each is right, and the number that matters more.",
-    "minutes": 5,
-    "words": 947
   },
   {
     "row": 375,
@@ -3388,17 +2838,6 @@
     "words": 906
   },
   {
-    "row": 377,
-    "date": "2027-01-26",
-    "slug": "google-display-ads-worth-it",
-    "cat": "Ads",
-    "title": "Are Google Display Ads Worth It? Where Banner Ads Help",
-    "cardTitle": "Are Google Display ads worth it?",
-    "card": "Display ads reach millions of websites cheaply. Here is when that helps a small business, and when it wastes money.",
-    "minutes": 5,
-    "words": 913
-  },
-  {
     "row": 378,
     "date": "2027-01-27",
     "slug": "wedding-functions-video-edits",
@@ -3419,17 +2858,6 @@
     "card": "On delivery apps, customers order with their eyes from tiny thumbnails. How to make your dish photos and banners work.",
     "minutes": 5,
     "words": 901
-  },
-  {
-    "row": 380,
-    "date": "2027-01-27",
-    "slug": "meta-ads-placements",
-    "cat": "Ads",
-    "title": "Meta Ads Placements: Feed, Stories, Reels and the Rest",
-    "cardTitle": "Where your Meta ads actually show",
-    "card": "Your ad can appear in feeds, Stories, Reels, Messenger and partner apps. How placements work and how to make creatives fit.",
-    "minutes": 5,
-    "words": 935
   },
   {
     "row": 381,
@@ -3454,17 +2882,6 @@
     "words": 938
   },
   {
-    "row": 383,
-    "date": "2027-01-28",
-    "slug": "ad-scheduling-dayparting",
-    "cat": "Ads",
-    "title": "Ad Scheduling: Run Ads at the Hours You Can Answer",
-    "cardTitle": "Running ads when someone can answer",
-    "card": "A call ad ringing an empty office at midnight wastes money. How to schedule ads around when you can respond.",
-    "minutes": 5,
-    "words": 922
-  },
-  {
     "row": 384,
     "date": "2027-01-29",
     "slug": "reel-series-planning",
@@ -3487,17 +2904,6 @@
     "words": 934
   },
   {
-    "row": 386,
-    "date": "2027-01-29",
-    "slug": "ab-testing-ads",
-    "cat": "Ads",
-    "title": "A/B Testing Ads: Test One Change at a Time to Learn",
-    "cardTitle": "A/B tests that actually teach you something",
-    "card": "Changing five things at once tells you nothing. How to run simple ad tests that give clear, useful answers.",
-    "minutes": 5,
-    "words": 917
-  },
-  {
     "row": 387,
     "date": "2027-01-30",
     "slug": "how-i-edit-a-reel",
@@ -3518,17 +2924,6 @@
     "card": "Some trends help small brands stand out; others date within months. A practical look at what is worth adopting.",
     "minutes": 5,
     "words": 930
-  },
-  {
-    "row": 389,
-    "date": "2027-01-30",
-    "slug": "creator-partnership-ads",
-    "cat": "Ads",
-    "title": "Partnership Ads with Creators: Run Ads Through Their Handles",
-    "cardTitle": "Running ads through creators' handles",
-    "card": "People trust creators more than brands. How Meta partnership ads let you run ads from a creator's handle, and how to do it well.",
-    "minutes": 5,
-    "words": 935
   },
   {
     "row": 49,

@@ -67,7 +67,7 @@ module.exports = {
   related: [
     ["/graphic-design-chennai/", "Graphic design in Chennai", "service"],
     ["/performance-marketer-chennai/", "Performance marketing in Chennai", "service"],
-    ["/blog/linkedin-ads-worth-it/", "When LinkedIn ads are worth the price", "5 min"],
+    ["/blog/small-business-blog-worth-it/", "Is a business blog worth the effort?", "5 min"],
   ],
   cta: {
     h: "A guide that brings leads for years.",

@@ -67,7 +67,7 @@ module.exports = {
   related: [
     ["/reels-shorts-editing-chennai/", "Reels and Shorts editing in Chennai", "service"],
     ["/performance-marketer-chennai/", "Performance marketing in Chennai", "service"],
-    ["/blog/meta-ads-placements/", "Where your Meta ads actually show", "5 min"],
+    ["/blog/product-video-for-ads/", "Product videos that work in ads", "5 min"],
   ],
   cta: {
     h: "Video ads edited for every placement.",

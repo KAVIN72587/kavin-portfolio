@@ -67,7 +67,7 @@ module.exports = {
   related: [
     ["/reels-shorts-editing-chennai/", "Reels and Shorts editing in Chennai", "service"],
     ["/blog/pongal-creatives-early/", "Plan your Pongal posts before the rush", "5 min"],
-    ["/blog/pongal-sale-ads-planning/", "Plan your Pongal ads now", "5 min"],
+    ["/blog/festival-creatives-planning/", "Planning festival creatives ahead", "5 min"],
   ],
   cta: {
     h: "Pongal reels ready before the festival.",

@@ -332,6 +332,21 @@
       "source": "/comments/feed{/}?",
       "destination": "/blog/",
       "permanent": true
+    },
+    {
+      "source": "/blog/meta-ads-cost-india{/}?",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/google-ads-cost-chennai{/}?",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/meta-vs-google-ads{/}?",
+      "destination": "/blog/",
+      "permanent": true
     }
   ]
 }
