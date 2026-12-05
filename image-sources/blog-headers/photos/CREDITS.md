@@ -210,6 +210,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | new-year-greeting-card-design | Annie Spratt | https://unsplash.com/photos/1481011784351-b0227b9f4a80 |
 | reels-batch-editing-monthly | Yianni Mathioudakis | https://unsplash.com/photos/1697649272441-be6e4a563e9b |
 | bilingual-logo-design | Frank Rolando Romero | https://unsplash.com/photos/1574835486463-8772346a453b |
+| ugc-ad-video-editing | Anastase Maragos | https://unsplash.com/photos/1679158321118-c3441eaa482a |
+| email-signature-design | Kaitlyn Baker | https://unsplash.com/photos/1508780709619-79562169bc64 |
+| seo-cost-chennai | Justin Morgan | https://unsplash.com/photos/1633307057722-a4740ba0c5d0 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -418,3 +421,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | new-year-greeting-card-design (mid-article) | Kate Macate | https://unsplash.com/photos/1566125882500-87e10f726cdc |
 | reels-batch-editing-monthly (mid-article) | Aditya Chinchure | https://unsplash.com/photos/1558383745-6274e5c505c5 |
 | bilingual-logo-design (mid-article) | Alexandre Pascal | https://unsplash.com/photos/1685661241913-84a6468c8ff2 |
+| ugc-ad-video-editing (mid-article) | Ozgu Ozden | https://unsplash.com/photos/1510513205346-a54d6543a6b7 |
+| email-signature-design (mid-article) | Christin Hume | https://unsplash.com/photos/1515378960530-7c0da6231fb1 |
+| seo-cost-chennai (mid-article) | Justin Morgan | https://unsplash.com/photos/1625296276703-3fbc924f07b5 |
