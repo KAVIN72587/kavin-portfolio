@@ -213,6 +213,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | ugc-ad-video-editing | Anastase Maragos | https://unsplash.com/photos/1679158321118-c3441eaa482a |
 | email-signature-design | Kaitlyn Baker | https://unsplash.com/photos/1508780709619-79562169bc64 |
 | seo-cost-chennai | Justin Morgan | https://unsplash.com/photos/1633307057722-a4740ba0c5d0 |
+| faceless-youtube-channel-editing | Klim Musalimov | https://unsplash.com/photos/1660631228116-b3643559f611 |
+| colour-codes-cmyk-rgb-pantone | Andy Brown | https://unsplash.com/photos/1716471330459-063b3baf247e |
+| how-long-does-seo-take | Jakub Żerdzicki | https://unsplash.com/photos/1737442528819-5526652236e8 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -424,3 +427,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | ugc-ad-video-editing (mid-article) | Ozgu Ozden | https://unsplash.com/photos/1510513205346-a54d6543a6b7 |
 | email-signature-design (mid-article) | Christin Hume | https://unsplash.com/photos/1515378960530-7c0da6231fb1 |
 | seo-cost-chennai (mid-article) | Justin Morgan | https://unsplash.com/photos/1625296276703-3fbc924f07b5 |
+| faceless-youtube-channel-editing (mid-article) | Matthias Wagner | https://unsplash.com/photos/1527261834078-9b37d35a4a32 |
+| colour-codes-cmyk-rgb-pantone (mid-article) | Pierre Bamin | https://unsplash.com/photos/1702838646785-1e2379337b12 |
+| how-long-does-seo-take (mid-article) | 1981 Digital | https://unsplash.com/photos/1686061592689-312bbfb5c055 |

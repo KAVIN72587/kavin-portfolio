@@ -256,7 +256,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 207 | idea | manufacturer-website-must-haves | manufacturing company website India | Web | What buyers and distributors look for on a factory website | /web-design-chennai/ |
 | 208 | idea | hotel-resort-website-direct-booking | hotel website direct booking vs OTA | Web | Cutting OTA commission with a booking-ready site (pairs with homestay post) | /web-design-chennai/ |
 | 209 | done 2026-12-03 | ai-video-editing-what-it-cant-do | AI video editing vs human editor | Video | What AI tools do well, and where a human edit still wins | /video-editing-chennai/, /video-editing-charges-chennai/ |
-| 210 | queued 2026-12-06 | faceless-youtube-channel-editing | faceless YouTube channel video editing | Video | Voiceover, stock and motion: editing a faceless channel well | /youtube-video-editing-chennai/ |
+| 210 | done 2026-12-06 | faceless-youtube-channel-editing | faceless YouTube channel video editing | Video | Voiceover, stock and motion: editing a faceless channel well | /youtube-video-editing-chennai/ |
 | 211 | done 2026-12-05 | ugc-ad-video-editing | UGC ad video editing for brands | Video | Turning customer-style clips into ads that convert | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
 | 212 | idea | linkedin-native-video-business | LinkedIn native video for business India | Video | Short captioned videos that get comments, not just views | /corporate-video-editing-chennai/ |
 | 213 | done 2026-12-02 | video-editing-cost-india-2027 | video editing cost India 2027 | Video | Reels, YouTube, corporate and wedding rates side by side | /video-editing-charges-chennai/, /pricing/ |
@@ -287,8 +287,8 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 229 | removed 2026-12-04 (Ads dropped; 301 to /blog/) | meta-vs-google-ads | Meta ads vs Google ads | Ads | Creating demand or catching it: which to start with | /performance-marketer-chennai/ |
 | 230 | done 2026-12-05 | email-signature-design | email signature design | Design | A clean signature that works in every inbox | /graphic-design-chennai/ |
 | 231 | done 2026-12-05 | seo-cost-chennai | SEO cost Chennai | SEO | What monthly SEO costs and what the fee should cover | /pricing/, /hire-me/ |
-| 232 | queued 2026-12-06 | colour-codes-cmyk-rgb-pantone | CMYK RGB HEX Pantone explained | Design | Which colour code goes where, and why colours shift | /graphic-design-chennai/ |
-| 233 | queued 2026-12-06 | how-long-does-seo-take | how long does SEO take | SEO | Realistic timelines for a local business site | /pricing/ |
+| 232 | done 2026-12-06 | colour-codes-cmyk-rgb-pantone | CMYK RGB HEX Pantone explained | Design | Which colour code goes where, and why colours shift | /graphic-design-chennai/ |
+| 233 | done 2026-12-06 | how-long-does-seo-take | how long does SEO take | SEO | Realistic timelines for a local business site | /pricing/ |
 | 234 | queued 2026-12-07 | sweets-box-design | sweet box design | Print | Sweet boxes for Pongal and weddings that people keep | /packaging-design-chennai/ |
 | 235 | queued 2026-12-07 | seo-freelancer-vs-agency | SEO freelancer vs agency | SEO | Who actually does the work, and what to ask | /pricing/, /freelancer-vs-agency-chennai/ |
 | 236 | queued 2026-12-08 | presentation-template-design | PowerPoint template design for company | Design | A slide template your team can use without breaking it | /graphic-design-chennai/ |
