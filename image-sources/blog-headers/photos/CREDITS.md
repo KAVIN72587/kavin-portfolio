@@ -216,6 +216,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | faceless-youtube-channel-editing | Klim Musalimov | https://unsplash.com/photos/1660631228116-b3643559f611 |
 | colour-codes-cmyk-rgb-pantone | Andy Brown | https://unsplash.com/photos/1716471330459-063b3baf247e |
 | how-long-does-seo-take | Jakub Żerdzicki | https://unsplash.com/photos/1737442528819-5526652236e8 |
+| year-in-review-video | Rirri | https://unsplash.com/photos/1595981234058-a9302fb97229 |
+| sweets-box-design | Sadia Alam | https://unsplash.com/photos/1758910536889-43ce7b3199fd |
+| seo-freelancer-vs-agency | Dylan Gillis | https://unsplash.com/photos/1517048676732-d65bc937f952 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -430,3 +433,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | faceless-youtube-channel-editing (mid-article) | Matthias Wagner | https://unsplash.com/photos/1527261834078-9b37d35a4a32 |
 | colour-codes-cmyk-rgb-pantone (mid-article) | Pierre Bamin | https://unsplash.com/photos/1702838646785-1e2379337b12 |
 | how-long-does-seo-take (mid-article) | 1981 Digital | https://unsplash.com/photos/1686061592689-312bbfb5c055 |
+| year-in-review-video (mid-article) | Glen Carrie | https://unsplash.com/photos/1642943392730-ae57c9b77522 |
+| sweets-box-design (mid-article) | Baibhav Kumar | https://unsplash.com/photos/1707944145479-12755f0434d8 |
+| seo-freelancer-vs-agency (mid-article) | Headway | https://unsplash.com/photos/1517245386807-bb43f82c33c4 |

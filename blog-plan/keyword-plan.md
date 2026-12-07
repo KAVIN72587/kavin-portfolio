@@ -261,7 +261,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 212 | idea | linkedin-native-video-business | LinkedIn native video for business India | Video | Short captioned videos that get comments, not just views | /corporate-video-editing-chennai/ |
 | 213 | done 2026-12-02 | video-editing-cost-india-2027 | video editing cost India 2027 | Video | Reels, YouTube, corporate and wedding rates side by side | /video-editing-charges-chennai/, /pricing/ |
 | 214 | done 2026-12-04 | reels-batch-editing-monthly | monthly reels editing package what's included | Video | How many reels a month, and what a fair package covers | /reels-shorts-editing-chennai/, /pricing/ |
-| 215 | queued 2026-12-07 | year-in-review-video | year in review video for business | Video | A December recap video customers actually watch | /video-editing-chennai/ |
+| 215 | done 2026-12-07 | year-in-review-video | year in review video for business | Video | A December recap video customers actually watch | /video-editing-chennai/ |
 | 216 | queued 2026-12-12 | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
 | 217 | queued 2026-12-08 | product-demo-video-tips | product demo video tips | Video | Showing how it works in under 90 seconds | /corporate-video-editing-chennai/ |
 | 218 | queued 2026-12-15 | training-video-editing | employee training video editing | Video | Screen recordings and talks turned into videos staff finish | /corporate-video-editing-chennai/ |
@@ -289,8 +289,8 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 231 | done 2026-12-05 | seo-cost-chennai | SEO cost Chennai | SEO | What monthly SEO costs and what the fee should cover | /pricing/, /hire-me/ |
 | 232 | done 2026-12-06 | colour-codes-cmyk-rgb-pantone | CMYK RGB HEX Pantone explained | Design | Which colour code goes where, and why colours shift | /graphic-design-chennai/ |
 | 233 | done 2026-12-06 | how-long-does-seo-take | how long does SEO take | SEO | Realistic timelines for a local business site | /pricing/ |
-| 234 | queued 2026-12-07 | sweets-box-design | sweet box design | Print | Sweet boxes for Pongal and weddings that people keep | /packaging-design-chennai/ |
-| 235 | queued 2026-12-07 | seo-freelancer-vs-agency | SEO freelancer vs agency | SEO | Who actually does the work, and what to ask | /pricing/, /freelancer-vs-agency-chennai/ |
+| 234 | done 2026-12-07 | sweets-box-design | sweet box design | Print | Sweet boxes for Pongal and weddings that people keep | /packaging-design-chennai/ |
+| 235 | done 2026-12-07 | seo-freelancer-vs-agency | SEO freelancer vs agency | SEO | Who actually does the work, and what to ask | /pricing/, /freelancer-vs-agency-chennai/ |
 | 236 | queued 2026-12-08 | presentation-template-design | PowerPoint template design for company | Design | A slide template your team can use without breaking it | /graphic-design-chennai/ |
 | 237 | queued 2026-12-08 | keyword-research-small-business | keyword research for small business | SEO | Finding the words customers type, without paid tools | /pricing/ |
 | 238 | queued 2026-12-09 | corporate-gift-hamper-design | corporate gift hamper design | Print | Branded hampers that do not look like promotional junk | /packaging-design-chennai/, /graphic-design-chennai/ |
