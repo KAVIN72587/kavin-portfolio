@@ -219,6 +219,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | year-in-review-video | Rirri | https://unsplash.com/photos/1595981234058-a9302fb97229 |
 | sweets-box-design | Sadia Alam | https://unsplash.com/photos/1758910536889-43ce7b3199fd |
 | seo-freelancer-vs-agency | Dylan Gillis | https://unsplash.com/photos/1517048676732-d65bc937f952 |
+| product-demo-video-tips | Ansis Kančs | https://unsplash.com/photos/1773825379472-5ee5bfa98658 |
+| presentation-template-design | Vitaly Gariev | https://unsplash.com/photos/1758691736483-5f600b509962 |
+| keyword-research-small-business | Agence Olloweb | https://unsplash.com/photos/1516382799247-87df95d790b7 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -436,3 +439,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | year-in-review-video (mid-article) | Glen Carrie | https://unsplash.com/photos/1642943392730-ae57c9b77522 |
 | sweets-box-design (mid-article) | Baibhav Kumar | https://unsplash.com/photos/1707944145479-12755f0434d8 |
 | seo-freelancer-vs-agency (mid-article) | Headway | https://unsplash.com/photos/1517245386807-bb43f82c33c4 |
+| product-demo-video-tips (mid-article) | Lorin Both | https://unsplash.com/photos/1750056393356-d1de9d222a29 |
+| presentation-template-design (mid-article) | Austin Distel | https://unsplash.com/photos/1557804506-669a67965ba0 |
+| keyword-research-small-business (mid-article) | Jakub Żerdzicki | https://unsplash.com/photos/1759661937582-0ccd5dacf20f |
