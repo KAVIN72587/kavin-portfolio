@@ -265,7 +265,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 216 | queued 2026-12-12 | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
 | 217 | done 2026-12-08 | product-demo-video-tips | product demo video tips | Video | Showing how it works in under 90 seconds | /corporate-video-editing-chennai/ |
 | 218 | queued 2026-12-15 | training-video-editing | employee training video editing | Video | Screen recordings and talks turned into videos staff finish | /corporate-video-editing-chennai/ |
-| 219 | queued 2026-12-09 | webinar-to-clips | turn webinar into short clips | Video | Getting ten useful clips out of one recorded session | /reels-shorts-editing-chennai/, /youtube-video-editing-chennai/ |
+| 219 | done 2026-12-09 | webinar-to-clips | turn webinar into short clips | Video | Getting ten useful clips out of one recorded session | /reels-shorts-editing-chennai/, /youtube-video-editing-chennai/ |
 | 220 | queued 2026-12-10 | wedding-reel-editing | wedding reel editing style | Video | The 60-second wedding reel couples share first | /wedding-video-editing-chennai/ |
 | 221 | queued 2026-12-11 | vertical-vs-horizontal-shooting | shoot vertical or horizontal video for both | Video | Framing once so one shoot works for YouTube and Reels | /video-editing-chennai/ |
 | 222 | queued 2026-12-13 | regional-language-video-captions | Tamil captions for videos | Video | Tamil and bilingual captions that reach more local viewers | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
@@ -293,8 +293,8 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 235 | done 2026-12-07 | seo-freelancer-vs-agency | SEO freelancer vs agency | SEO | Who actually does the work, and what to ask | /pricing/, /freelancer-vs-agency-chennai/ |
 | 236 | done 2026-12-08 | presentation-template-design | PowerPoint template design for company | Design | A slide template your team can use without breaking it | /graphic-design-chennai/ |
 | 237 | done 2026-12-08 | keyword-research-small-business | keyword research for small business | SEO | Finding the words customers type, without paid tools | /pricing/ |
-| 238 | queued 2026-12-09 | corporate-gift-hamper-design | corporate gift hamper design | Print | Branded hampers that do not look like promotional junk | /packaging-design-chennai/, /graphic-design-chennai/ |
-| 239 | queued 2026-12-09 | google-business-profile-ranking | how to rank Google Business Profile | SEO | What moves a listing into the map pack | /pricing/ |
+| 238 | done 2026-12-09 | corporate-gift-hamper-design | corporate gift hamper design | Print | Branded hampers that do not look like promotional junk | /packaging-design-chennai/, /graphic-design-chennai/ |
+| 239 | done 2026-12-09 | google-business-profile-ranking | how to rank Google Business Profile | SEO | What moves a listing into the map pack | /pricing/ |
 | 240 | queued 2026-12-10 | favicon-app-icon-logo | favicon and app icon from logo | Design | Making your logo work at 16 pixels | /logo-design-chennai/ |
 | 241 | queued 2026-12-10 | on-page-seo-checklist | on-page SEO checklist | SEO | Everything one page needs to rank | /pricing/ |
 | 242 | queued 2026-12-11 | newsletter-email-design | email newsletter design | Design | Newsletters people open and read on their phone | /graphic-design-chennai/ |

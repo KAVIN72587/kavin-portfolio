@@ -222,6 +222,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | product-demo-video-tips | Ansis Kančs | https://unsplash.com/photos/1773825379472-5ee5bfa98658 |
 | presentation-template-design | Vitaly Gariev | https://unsplash.com/photos/1758691736483-5f600b509962 |
 | keyword-research-small-business | Agence Olloweb | https://unsplash.com/photos/1516382799247-87df95d790b7 |
+| webinar-to-clips | Rodrigo Rodrigues | WOLF Λ R T | https://unsplash.com/photos/1766074903112-79661da9ab45 |
+| corporate-gift-hamper-design | Raymond Petrik | https://unsplash.com/photos/1766425221306-4d44f4011d4a |
+| google-business-profile-ranking | Sara Kozak | https://unsplash.com/photos/1768180316485-2c7306ab38ff |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -442,3 +445,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | product-demo-video-tips (mid-article) | Lorin Both | https://unsplash.com/photos/1750056393356-d1de9d222a29 |
 | presentation-template-design (mid-article) | Austin Distel | https://unsplash.com/photos/1557804506-669a67965ba0 |
 | keyword-research-small-business (mid-article) | Jakub Żerdzicki | https://unsplash.com/photos/1759661937582-0ccd5dacf20f |
+| webinar-to-clips (mid-article) | Glenn Carstens-Peters | https://unsplash.com/photos/1486312338219-ce68d2c6f44d |
+| corporate-gift-hamper-design (mid-article) | Cemrecan Yurtman | https://unsplash.com/photos/1764845357195-06f744d1c972 |
+| google-business-profile-ranking (mid-article) | Tamas Tuzes-Katai | https://unsplash.com/photos/1604357209793-fca5dca89f97 |
