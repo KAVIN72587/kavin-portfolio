@@ -225,6 +225,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | webinar-to-clips | Rodrigo Rodrigues | WOLF Λ R T | https://unsplash.com/photos/1766074903112-79661da9ab45 |
 | corporate-gift-hamper-design | Raymond Petrik | https://unsplash.com/photos/1766425221306-4d44f4011d4a |
 | google-business-profile-ranking | Sara Kozak | https://unsplash.com/photos/1768180316485-2c7306ab38ff |
+| wedding-reel-editing | Hitesh Patel | https://unsplash.com/photos/1715090555502-2be2dedc7615 |
+| favicon-app-icon-logo | Balázs Kétyi | https://unsplash.com/photos/1558655146-605d86ed31b3 |
+| on-page-seo-checklist | Jakub Żerdzicki | https://unsplash.com/photos/1754548930574-6a995e5eb5a7 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -448,3 +451,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | webinar-to-clips (mid-article) | Glenn Carstens-Peters | https://unsplash.com/photos/1486312338219-ce68d2c6f44d |
 | corporate-gift-hamper-design (mid-article) | Cemrecan Yurtman | https://unsplash.com/photos/1764845357195-06f744d1c972 |
 | google-business-profile-ranking (mid-article) | Tamas Tuzes-Katai | https://unsplash.com/photos/1604357209793-fca5dca89f97 |
+| wedding-reel-editing (mid-article) | GianCarlo Devita Films | https://unsplash.com/photos/1727425383452-2be55354f06e |
+| favicon-app-icon-logo (mid-article) | Kelly Sikkema | https://unsplash.com/photos/1611241893603-3c359704e0ee |
+| on-page-seo-checklist (mid-article) | Markus Winkler | https://unsplash.com/photos/1586281380117-5a60ae2050cc |
