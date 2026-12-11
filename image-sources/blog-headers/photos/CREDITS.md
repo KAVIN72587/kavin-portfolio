@@ -228,6 +228,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | wedding-reel-editing | Hitesh Patel | https://unsplash.com/photos/1715090555502-2be2dedc7615 |
 | favicon-app-icon-logo | Balázs Kétyi | https://unsplash.com/photos/1558655146-605d86ed31b3 |
 | on-page-seo-checklist | Jakub Żerdzicki | https://unsplash.com/photos/1754548930574-6a995e5eb5a7 |
+| vertical-vs-horizontal-shooting | Maik Kleinert | https://unsplash.com/photos/1612638466977-b5a8f0f34aa1 |
+| newsletter-email-design | Viva Reella | https://unsplash.com/photos/1773158742082-6f26389f7492 |
+| title-tags-meta-descriptions | MJ Duford | https://unsplash.com/photos/1743796055664-3473eedab36e |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -454,3 +457,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | wedding-reel-editing (mid-article) | GianCarlo Devita Films | https://unsplash.com/photos/1727425383452-2be55354f06e |
 | favicon-app-icon-logo (mid-article) | Kelly Sikkema | https://unsplash.com/photos/1611241893603-3c359704e0ee |
 | on-page-seo-checklist (mid-article) | Markus Winkler | https://unsplash.com/photos/1586281380117-5a60ae2050cc |
+| vertical-vs-horizontal-shooting (mid-article) | Lana Mattice | https://unsplash.com/photos/1639426106394-770e17ab56fb |
+| newsletter-email-design (mid-article) | Matúš Gocman | https://unsplash.com/photos/1761311985841-31f78ff1b65a |
+| title-tags-meta-descriptions (mid-article) | Hannah Olinger | https://unsplash.com/photos/1517971071642-34a2d3ecc9cd |
