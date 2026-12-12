@@ -262,7 +262,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 213 | done 2026-12-02 | video-editing-cost-india-2027 | video editing cost India 2027 | Video | Reels, YouTube, corporate and wedding rates side by side | /video-editing-charges-chennai/, /pricing/ |
 | 214 | done 2026-12-04 | reels-batch-editing-monthly | monthly reels editing package what's included | Video | How many reels a month, and what a fair package covers | /reels-shorts-editing-chennai/, /pricing/ |
 | 215 | done 2026-12-07 | year-in-review-video | year in review video for business | Video | A December recap video customers actually watch | /video-editing-chennai/ |
-| 216 | queued 2026-12-12 | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
+| 216 | done 2026-12-12 | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
 | 217 | done 2026-12-08 | product-demo-video-tips | product demo video tips | Video | Showing how it works in under 90 seconds | /corporate-video-editing-chennai/ |
 | 218 | queued 2026-12-15 | training-video-editing | employee training video editing | Video | Screen recordings and talks turned into videos staff finish | /corporate-video-editing-chennai/ |
 | 219 | done 2026-12-09 | webinar-to-clips | turn webinar into short clips | Video | Getting ten useful clips out of one recorded session | /reels-shorts-editing-chennai/, /youtube-video-editing-chennai/ |
@@ -299,8 +299,8 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 241 | done 2026-12-10 | on-page-seo-checklist | on-page SEO checklist | SEO | Everything one page needs to rank | /pricing/ |
 | 242 | done 2026-12-11 | newsletter-email-design | email newsletter design | Design | Newsletters people open and read on their phone | /graphic-design-chennai/ |
 | 243 | done 2026-12-11 | title-tags-meta-descriptions | how to write title tags and meta descriptions | SEO | The two lines that win or lose the click | /pricing/ |
-| 244 | queued 2026-12-12 | hoarding-billboard-design | hoarding design tips | Print | Billboards read in three seconds from a moving vehicle | /poster-flyer-design-chennai/ |
-| 245 | queued 2026-12-12 | seo-guarantee-red-flags | SEO guarantee first page scam | SEO | Promises that should make you walk away | /pricing/ |
+| 244 | done 2026-12-12 | hoarding-billboard-design | hoarding design tips | Print | Billboards read in three seconds from a moving vehicle | /poster-flyer-design-chennai/ |
+| 245 | done 2026-12-12 | seo-guarantee-red-flags | SEO guarantee first page scam | SEO | Promises that should make you walk away | /pricing/ |
 | 246 | queued 2026-12-13 | newspaper-ad-design | newspaper ad design | Print | Print ads that work in a crowded page | /poster-flyer-design-chennai/ |
 | 247 | queued 2026-12-13 | technical-seo-basics | technical SEO basics | SEO | The site problems that stop Google reading you | /pricing/, /web-design-chennai/ |
 | 248 | queued 2026-12-14 | brand-naming-tips | how to name your business | Design | Names that are easy to say, spell and search | /logo-design-chennai/, /graphic-design-chennai/ |

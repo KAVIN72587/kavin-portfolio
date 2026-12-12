@@ -231,6 +231,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | vertical-vs-horizontal-shooting | Maik Kleinert | https://unsplash.com/photos/1612638466977-b5a8f0f34aa1 |
 | newsletter-email-design | Viva Reella | https://unsplash.com/photos/1773158742082-6f26389f7492 |
 | title-tags-meta-descriptions | MJ Duford | https://unsplash.com/photos/1743796055664-3473eedab36e |
+| new-year-video-greetings-business | DIEU | https://unsplash.com/photos/1658837721890-fc4b47a6f0e2 |
+| hoarding-billboard-design | Kate Trysh | https://unsplash.com/photos/1513757378314-e46255f6ed16 |
+| seo-guarantee-red-flags | Amina Atar | https://unsplash.com/photos/1681505504714-4ded1bc247e7 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -460,3 +463,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | vertical-vs-horizontal-shooting (mid-article) | Lana Mattice | https://unsplash.com/photos/1639426106394-770e17ab56fb |
 | newsletter-email-design (mid-article) | Matúš Gocman | https://unsplash.com/photos/1761311985841-31f78ff1b65a |
 | title-tags-meta-descriptions (mid-article) | Hannah Olinger | https://unsplash.com/photos/1517971071642-34a2d3ecc9cd |
+| new-year-video-greetings-business (mid-article) | Joey Huang | https://unsplash.com/photos/1578417618193-3726d6f2fef6 |
+| hoarding-billboard-design (mid-article) | You Le | https://unsplash.com/photos/1769578911474-af7aae3f84e5 |
+| seo-guarantee-red-flags (mid-article) | Gabrielle Henderson | https://unsplash.com/photos/1562564055-71e051d33c19 |
