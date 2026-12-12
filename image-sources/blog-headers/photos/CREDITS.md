@@ -234,6 +234,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | new-year-video-greetings-business | DIEU | https://unsplash.com/photos/1658837721890-fc4b47a6f0e2 |
 | hoarding-billboard-design | Kate Trysh | https://unsplash.com/photos/1513757378314-e46255f6ed16 |
 | seo-guarantee-red-flags | Amina Atar | https://unsplash.com/photos/1681505504714-4ded1bc247e7 |
+| regional-language-video-captions | Immo Wegmann | https://unsplash.com/photos/1517669137467-b2c221703e93 |
+| newspaper-ad-design | Geri Sakti | https://unsplash.com/photos/1693031630369-bd429a57f115 |
+| technical-seo-basics | Ilya Pavlov | https://unsplash.com/photos/1461749280684-dccba630e2f6 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -466,3 +469,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | new-year-video-greetings-business (mid-article) | Joey Huang | https://unsplash.com/photos/1578417618193-3726d6f2fef6 |
 | hoarding-billboard-design (mid-article) | You Le | https://unsplash.com/photos/1769578911474-af7aae3f84e5 |
 | seo-guarantee-red-flags (mid-article) | Gabrielle Henderson | https://unsplash.com/photos/1562564055-71e051d33c19 |
+| regional-language-video-captions (mid-article) | Monica Flores | https://unsplash.com/photos/1641840296052-1b41c4bce493 |
+| newspaper-ad-design (mid-article) | Geri Sakti | https://unsplash.com/photos/1693031630146-568e2f72db0e |
+| technical-seo-basics (mid-article) | Taylor Vick | https://unsplash.com/photos/1564457461758-8ff96e439e83 |
