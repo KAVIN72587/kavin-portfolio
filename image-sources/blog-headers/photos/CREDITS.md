@@ -237,6 +237,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | regional-language-video-captions | Immo Wegmann | https://unsplash.com/photos/1517669137467-b2c221703e93 |
 | newspaper-ad-design | Geri Sakti | https://unsplash.com/photos/1693031630369-bd429a57f115 |
 | technical-seo-basics | Ilya Pavlov | https://unsplash.com/photos/1461749280684-dccba630e2f6 |
+| video-editor-trial-task | Vitaly Gariev | https://unsplash.com/photos/1758520144437-f068ecaf0d83 |
+| brand-naming-tips | Mike Petrucci | https://unsplash.com/photos/1472851294608-062f824d29cc |
+| local-citations-india | GeoJango Maps | https://unsplash.com/photos/1619468129361-605ebea04b44 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -472,3 +475,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | regional-language-video-captions (mid-article) | Monica Flores | https://unsplash.com/photos/1641840296052-1b41c4bce493 |
 | newspaper-ad-design (mid-article) | Geri Sakti | https://unsplash.com/photos/1693031630146-568e2f72db0e |
 | technical-seo-basics (mid-article) | Taylor Vick | https://unsplash.com/photos/1564457461758-8ff96e439e83 |
+| video-editor-trial-task (mid-article) | Onur Binay | https://unsplash.com/photos/1618329027137-a520b57c6606 |
+| brand-naming-tips (mid-article) | Curtis Thornton | https://unsplash.com/photos/1576529365111-4f58baa70f7a |
+| local-citations-india (mid-article) | Abdul Ridwan | https://unsplash.com/photos/1763645440090-9d0290f4ece4 |

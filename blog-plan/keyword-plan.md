@@ -269,7 +269,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 220 | done 2026-12-10 | wedding-reel-editing | wedding reel editing style | Video | The 60-second wedding reel couples share first | /wedding-video-editing-chennai/ |
 | 221 | done 2026-12-11 | vertical-vs-horizontal-shooting | shoot vertical or horizontal video for both | Video | Framing once so one shoot works for YouTube and Reels | /video-editing-chennai/ |
 | 222 | done 2026-12-13 | regional-language-video-captions | Tamil captions for videos | Video | Tamil and bilingual captions that reach more local viewers | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
-| 223 | queued 2026-12-14 | video-editor-trial-task | paid test edit video editor | Video | Why a small paid test edit beats a free sample | /video-editing-chennai/, /freelancer-vs-agency-chennai/ |
+| 223 | done 2026-12-14 | video-editor-trial-task | paid test edit video editor | Video | Why a small paid test edit beats a free sample | /video-editing-chennai/, /freelancer-vs-agency-chennai/ |
 
 ## December 2026 – January 2027 — queued (owner, 2026-12-02: video editing + design + performance marketing, three posts a day; Ads replaced by SEO on 2026-12-04)
 
@@ -303,8 +303,8 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 245 | done 2026-12-12 | seo-guarantee-red-flags | SEO guarantee first page scam | SEO | Promises that should make you walk away | /pricing/ |
 | 246 | done 2026-12-13 | newspaper-ad-design | newspaper ad design | Print | Print ads that work in a crowded page | /poster-flyer-design-chennai/ |
 | 247 | done 2026-12-13 | technical-seo-basics | technical SEO basics | SEO | The site problems that stop Google reading you | /pricing/, /web-design-chennai/ |
-| 248 | queued 2026-12-14 | brand-naming-tips | how to name your business | Design | Names that are easy to say, spell and search | /logo-design-chennai/, /graphic-design-chennai/ |
-| 249 | queued 2026-12-14 | local-citations-india | local citations India | SEO | Directory listings that still matter, and keeping them consistent | /pricing/ |
+| 248 | done 2026-12-14 | brand-naming-tips | how to name your business | Design | Names that are easy to say, spell and search | /logo-design-chennai/, /graphic-design-chennai/ |
+| 249 | done 2026-12-14 | local-citations-india | local citations India | SEO | Directory listings that still matter, and keeping them consistent | /pricing/ |
 | 250 | queued 2026-12-15 | tagline-writing | how to write a business tagline | Design | A short line that says what you do | /logo-design-chennai/ |
 | 251 | queued 2026-12-15 | service-area-pages | location pages local SEO | SEO | Area pages that help, and the thin ones that hurt | /pricing/ |
 | 252 | queued 2026-12-16 | premiere-vs-davinci-resolve | Premiere Pro vs DaVinci Resolve for business videos | Video | Which editor I use for what, and whether you need either | /video-editing-chennai/ |
