@@ -264,7 +264,7 @@ Research (Dec 1 2026): Google results for "website design cost India 2027" (guid
 | 215 | done 2026-12-07 | year-in-review-video | year in review video for business | Video | A December recap video customers actually watch | /video-editing-chennai/ |
 | 216 | done 2026-12-12 | new-year-video-greetings-business | New Year video greeting for clients | Video | Short greetings that feel personal, not like a template | /reels-shorts-editing-chennai/ |
 | 217 | done 2026-12-08 | product-demo-video-tips | product demo video tips | Video | Showing how it works in under 90 seconds | /corporate-video-editing-chennai/ |
-| 218 | queued 2026-12-15 | training-video-editing | employee training video editing | Video | Screen recordings and talks turned into videos staff finish | /corporate-video-editing-chennai/ |
+| 218 | done 2026-12-15 | training-video-editing | employee training video editing | Video | Screen recordings and talks turned into videos staff finish | /corporate-video-editing-chennai/ |
 | 219 | done 2026-12-09 | webinar-to-clips | turn webinar into short clips | Video | Getting ten useful clips out of one recorded session | /reels-shorts-editing-chennai/, /youtube-video-editing-chennai/ |
 | 220 | done 2026-12-10 | wedding-reel-editing | wedding reel editing style | Video | The 60-second wedding reel couples share first | /wedding-video-editing-chennai/ |
 | 221 | done 2026-12-11 | vertical-vs-horizontal-shooting | shoot vertical or horizontal video for both | Video | Framing once so one shoot works for YouTube and Reels | /video-editing-chennai/ |
@@ -305,8 +305,8 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 247 | done 2026-12-13 | technical-seo-basics | technical SEO basics | SEO | The site problems that stop Google reading you | /pricing/, /web-design-chennai/ |
 | 248 | done 2026-12-14 | brand-naming-tips | how to name your business | Design | Names that are easy to say, spell and search | /logo-design-chennai/, /graphic-design-chennai/ |
 | 249 | done 2026-12-14 | local-citations-india | local citations India | SEO | Directory listings that still matter, and keeping them consistent | /pricing/ |
-| 250 | queued 2026-12-15 | tagline-writing | how to write a business tagline | Design | A short line that says what you do | /logo-design-chennai/ |
-| 251 | queued 2026-12-15 | service-area-pages | location pages local SEO | SEO | Area pages that help, and the thin ones that hurt | /pricing/ |
+| 250 | done 2026-12-15 | tagline-writing | how to write a business tagline | Design | A short line that says what you do | /logo-design-chennai/ |
+| 251 | done 2026-12-15 | service-area-pages | location pages local SEO | SEO | Area pages that help, and the thin ones that hurt | /pricing/ |
 | 252 | queued 2026-12-16 | premiere-vs-davinci-resolve | Premiere Pro vs DaVinci Resolve for business videos | Video | Which editor I use for what, and whether you need either | /video-editing-chennai/ |
 | 253 | queued 2026-12-16 | icon-set-design | custom icon design for website and brand | Design | Consistent icons instead of a mixed bag | /graphic-design-chennai/, /ui-ux-design-chennai/ |
 | 254 | queued 2026-12-16 | seo-report-what-to-check | monthly SEO report what to check | SEO | Reading an SEO report without the jargon | /pricing/ |
