@@ -307,9 +307,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 249 | done 2026-12-14 | local-citations-india | local citations India | SEO | Directory listings that still matter, and keeping them consistent | /pricing/ |
 | 250 | done 2026-12-15 | tagline-writing | how to write a business tagline | Design | A short line that says what you do | /logo-design-chennai/ |
 | 251 | done 2026-12-15 | service-area-pages | location pages local SEO | SEO | Area pages that help, and the thin ones that hurt | /pricing/ |
-| 252 | queued 2026-12-16 | premiere-vs-davinci-resolve | Premiere Pro vs DaVinci Resolve for business videos | Video | Which editor I use for what, and whether you need either | /video-editing-chennai/ |
-| 253 | queued 2026-12-16 | icon-set-design | custom icon design for website and brand | Design | Consistent icons instead of a mixed bag | /graphic-design-chennai/, /ui-ux-design-chennai/ |
-| 254 | queued 2026-12-16 | seo-report-what-to-check | monthly SEO report what to check | SEO | Reading an SEO report without the jargon | /pricing/ |
+| 252 | done 2026-12-16 | premiere-vs-davinci-resolve | Premiere Pro vs DaVinci Resolve for business videos | Video | Which editor I use for what, and whether you need either | /video-editing-chennai/ |
+| 253 | done 2026-12-16 | icon-set-design | custom icon design for website and brand | Design | Consistent icons instead of a mixed bag | /graphic-design-chennai/, /ui-ux-design-chennai/ |
+| 254 | done 2026-12-16 | seo-report-what-to-check | monthly SEO report what to check | SEO | Reading an SEO report without the jargon | /pricing/ |
 | 255 | queued 2026-12-17 | capcut-for-business-videos | CapCut for business videos | Video | When CapCut is enough and when to hand over to an editor | /reels-shorts-editing-chennai/, /video-editing-chennai/ |
 | 256 | queued 2026-12-17 | illustration-vs-photos | illustration vs photos for branding | Design | When drawn images beat photos and when they do not | /graphic-design-chennai/ |
 | 257 | queued 2026-12-17 | backlinks-explained | what are backlinks | SEO | Which links help a local business, and how to earn them | /pricing/ |
