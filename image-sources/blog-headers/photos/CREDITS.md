@@ -246,6 +246,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | premiere-vs-davinci-resolve | Jakub Żerdzicki | https://unsplash.com/photos/1758553173287-513ad13280b6 |
 | icon-set-design | Heng Chiu | https://unsplash.com/photos/1793015846050-212f5c9b0ad5 |
 | seo-report-what-to-check | Jakub Żerdzicki | https://unsplash.com/photos/1748609160056-7b95f30041f0 |
+| capcut-for-business-videos | Josh Power | https://unsplash.com/photos/1567985944845-cb4d1e598822 |
+| illustration-vs-photos | Irene Strong | https://unsplash.com/photos/1569309338532-a0c01062acc8 |
+| backlinks-explained | Markus Spiske | https://unsplash.com/photos/1540978455180-ad56d128489a |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -490,3 +493,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | premiere-vs-davinci-resolve (mid-article) | Jakob Owens | https://unsplash.com/photos/1596725858508-70543890c732 |
 | icon-set-design (mid-article) | Lucas George Wendt | https://unsplash.com/photos/1787425490351-f0c9c07503f7 |
 | seo-report-what-to-check (mid-article) | Lukas Blazek | https://unsplash.com/photos/1504868584819-f8e8b4b6d7e3 |
+| capcut-for-business-videos (mid-article) | Mona Jain | https://unsplash.com/photos/1618228123700-a1c948bb2bd1 |
+| illustration-vs-photos (mid-article) | Charlota Blunarova | https://unsplash.com/photos/1557777586-f6682739fcf3 |
+| backlinks-explained (mid-article) | JJ Ying | https://unsplash.com/photos/1488272690691-2636704d6000 |
