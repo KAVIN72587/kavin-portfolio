@@ -249,6 +249,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | capcut-for-business-videos | Josh Power | https://unsplash.com/photos/1567985944845-cb4d1e598822 |
 | illustration-vs-photos | Irene Strong | https://unsplash.com/photos/1569309338532-a0c01062acc8 |
 | backlinks-explained | Markus Spiske | https://unsplash.com/photos/1540978455180-ad56d128489a |
+| behind-the-scenes-videos | Angelina Litvin | https://unsplash.com/photos/1444069788560-6ae1deb4c0d4 |
+| mascot-design | Christian Agbede | https://unsplash.com/photos/1786477949158-54305cf696b1 |
+| local-business-schema | Markus Spiske | https://unsplash.com/photos/1516259762381-22954d7d3ad2 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -496,3 +499,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | capcut-for-business-videos (mid-article) | Mona Jain | https://unsplash.com/photos/1618228123700-a1c948bb2bd1 |
 | illustration-vs-photos (mid-article) | Charlota Blunarova | https://unsplash.com/photos/1557777586-f6682739fcf3 |
 | backlinks-explained (mid-article) | JJ Ying | https://unsplash.com/photos/1488272690691-2636704d6000 |
+| behind-the-scenes-videos (mid-article) | Wei-Cheng Wu | https://unsplash.com/photos/1534953342533-7711c98712be |
+| mascot-design (mid-article) | Rodrigo Rodrigues | https://unsplash.com/photos/1775345172712-4aafd7bf5203 |
+| local-business-schema (mid-article) | Pankaj Patel | https://unsplash.com/photos/1537884944318-390069bb8665 |

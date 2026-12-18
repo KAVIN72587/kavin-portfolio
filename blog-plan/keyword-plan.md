@@ -313,9 +313,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 255 | done 2026-12-17 | capcut-for-business-videos | CapCut for business videos | Video | When CapCut is enough and when to hand over to an editor | /reels-shorts-editing-chennai/, /video-editing-chennai/ |
 | 256 | done 2026-12-17 | illustration-vs-photos | illustration vs photos for branding | Design | When drawn images beat photos and when they do not | /graphic-design-chennai/ |
 | 257 | done 2026-12-17 | backlinks-explained | what are backlinks | SEO | Which links help a local business, and how to earn them | /pricing/ |
-| 258 | queued 2026-12-18 | behind-the-scenes-videos | behind the scenes video ideas business | Video | Showing the work behind the product without a big shoot | /reels-shorts-editing-chennai/ |
-| 259 | queued 2026-12-18 | mascot-design | mascot design for brand | Design | A character people remember, and the costs to plan for | /logo-design-chennai/, /graphic-design-chennai/ |
-| 260 | queued 2026-12-18 | local-business-schema | local business schema markup | SEO | Structured data that tells Google who you are | /pricing/ |
+| 258 | done 2026-12-18 | behind-the-scenes-videos | behind the scenes video ideas business | Video | Showing the work behind the product without a big shoot | /reels-shorts-editing-chennai/ |
+| 259 | done 2026-12-18 | mascot-design | mascot design for brand | Design | A character people remember, and the costs to plan for | /logo-design-chennai/, /graphic-design-chennai/ |
+| 260 | done 2026-12-18 | local-business-schema | local business schema markup | SEO | Structured data that tells Google who you are | /pricing/ |
 | 261 | queued 2026-12-19 | founder-story-video | founder story video | Video | A founder video that sounds like a person, not a press release | /corporate-video-editing-chennai/ |
 | 262 | queued 2026-12-19 | cosmetic-label-design | cosmetic label design | Print | Skincare and beauty labels that look premium and stay legal | /packaging-design-chennai/ |
 | 263 | queued 2026-12-19 | more-google-reviews | how to get more Google reviews | SEO | Asking for reviews in a way that keeps working | /pricing/ |
