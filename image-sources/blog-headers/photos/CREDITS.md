@@ -252,6 +252,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | behind-the-scenes-videos | Angelina Litvin | https://unsplash.com/photos/1444069788560-6ae1deb4c0d4 |
 | mascot-design | Christian Agbede | https://unsplash.com/photos/1786477949158-54305cf696b1 |
 | local-business-schema | Markus Spiske | https://unsplash.com/photos/1516259762381-22954d7d3ad2 |
+| founder-story-video | Sam McGhee | https://unsplash.com/photos/1497015289639-54688650d173 |
+| cosmetic-label-design | Birgith Roosipuu | https://unsplash.com/photos/1623143445418-40c192fa3d11 |
+| more-google-reviews | Towfiqu barbhuiya | https://unsplash.com/photos/1633613286991-611fe299c4be |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -502,3 +505,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | behind-the-scenes-videos (mid-article) | Wei-Cheng Wu | https://unsplash.com/photos/1534953342533-7711c98712be |
 | mascot-design (mid-article) | Rodrigo Rodrigues | https://unsplash.com/photos/1775345172712-4aafd7bf5203 |
 | local-business-schema (mid-article) | Pankaj Patel | https://unsplash.com/photos/1537884944318-390069bb8665 |
+| founder-story-video (mid-article) | dlxmedia.hu | https://unsplash.com/photos/1745848413060-0827ec268cda |
+| cosmetic-label-design (mid-article) | Birgith Roosipuu | https://unsplash.com/photos/1609097164502-59a1f0f9a66f |
+| more-google-reviews (mid-article) | Vitaly Gariev | https://unsplash.com/photos/1758876018602-a22311f70109 |

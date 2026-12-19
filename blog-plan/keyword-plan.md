@@ -316,9 +316,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 258 | done 2026-12-18 | behind-the-scenes-videos | behind the scenes video ideas business | Video | Showing the work behind the product without a big shoot | /reels-shorts-editing-chennai/ |
 | 259 | done 2026-12-18 | mascot-design | mascot design for brand | Design | A character people remember, and the costs to plan for | /logo-design-chennai/, /graphic-design-chennai/ |
 | 260 | done 2026-12-18 | local-business-schema | local business schema markup | SEO | Structured data that tells Google who you are | /pricing/ |
-| 261 | queued 2026-12-19 | founder-story-video | founder story video | Video | A founder video that sounds like a person, not a press release | /corporate-video-editing-chennai/ |
-| 262 | queued 2026-12-19 | cosmetic-label-design | cosmetic label design | Print | Skincare and beauty labels that look premium and stay legal | /packaging-design-chennai/ |
-| 263 | queued 2026-12-19 | more-google-reviews | how to get more Google reviews | SEO | Asking for reviews in a way that keeps working | /pricing/ |
+| 261 | done 2026-12-19 | founder-story-video | founder story video | Video | A founder video that sounds like a person, not a press release | /corporate-video-editing-chennai/ |
+| 262 | done 2026-12-19 | cosmetic-label-design | cosmetic label design | Print | Skincare and beauty labels that look premium and stay legal | /packaging-design-chennai/ |
+| 263 | done 2026-12-19 | more-google-reviews | how to get more Google reviews | SEO | Asking for reviews in a way that keeps working | /pricing/ |
 | 264 | queued 2026-12-20 | royalty-free-music-sources | royalty free music for YouTube business videos | Video | Where safe music comes from and what licences actually allow | /youtube-video-editing-chennai/, /video-editing-chennai/ |
 | 265 | queued 2026-12-20 | tea-coffee-packaging-design | tea and coffee packaging design | Print | Packs that show freshness, origin and taste | /packaging-design-chennai/ |
 | 266 | queued 2026-12-20 | internal-linking-seo | internal linking SEO | SEO | Linking your own pages so the right ones rank | /pricing/ |
