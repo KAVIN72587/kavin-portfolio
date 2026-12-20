@@ -255,6 +255,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | founder-story-video | Sam McGhee | https://unsplash.com/photos/1497015289639-54688650d173 |
 | cosmetic-label-design | Birgith Roosipuu | https://unsplash.com/photos/1623143445418-40c192fa3d11 |
 | more-google-reviews | Towfiqu barbhuiya | https://unsplash.com/photos/1633613286991-611fe299c4be |
+| royalty-free-music-sources | Blaz Photo | https://unsplash.com/photos/1420161900862-9a86fa1f5c79 |
+| tea-coffee-packaging-design | Nadia Valko | https://unsplash.com/photos/1562051036-e0eea191d42f |
+| internal-linking-seo | Kelly Sikkema | https://unsplash.com/photos/1581291518857-4e27b48ff24e |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -508,3 +511,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | founder-story-video (mid-article) | dlxmedia.hu | https://unsplash.com/photos/1745848413060-0827ec268cda |
 | cosmetic-label-design (mid-article) | Birgith Roosipuu | https://unsplash.com/photos/1609097164502-59a1f0f9a66f |
 | more-google-reviews (mid-article) | Vitaly Gariev | https://unsplash.com/photos/1758876018602-a22311f70109 |
+| royalty-free-music-sources (mid-article) | Kelly Sikkema | https://unsplash.com/photos/1488376739361-ed24c9beb6d0 |
+| tea-coffee-packaging-design (mid-article) | Justus Menke | https://unsplash.com/photos/1598198192305-46b0805890d3 |
+| internal-linking-seo (mid-article) | Hal Gatewood | https://unsplash.com/photos/1573868396123-ef72a7f7b94f |
