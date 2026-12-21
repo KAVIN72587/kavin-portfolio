@@ -258,6 +258,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | royalty-free-music-sources | Blaz Photo | https://unsplash.com/photos/1420161900862-9a86fa1f5c79 |
 | tea-coffee-packaging-design | Nadia Valko | https://unsplash.com/photos/1562051036-e0eea191d42f |
 | internal-linking-seo | Kelly Sikkema | https://unsplash.com/photos/1581291518857-4e27b48ff24e |
+| kinetic-typography-videos | Heather Green | https://unsplash.com/photos/1697224687385-5a6263118fbc |
+| bakery-branding | Yeh Xintong | https://unsplash.com/photos/1568254183919-78a4f43a2877 |
+| seo-content-writing | lilartsy | https://unsplash.com/photos/1550592704-6c76defa9985 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -514,3 +517,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | royalty-free-music-sources (mid-article) | Kelly Sikkema | https://unsplash.com/photos/1488376739361-ed24c9beb6d0 |
 | tea-coffee-packaging-design (mid-article) | Justus Menke | https://unsplash.com/photos/1598198192305-46b0805890d3 |
 | internal-linking-seo (mid-article) | Hal Gatewood | https://unsplash.com/photos/1573868396123-ef72a7f7b94f |
+| kinetic-typography-videos (mid-article) | Fabio Santaniello Bruun | https://unsplash.com/photos/1533226458520-6f71cffeaa6a |
+| bakery-branding (mid-article) | Ulysse Pointcheval | https://unsplash.com/photos/1583338917451-face2751d8d5 |
+| seo-content-writing (mid-article) | Marcos Paulo Prado | https://unsplash.com/photos/1579017308347-e53e0d2fc5e9 |
