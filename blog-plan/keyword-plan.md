@@ -325,9 +325,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 267 | done 2026-12-21 | kinetic-typography-videos | kinetic typography video | Video | Moving text videos for brands with no footage | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
 | 268 | done 2026-12-21 | bakery-branding | bakery branding ideas | Design | Logo, boxes and menu boards for a bakery | /logo-design-chennai/, /packaging-design-chennai/ |
 | 269 | done 2026-12-21 | seo-content-writing | how to write content that ranks | SEO | Pages that answer the search, not just repeat it | /pricing/ |
-| 270 | queued 2026-12-22 | sound-effects-in-videos | sound effects in video editing | Video | Whooshes, pops and room tone: sound that holds attention | /video-editing-chennai/ |
-| 271 | queued 2026-12-22 | jewellery-branding | jewellery shop branding | Design | Branding that signals trust and craft | /logo-design-chennai/, /graphic-design-chennai/ |
-| 272 | queued 2026-12-22 | seo-friendly-urls | SEO friendly URL structure | SEO | Clean, short, stable addresses for every page | /pricing/ |
+| 270 | done 2026-12-22 | sound-effects-in-videos | sound effects in video editing | Video | Whooshes, pops and room tone: sound that holds attention | /video-editing-chennai/ |
+| 271 | done 2026-12-22 | jewellery-branding | jewellery shop branding | Design | Branding that signals trust and craft | /logo-design-chennai/, /graphic-design-chennai/ |
+| 272 | done 2026-12-22 | seo-friendly-urls | SEO friendly URL structure | SEO | Clean, short, stable addresses for every page | /pricing/ |
 | 273 | queued 2026-12-23 | recruitment-video | recruitment video for company | Video | A hiring video that shows real teams and real work | /corporate-video-editing-chennai/ |
 | 274 | queued 2026-12-23 | textile-shop-branding | textile shop branding | Design | Saree and clothing stores: bags, boards and tags | /logo-design-chennai/, /graphic-design-chennai/ |
 | 275 | queued 2026-12-23 | image-seo-alt-text | image SEO alt text | SEO | File names, sizes and alt text that help | /pricing/ |

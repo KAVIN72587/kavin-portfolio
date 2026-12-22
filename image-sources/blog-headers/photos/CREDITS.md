@@ -261,6 +261,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | kinetic-typography-videos | Heather Green | https://unsplash.com/photos/1697224687385-5a6263118fbc |
 | bakery-branding | Yeh Xintong | https://unsplash.com/photos/1568254183919-78a4f43a2877 |
 | seo-content-writing | lilartsy | https://unsplash.com/photos/1550592704-6c76defa9985 |
+| sound-effects-in-videos | James Kovin | https://unsplash.com/photos/1618609377864-68609b857e90 |
+| jewellery-branding | Vaibhav Nagare | https://unsplash.com/photos/1601121141461-9d6647bca1ed |
+| seo-friendly-urls | Marco Kaufmann | https://unsplash.com/photos/1652125681931-9499489a25f5 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -520,3 +523,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | kinetic-typography-videos (mid-article) | Fabio Santaniello Bruun | https://unsplash.com/photos/1533226458520-6f71cffeaa6a |
 | bakery-branding (mid-article) | Ulysse Pointcheval | https://unsplash.com/photos/1583338917451-face2751d8d5 |
 | seo-content-writing (mid-article) | Marcos Paulo Prado | https://unsplash.com/photos/1579017308347-e53e0d2fc5e9 |
+| sound-effects-in-videos (mid-article) | Michael Maasen | https://unsplash.com/photos/1520444451380-ebe0f7b9cfd5 |
+| jewellery-branding (mid-article) | Aslı Yaren Peker Kaya | https://unsplash.com/photos/1717409014701-8e630ff057f3 |
+| seo-friendly-urls (mid-article) | Anne Rosly | https://unsplash.com/photos/1575178598981-7cfb7717d62b |
