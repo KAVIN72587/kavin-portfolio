@@ -264,6 +264,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | sound-effects-in-videos | James Kovin | https://unsplash.com/photos/1618609377864-68609b857e90 |
 | jewellery-branding | Vaibhav Nagare | https://unsplash.com/photos/1601121141461-9d6647bca1ed |
 | seo-friendly-urls | Marco Kaufmann | https://unsplash.com/photos/1652125681931-9499489a25f5 |
+| recruitment-video | Christina @ wocintechchat.com M | https://unsplash.com/photos/1573497161249-42447f9f6706 |
+| textile-shop-branding | vinay manda | https://unsplash.com/photos/1710440189404-e95fabead2a3 |
+| image-seo-alt-text | Annie Spratt | https://unsplash.com/photos/1599652521984-8bebed0580b7 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -526,3 +529,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | sound-effects-in-videos (mid-article) | Michael Maasen | https://unsplash.com/photos/1520444451380-ebe0f7b9cfd5 |
 | jewellery-branding (mid-article) | Aslı Yaren Peker Kaya | https://unsplash.com/photos/1717409014701-8e630ff057f3 |
 | seo-friendly-urls (mid-article) | Anne Rosly | https://unsplash.com/photos/1575178598981-7cfb7717d62b |
+| recruitment-video (mid-article) | 2H Media | https://unsplash.com/photos/1655746327078-0a58485ed302 |
+| textile-shop-branding (mid-article) | Jainica Dhingra | https://unsplash.com/photos/1717585679395-bbe39b5fb6bc |
+| image-seo-alt-text (mid-article) | sarandy westfall | https://unsplash.com/photos/1531844734254-51193b49c604 |
