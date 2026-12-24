@@ -60,6 +60,6 @@ module.exports = {
   ],
   cta: {
     h: "Stickers designed for the right material.",
-    p: `I design ${ctaLink("/packaging-design-chennai/", "stickers and labels")} with correct sizes, bleed and cutting paths for your printer. Label design starts at ₹1,500 per design, and full packaging at ₹8,000 per SKU. Send me your product.`,
+    p: `I design ${ctaLink("/packaging-design-chennai/", "stickers and labels")} with correct sizes, bleed and cutting paths for your printer. Label design starts at ₹6,000 per label, and full packaging at ₹8,000 per SKU. Send me your product.`,
   },
 };

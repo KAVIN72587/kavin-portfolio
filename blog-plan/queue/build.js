@@ -49,6 +49,8 @@ function extra(x) {
 // To switch a page back on, restore its .html to the site folder; nothing here needs changing.
 const OFF_PAGES = ["/performance-marketer-chennai/"];
 const isOff = (href) => OFF_PAGES.includes(href) && !fs.existsSync(path.join(SITE, href.replace(/^\/|\/$/g, "") + ".html"));
+// Print posts attract printing enquiries, so their CTA says the service is design only.
+const PRINT_NOTE = ` I design only, so you pay your printer directly. <a href="/portfolio/print/" style="color: oklch(0.18 0.01 60); text-decoration: underline;">See my print work</a>.`;
 const FALLBACK_RELATED = [["/pricing/", "Pricing for every service", "pricing"], ["/hire-me/", "Send me a brief", "contact"], ["/blog/", "More from the blog", "blog"]];
 function dropOffLinks(html) {
   return html.replace(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g, (m, href, text) => (isOff(href) ? text : m));
@@ -151,7 +153,7 @@ ${d.related.map(([href, label, tag]) => [href, label, (/^\d+ min$/.test(tag) && 
       <div style="max-width: 1240px; margin: 0 auto; padding: 0 28px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 44px; align-items: center;">
         <div>
           <h2 style="font-size: clamp(30px, 4vw, 52px); line-height: 0.97; letter-spacing: -0.045em; font-weight: 800; text-wrap: balance;">${d.cta.h}</h2>
-          <p style="font-size: 18px; line-height: 1.55; margin-top: 16px; max-width: 52ch;">${d.cta.p}</p>
+          <p style="font-size: 18px; line-height: 1.55; margin-top: 16px; max-width: 52ch;">${d.cta.p}${d.cat === "Print" ? PRINT_NOTE : ""}</p>
         </div>
         <div style="display: grid; gap: 10px;">
           <a href="/hire-me/" style="background: oklch(0.18 0.01 60); color: oklch(0.96 0.01 85); padding: 18px 24px; border-radius: 14px; font-weight: 800; font-size: 19px; display: flex; justify-content: space-between; gap: 14px;" style-hover="background: oklch(0.72 0.19 240);">Send a brief <span>→</span></a>

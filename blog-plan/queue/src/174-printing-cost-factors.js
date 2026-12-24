@@ -54,6 +54,6 @@ module.exports = {
   ],
   cta: {
     h: "Print-ready files any printer can quote on.",
-    p: `I deliver ${ctaLink("/brochure-design-chennai/", "print-ready PDFs")} with a clear specification sheet, so you can get comparable quotes from any printer. Brochure design starts at ₹1,500 per page. Tell me what you need printed.`,
+    p: `I deliver ${ctaLink("/brochure-design-chennai/", "print-ready PDFs")} with a clear specification sheet, so you can get comparable quotes from any printer. Brochure design starts at ₹1,500 per page. Tell me what you need designed.`,
   },
 };

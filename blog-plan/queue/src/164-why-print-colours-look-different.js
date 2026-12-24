@@ -59,6 +59,6 @@ module.exports = {
   ],
   cta: {
     h: "Print files prepared for real paper.",
-    p: `Every ${ctaLink("/brochure-design-chennai/", "print job")} I prepare uses CMYK colours checked for printability, with advice on paper and proofs. Brochure design starts at ₹1,500 per page. Send me what you need printed.`,
+    p: `Every ${ctaLink("/brochure-design-chennai/", "print job")} I prepare uses CMYK colours checked for printability, with advice on paper and proofs. Brochure design starts at ₹1,500 per page. Send me what you need designed.`,
   },
 };

@@ -59,6 +59,6 @@ module.exports = {
   ],
   cta: {
     h: "Print files ready for any method.",
-    p: `My ${ctaLink("/brochure-design-chennai/", "print designs")} come as CMYK PDFs with bleed that work for offset and digital, plus advice on which suits your quantity. Brochure design starts at ₹1,500 per page. Tell me what you need printed.`,
+    p: `My ${ctaLink("/brochure-design-chennai/", "print designs")} come as CMYK PDFs with bleed that work for offset and digital, plus advice on which suits your quantity. Brochure design starts at ₹1,500 per page. Tell me what you need designed.`,
   },
 };
