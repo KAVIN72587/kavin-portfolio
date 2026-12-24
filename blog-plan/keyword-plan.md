@@ -331,9 +331,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 273 | done 2026-12-23 | recruitment-video | recruitment video for company | Video | A hiring video that shows real teams and real work | /corporate-video-editing-chennai/ |
 | 274 | done 2026-12-23 | textile-shop-branding | textile shop branding | Design | Saree and clothing stores: bags, boards and tags | /logo-design-chennai/, /graphic-design-chennai/ |
 | 275 | done 2026-12-23 | image-seo-alt-text | image SEO alt text | SEO | File names, sizes and alt text that help | /pricing/ |
-| 276 | queued 2026-12-24 | green-screen-editing | green screen video editing tips | Video | Lighting and shooting so the key looks clean | /video-editing-chennai/, /youtube-video-editing-chennai/ |
-| 277 | queued 2026-12-24 | gym-branding | gym branding and logo | Design | Gym identity that works on walls, T-shirts and Instagram | /logo-design-chennai/, /t-shirt-design-chennai/ |
-| 278 | queued 2026-12-24 | core-web-vitals-explained | Core Web Vitals explained | SEO | LCP, INP and CLS in plain English | /pricing/ |
+| 276 | done 2026-12-24 | green-screen-editing | green screen video editing tips | Video | Lighting and shooting so the key looks clean | /video-editing-chennai/, /youtube-video-editing-chennai/ |
+| 277 | done 2026-12-24 | gym-branding | gym branding and logo | Design | Gym identity that works on walls, T-shirts and Instagram | /logo-design-chennai/, /t-shirt-design-chennai/ |
+| 278 | done 2026-12-24 | core-web-vitals-explained | Core Web Vitals explained | SEO | LCP, INP and CLS in plain English | /pricing/ |
 | 279 | queued 2026-12-25 | online-course-video-editing | online course video editing | Video | Lessons students finish: length, slides and screen work | /youtube-video-editing-chennai/, /corporate-video-editing-chennai/ |
 | 280 | queued 2026-12-25 | event-branding-kit | event branding kit | Design | One look for invites, standees, badges and screens | /graphic-design-chennai/, /poster-flyer-design-chennai/ |
 | 281 | queued 2026-12-25 | mobile-first-indexing | mobile first indexing | SEO | Why Google judges your site on a phone | /pricing/ |

@@ -267,6 +267,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | recruitment-video | Christina @ wocintechchat.com M | https://unsplash.com/photos/1573497161249-42447f9f6706 |
 | textile-shop-branding | vinay manda | https://unsplash.com/photos/1710440189404-e95fabead2a3 |
 | image-seo-alt-text | Annie Spratt | https://unsplash.com/photos/1599652521984-8bebed0580b7 |
+| green-screen-editing | Voyage Pro | https://unsplash.com/photos/1655199153917-b38b9af8618a |
+| gym-branding | Ambitious Studio* | Rick Barrett | https://unsplash.com/photos/1689877020200-403d8542d95d |
+| core-web-vitals-explained | NordWood Themes | https://unsplash.com/photos/1512428559087-560fa5ceab42 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -532,3 +535,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | recruitment-video (mid-article) | 2H Media | https://unsplash.com/photos/1655746327078-0a58485ed302 |
 | textile-shop-branding (mid-article) | Jainica Dhingra | https://unsplash.com/photos/1717585679395-bbe39b5fb6bc |
 | image-seo-alt-text (mid-article) | sarandy westfall | https://unsplash.com/photos/1531844734254-51193b49c604 |
+| green-screen-editing (mid-article) | Voyage Pro | https://unsplash.com/photos/1655199153917-5f909ea93e99 |
+| gym-branding (mid-article) | Ambitious Studio* | Rick Barrett | https://unsplash.com/photos/1597076545399-91a3ff0e71b3 |
+| core-web-vitals-explained (mid-article) | Akshar Dave | https://unsplash.com/photos/1563103311-860aee557af8 |
