@@ -334,9 +334,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 276 | done 2026-12-24 | green-screen-editing | green screen video editing tips | Video | Lighting and shooting so the key looks clean | /video-editing-chennai/, /youtube-video-editing-chennai/ |
 | 277 | done 2026-12-24 | gym-branding | gym branding and logo | Design | Gym identity that works on walls, T-shirts and Instagram | /logo-design-chennai/, /t-shirt-design-chennai/ |
 | 278 | done 2026-12-24 | core-web-vitals-explained | Core Web Vitals explained | SEO | LCP, INP and CLS in plain English | /pricing/ |
-| 279 | queued 2026-12-25 | online-course-video-editing | online course video editing | Video | Lessons students finish: length, slides and screen work | /youtube-video-editing-chennai/, /corporate-video-editing-chennai/ |
-| 280 | queued 2026-12-25 | event-branding-kit | event branding kit | Design | One look for invites, standees, badges and screens | /graphic-design-chennai/, /poster-flyer-design-chennai/ |
-| 281 | queued 2026-12-25 | mobile-first-indexing | mobile first indexing | SEO | Why Google judges your site on a phone | /pricing/ |
+| 279 | done 2026-12-25 | online-course-video-editing | online course video editing | Video | Lessons students finish: length, slides and screen work | /youtube-video-editing-chennai/, /corporate-video-editing-chennai/ |
+| 280 | done 2026-12-25 | event-branding-kit | event branding kit | Design | One look for invites, standees, badges and screens | /graphic-design-chennai/, /poster-flyer-design-chennai/ |
+| 281 | done 2026-12-25 | mobile-first-indexing | mobile first indexing | SEO | Why Google judges your site on a phone | /pricing/ |
 | 282 | queued 2026-12-26 | youtube-intro-outro | YouTube intro and outro | Video | Short intros, useful outros and why long ones lose viewers | /youtube-video-editing-chennai/ |
 | 283 | queued 2026-12-26 | id-card-lanyard-design | ID card design for company | Print | ID cards and lanyards that are readable and secure | /business-card-design-chennai/, /graphic-design-chennai/ |
 | 284 | queued 2026-12-26 | ai-overviews-seo | Google AI Overviews small business | SEO | What AI answers mean for local search traffic | /pricing/ |

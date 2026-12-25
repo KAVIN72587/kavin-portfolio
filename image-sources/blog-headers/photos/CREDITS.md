@@ -270,6 +270,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | green-screen-editing | Voyage Pro | https://unsplash.com/photos/1655199153917-b38b9af8618a |
 | gym-branding | Ambitious Studio* | Rick Barrett | https://unsplash.com/photos/1689877020200-403d8542d95d |
 | core-web-vitals-explained | NordWood Themes | https://unsplash.com/photos/1512428559087-560fa5ceab42 |
+| online-course-video-editing | Soundtrap | https://unsplash.com/photos/1593697820826-2e76c9720a99 |
+| event-branding-kit | Wan San Yip | https://unsplash.com/photos/1594122230689-45899d9e6f69 |
+| mobile-first-indexing | Jonas Leupe | https://unsplash.com/photos/1592890288564-76628a30a657 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -538,3 +541,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | green-screen-editing (mid-article) | Voyage Pro | https://unsplash.com/photos/1655199153917-5f909ea93e99 |
 | gym-branding (mid-article) | Ambitious Studio* | Rick Barrett | https://unsplash.com/photos/1597076545399-91a3ff0e71b3 |
 | core-web-vitals-explained (mid-article) | Akshar Dave | https://unsplash.com/photos/1563103311-860aee557af8 |
+| online-course-video-editing (mid-article) | Kelly Sikkema | https://unsplash.com/photos/1611532736576-78f7b69f4b9d |
+| event-branding-kit (mid-article) | Mediamodifier | https://unsplash.com/photos/1627618997755-f12d6f6ae6fd |
+| mobile-first-indexing (mid-article) | Paul Hanaoka | https://unsplash.com/photos/1522125670776-3c7abb882bc2 |
