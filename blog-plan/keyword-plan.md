@@ -337,9 +337,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 279 | done 2026-12-25 | online-course-video-editing | online course video editing | Video | Lessons students finish: length, slides and screen work | /youtube-video-editing-chennai/, /corporate-video-editing-chennai/ |
 | 280 | done 2026-12-25 | event-branding-kit | event branding kit | Design | One look for invites, standees, badges and screens | /graphic-design-chennai/, /poster-flyer-design-chennai/ |
 | 281 | done 2026-12-25 | mobile-first-indexing | mobile first indexing | SEO | Why Google judges your site on a phone | /pricing/ |
-| 282 | queued 2026-12-26 | youtube-intro-outro | YouTube intro and outro | Video | Short intros, useful outros and why long ones lose viewers | /youtube-video-editing-chennai/ |
-| 283 | queued 2026-12-26 | id-card-lanyard-design | ID card design for company | Print | ID cards and lanyards that are readable and secure | /business-card-design-chennai/, /graphic-design-chennai/ |
-| 284 | queued 2026-12-26 | ai-overviews-seo | Google AI Overviews small business | SEO | What AI answers mean for local search traffic | /pricing/ |
+| 282 | done 2026-12-26 | youtube-intro-outro | YouTube intro and outro | Video | Short intros, useful outros and why long ones lose viewers | /youtube-video-editing-chennai/ |
+| 283 | done 2026-12-26 | id-card-lanyard-design | ID card design for company | Print | ID cards and lanyards that are readable and secure | /business-card-design-chennai/, /graphic-design-chennai/ |
+| 284 | done 2026-12-26 | ai-overviews-seo | Google AI Overviews small business | SEO | What AI answers mean for local search traffic | /pricing/ |
 | 285 | queued 2026-12-27 | video-pacing-editing | video pacing editing | Video | Why some videos feel slow and how cuts fix it | /video-editing-chennai/ |
 | 286 | queued 2026-12-27 | table-tent-design | table tent design for restaurants | Print | Small table cards that sell specials and get reviews | /poster-flyer-design-chennai/ |
 | 287 | queued 2026-12-27 | seo-traffic-dropped | website traffic dropped suddenly | SEO | A calm checklist when Google traffic falls | /pricing/ |

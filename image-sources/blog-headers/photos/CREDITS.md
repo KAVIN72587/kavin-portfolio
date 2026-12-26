@@ -273,6 +273,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | online-course-video-editing | Soundtrap | https://unsplash.com/photos/1593697820826-2e76c9720a99 |
 | event-branding-kit | Wan San Yip | https://unsplash.com/photos/1594122230689-45899d9e6f69 |
 | mobile-first-indexing | Jonas Leupe | https://unsplash.com/photos/1592890288564-76628a30a657 |
+| youtube-intro-outro | Gianandrea Villa | https://unsplash.com/photos/1526915303387-35900bc4ff33 |
+| id-card-lanyard-design | Sasun Bughdaryan | https://unsplash.com/photos/1769029269011-b32f787c288c |
+| ai-overviews-seo | charlesdeluvio | https://unsplash.com/photos/1554672408-17407e0322ce |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -544,3 +547,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | online-course-video-editing (mid-article) | Kelly Sikkema | https://unsplash.com/photos/1611532736576-78f7b69f4b9d |
 | event-branding-kit (mid-article) | Mediamodifier | https://unsplash.com/photos/1627618997755-f12d6f6ae6fd |
 | mobile-first-indexing (mid-article) | Paul Hanaoka | https://unsplash.com/photos/1522125670776-3c7abb882bc2 |
+| youtube-intro-outro (mid-article) | Vanilla Bear Films | https://unsplash.com/photos/1543238825-cd4101e70a7d |
+| id-card-lanyard-design (mid-article) | Jelly Marketing | https://unsplash.com/photos/1783120947325-56ae2d32b98e |
+| ai-overviews-seo (mid-article) | Burst | https://unsplash.com/photos/1516387938699-a93567ec168e |
