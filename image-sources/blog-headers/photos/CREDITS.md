@@ -276,6 +276,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | youtube-intro-outro | Gianandrea Villa | https://unsplash.com/photos/1526915303387-35900bc4ff33 |
 | id-card-lanyard-design | Sasun Bughdaryan | https://unsplash.com/photos/1769029269011-b32f787c288c |
 | ai-overviews-seo | charlesdeluvio | https://unsplash.com/photos/1554672408-17407e0322ce |
+| video-pacing-editing | Avel Chuklanov | https://unsplash.com/photos/1526698905402-e13b880ad864 |
+| table-tent-design | sidath vimukthi | https://unsplash.com/photos/1791535765898-f636bb476f78 |
+| seo-traffic-dropped | Vitaly Gariev | https://unsplash.com/photos/1758598497429-6eb3895d5bfa |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -550,3 +553,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | youtube-intro-outro (mid-article) | Vanilla Bear Films | https://unsplash.com/photos/1543238825-cd4101e70a7d |
 | id-card-lanyard-design (mid-article) | Jelly Marketing | https://unsplash.com/photos/1783120947325-56ae2d32b98e |
 | ai-overviews-seo (mid-article) | Burst | https://unsplash.com/photos/1516387938699-a93567ec168e |
+| video-pacing-editing (mid-article) | Amjith S | https://unsplash.com/photos/1653043586925-cfb4676c69a2 |
+| table-tent-design (mid-article) | Tianna Williams | https://unsplash.com/photos/1794431328768-7533cbced497 |
+| seo-traffic-dropped (mid-article) | Vitaly Gariev | https://unsplash.com/photos/1713947503550-7c1bf16b8edf |

@@ -340,9 +340,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 282 | done 2026-12-26 | youtube-intro-outro | YouTube intro and outro | Video | Short intros, useful outros and why long ones lose viewers | /youtube-video-editing-chennai/ |
 | 283 | done 2026-12-26 | id-card-lanyard-design | ID card design for company | Print | ID cards and lanyards that are readable and secure | /business-card-design-chennai/, /graphic-design-chennai/ |
 | 284 | done 2026-12-26 | ai-overviews-seo | Google AI Overviews small business | SEO | What AI answers mean for local search traffic | /pricing/ |
-| 285 | queued 2026-12-27 | video-pacing-editing | video pacing editing | Video | Why some videos feel slow and how cuts fix it | /video-editing-chennai/ |
-| 286 | queued 2026-12-27 | table-tent-design | table tent design for restaurants | Print | Small table cards that sell specials and get reviews | /poster-flyer-design-chennai/ |
-| 287 | queued 2026-12-27 | seo-traffic-dropped | website traffic dropped suddenly | SEO | A calm checklist when Google traffic falls | /pricing/ |
+| 285 | done 2026-12-27 | video-pacing-editing | video pacing editing | Video | Why some videos feel slow and how cuts fix it | /video-editing-chennai/ |
+| 286 | done 2026-12-27 | table-tent-design | table tent design for restaurants | Print | Small table cards that sell specials and get reviews | /poster-flyer-design-chennai/ |
+| 287 | done 2026-12-27 | seo-traffic-dropped | website traffic dropped suddenly | SEO | A calm checklist when Google traffic falls | /pricing/ |
 | 288 | queued 2026-12-28 | storyboard-for-reels | storyboard for reels | Video | A one-page plan that makes the shoot and the edit faster | /reels-shorts-editing-chennai/ |
 | 289 | queued 2026-12-28 | office-wall-graphics | office wall graphics | Print | Wall branding that makes an office feel like yours | /graphic-design-chennai/ |
 | 290 | queued 2026-12-28 | seo-first-90-days | SEO first 90 days | SEO | What should happen in the first three months | /pricing/ |
