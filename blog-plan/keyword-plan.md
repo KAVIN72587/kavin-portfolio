@@ -346,9 +346,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 288 | done 2026-12-28 | storyboard-for-reels | storyboard for reels | Video | A one-page plan that makes the shoot and the edit faster | /reels-shorts-editing-chennai/ |
 | 289 | done 2026-12-28 | office-wall-graphics | office wall graphics | Print | Wall branding that makes an office feel like yours | /graphic-design-chennai/ |
 | 290 | done 2026-12-28 | seo-first-90-days | SEO first 90 days | SEO | What should happen in the first three months | /pricing/ |
-| 291 | queued 2026-12-29 | video-publish-checklist | video checklist before publishing | Video | Twelve checks before a video goes live | /video-editing-chennai/, /youtube-video-editing-chennai/ |
-| 292 | queued 2026-12-29 | wayfinding-signage | wayfinding signage design | Print | Signs that stop visitors getting lost in your building | /graphic-design-chennai/ |
-| 293 | queued 2026-12-29 | seo-plan-2027 | SEO plan 2027 small business | SEO | A month-by-month SEO plan for the year | /pricing/ |
+| 291 | done 2026-12-29 | video-publish-checklist | video checklist before publishing | Video | Twelve checks before a video goes live | /video-editing-chennai/, /youtube-video-editing-chennai/ |
+| 292 | done 2026-12-29 | wayfinding-signage | wayfinding signage design | Print | Signs that stop visitors getting lost in your building | /graphic-design-chennai/ |
+| 293 | done 2026-12-29 | seo-plan-2027 | SEO plan 2027 small business | SEO | A month-by-month SEO plan for the year | /pricing/ |
 | 294 | queued 2026-12-30 | fashion-reels-editing | fashion reels editing | Video | Reels for boutiques and clothing brands that show fit and fabric | /reels-shorts-editing-chennai/ |
 | 295 | queued 2026-12-30 | book-cover-design | book cover design India | Design | Covers that work as a thumbnail and on a shelf | /graphic-design-chennai/ |
 | 296 | queued 2026-12-30 | seasonal-seo-festivals | seasonal SEO festival searches | SEO | Getting festival pages ready before the searches start | /pricing/ |

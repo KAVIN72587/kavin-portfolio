@@ -282,6 +282,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | storyboard-for-reels | Nasim Keshmiri | https://unsplash.com/photos/1681372751506-1586b0542195 |
 | office-wall-graphics | Musemind | https://unsplash.com/photos/1716703433523-4f11cc8a12dc |
 | seo-first-90-days | Apex Virtual Education | https://unsplash.com/photos/1763038311036-6d18805537e5 |
+| video-publish-checklist | Jakub Żerdzicki | https://unsplash.com/photos/1768055105012-4c53791b2877 |
+| wayfinding-signage | Mario Gogh | https://unsplash.com/photos/1785381523353-502c8aaed37d |
+| seo-plan-2027 | Covene | https://unsplash.com/photos/1654154196885-3810c262e626 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -562,3 +565,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | storyboard-for-reels (mid-article) | Afffect | https://unsplash.com/photos/1759393851752-47a6ced4f604 |
 | office-wall-graphics (mid-article) | Grace Anne Bobadilla | https://unsplash.com/photos/1782128919515-6c32f67a6fa6 |
 | seo-first-90-days (mid-article) | Jakub Żerdzicki | https://unsplash.com/photos/1711097383282-28097ae16b1d |
+| video-publish-checklist (mid-article) | TourBox | https://unsplash.com/photos/1744686909710-37b9531cbb60 |
+| wayfinding-signage (mid-article) | Evan Marvell | https://unsplash.com/photos/1773897363801-7f8513782f30 |
+| seo-plan-2027 (mid-article) | 2H Media | https://unsplash.com/photos/1647675558742-4eca661f71ce |
