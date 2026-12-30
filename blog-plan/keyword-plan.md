@@ -349,9 +349,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 291 | done 2026-12-29 | video-publish-checklist | video checklist before publishing | Video | Twelve checks before a video goes live | /video-editing-chennai/, /youtube-video-editing-chennai/ |
 | 292 | done 2026-12-29 | wayfinding-signage | wayfinding signage design | Print | Signs that stop visitors getting lost in your building | /graphic-design-chennai/ |
 | 293 | done 2026-12-29 | seo-plan-2027 | SEO plan 2027 small business | SEO | A month-by-month SEO plan for the year | /pricing/ |
-| 294 | queued 2026-12-30 | fashion-reels-editing | fashion reels editing | Video | Reels for boutiques and clothing brands that show fit and fabric | /reels-shorts-editing-chennai/ |
-| 295 | queued 2026-12-30 | book-cover-design | book cover design India | Design | Covers that work as a thumbnail and on a shelf | /graphic-design-chennai/ |
-| 296 | queued 2026-12-30 | seasonal-seo-festivals | seasonal SEO festival searches | SEO | Getting festival pages ready before the searches start | /pricing/ |
+| 294 | done 2026-12-30 | fashion-reels-editing | fashion reels editing | Video | Reels for boutiques and clothing brands that show fit and fabric | /reels-shorts-editing-chennai/ |
+| 295 | done 2026-12-30 | book-cover-design | book cover design India | Design | Covers that work as a thumbnail and on a shelf | /graphic-design-chennai/ |
+| 296 | done 2026-12-30 | seasonal-seo-festivals | seasonal SEO festival searches | SEO | Getting festival pages ready before the searches start | /pricing/ |
 | 297 | queued 2026-12-31 | youtube-titles-descriptions | YouTube title and description SEO | Video | Titles, descriptions and tags that help videos get found | /youtube-video-editing-chennai/ |
 | 298 | queued 2026-12-31 | ebook-lead-magnet-design | ebook lead magnet design | Design | A free guide people download and actually read | /graphic-design-chennai/, /performance-marketer-chennai/ |
 | 299 | queued 2026-12-31 | real-estate-seo | SEO for builders and real estate | SEO | Ranking project pages in a crowded market | /pricing/ |

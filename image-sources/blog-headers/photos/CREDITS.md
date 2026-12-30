@@ -285,6 +285,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | video-publish-checklist | Jakub Żerdzicki | https://unsplash.com/photos/1768055105012-4c53791b2877 |
 | wayfinding-signage | Mario Gogh | https://unsplash.com/photos/1785381523353-502c8aaed37d |
 | seo-plan-2027 | Covene | https://unsplash.com/photos/1654154196885-3810c262e626 |
+| fashion-reels-editing | Aviv Rachmadian | https://unsplash.com/photos/1612423284934-2850a4ea6b0f |
+| book-cover-design | Hope House Press - Leather Diary Studio | https://unsplash.com/photos/1471970471555-19d4b113e9ed |
+| seasonal-seo-festivals | A N Suresh | https://unsplash.com/photos/1732603891196-2b8cc24f39a5 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -568,3 +571,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | video-publish-checklist (mid-article) | TourBox | https://unsplash.com/photos/1744686909710-37b9531cbb60 |
 | wayfinding-signage (mid-article) | Evan Marvell | https://unsplash.com/photos/1773897363801-7f8513782f30 |
 | seo-plan-2027 (mid-article) | 2H Media | https://unsplash.com/photos/1647675558742-4eca661f71ce |
+| fashion-reels-editing (mid-article) | Ivett M | https://unsplash.com/photos/1786309777609-d8ec828b1fe1 |
+| book-cover-design (mid-article) | Mediamodifier | https://unsplash.com/photos/1621944190310-e3cca1564bd7 |
+| seasonal-seo-festivals (mid-article) | Eliza Diamond | https://unsplash.com/photos/1577394732330-38cef75bc388 |
