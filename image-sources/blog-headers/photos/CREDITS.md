@@ -288,6 +288,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | fashion-reels-editing | Aviv Rachmadian | https://unsplash.com/photos/1612423284934-2850a4ea6b0f |
 | book-cover-design | Hope House Press - Leather Diary Studio | https://unsplash.com/photos/1471970471555-19d4b113e9ed |
 | seasonal-seo-festivals | A N Suresh | https://unsplash.com/photos/1732603891196-2b8cc24f39a5 |
+| youtube-titles-descriptions | TheRegisti | https://unsplash.com/photos/1636971819476-aa41dc3db0d0 |
+| ebook-lead-magnet-design | Lala Azizli | https://unsplash.com/photos/1676107779674-f77343861e81 |
+| real-estate-seo | Abhijit M | https://unsplash.com/photos/1639335944967-03b902ead5fd |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -574,3 +577,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | fashion-reels-editing (mid-article) | Ivett M | https://unsplash.com/photos/1786309777609-d8ec828b1fe1 |
 | book-cover-design (mid-article) | Mediamodifier | https://unsplash.com/photos/1621944190310-e3cca1564bd7 |
 | seasonal-seo-festivals (mid-article) | Eliza Diamond | https://unsplash.com/photos/1577394732330-38cef75bc388 |
+| youtube-titles-descriptions (mid-article) | Corinne Kutz | https://unsplash.com/photos/1487611459768-bd414656ea10 |
+| ebook-lead-magnet-design (mid-article) | @felirbe | https://unsplash.com/photos/1610731826702-6ded935d39a2 |
+| real-estate-seo (mid-article) | Parth Savani | https://unsplash.com/photos/1632398461186-37c76a70062f |
