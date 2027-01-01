@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 365, date: "2027-01-22", slug: "ai-search-visibility", cat: "SEO",
+  row: 365, date: "2027-03-15", slug: "ai-search-visibility", cat: "SEO",
   keyword: "show up in ChatGPT answers",
   title: "Showing Up in ChatGPT and AI Search Answers",
   desc: "How small businesses can show up in ChatGPT, Gemini and other AI search answers: clear facts, consistent listings, reviews, mentions and content AI tools can trust.",

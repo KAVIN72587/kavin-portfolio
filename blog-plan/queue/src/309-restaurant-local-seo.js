@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 308, date: "2027-01-03", slug: "restaurant-local-seo", cat: "SEO",
+  row: 308, date: "2027-01-12", slug: "restaurant-local-seo", cat: "SEO",
   keyword: "restaurant SEO",
   title: "Restaurant SEO: Maps, Menus and Reviews That Fill Tables",
   desc: "Restaurant SEO for Chennai eateries: ranking in Google Maps, menus Google can read, photos, reviews, dish searches and making it easy to call, book or order.",

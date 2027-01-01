@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 326, date: "2027-01-09", slug: "seo-kpis-that-matter", cat: "SEO",
+  row: 326, date: "2027-01-31", slug: "seo-kpis-that-matter", cat: "SEO",
   keyword: "SEO metrics that matter",
   title: "SEO Metrics That Matter, and the Vanity Ones to Ignore",
   desc: "Which SEO metrics matter for a small business: enquiries, clicks, key page visibility and Business Profile actions, and which vanity numbers to stop worrying about.",

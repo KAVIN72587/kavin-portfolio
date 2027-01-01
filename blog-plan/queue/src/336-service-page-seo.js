@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 335, date: "2027-01-12", slug: "service-page-seo", cat: "SEO",
+  row: 335, date: "2027-02-13", slug: "service-page-seo", cat: "SEO",
   keyword: "service page SEO",
   title: "Service Page SEO: Pages That Rank and Bring Enquiries",
   desc: "How to build service pages that rank and convert: one service per page, the sections customers need, proof, pricing guidance, FAQs and clear calls to action.",

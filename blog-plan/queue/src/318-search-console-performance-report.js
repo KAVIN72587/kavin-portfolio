@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 317, date: "2027-01-06", slug: "search-console-performance-report", cat: "SEO",
+  row: 317, date: "2027-01-24", slug: "search-console-performance-report", cat: "SEO",
   keyword: "Search Console performance report",
   title: "Reading the Search Console Performance Report",
   desc: "How to read Google Search Console's performance report: clicks, impressions, CTR and position, comparing dates, finding quick wins and spotting problems early.",

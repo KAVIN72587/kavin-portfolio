@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 344, date: "2027-01-15", slug: "multi-location-seo", cat: "SEO",
+  row: 344, date: "2027-02-25", slug: "multi-location-seo", cat: "SEO",
   keyword: "SEO for multiple branches",
   title: "SEO for Multiple Branches: Rank Each Location Locally",
   desc: "SEO for businesses with several branches: a Business Profile and page per location, unique local content, reviews per branch and avoiding duplicate content issues.",

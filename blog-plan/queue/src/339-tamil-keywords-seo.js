@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 338, date: "2027-01-13", slug: "tamil-keywords-seo", cat: "SEO",
+  row: 338, date: "2027-02-18", slug: "tamil-keywords-seo", cat: "SEO",
   keyword: "Tamil keywords SEO",
   title: "Tamil Keywords and SEO: Reaching Bilingual Searchers",
   desc: "How to reach customers who search in Tamil, Tanglish or mixed language: finding the terms they use, adding Tamil content and setting up bilingual pages for SEO.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 389, date: "2027-01-30", slug: "diy-seo-vs-hiring", cat: "SEO",
+  row: 389, date: "2027-03-31", slug: "diy-seo-vs-hiring", cat: "SEO",
   keyword: "DIY SEO vs hiring",
   title: "DIY SEO vs Hiring Help: What You Can Do Yourself",
   desc: "Which SEO tasks a small business owner can do alone, which usually need help, how to judge your time and when hiring an SEO freelancer is worth the monthly fee.",

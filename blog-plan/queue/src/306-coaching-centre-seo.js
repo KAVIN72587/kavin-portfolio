@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 305, date: "2027-01-02", slug: "coaching-centre-seo", cat: "SEO",
+  row: 305, date: "2027-01-07", slug: "coaching-centre-seo", cat: "SEO",
   keyword: "SEO for coaching centres",
   title: "SEO for Coaching Centres: Rank Before Admissions Open",
   desc: "SEO for coaching centres and tuition institutes in Chennai: course pages, area searches, Business Profile, reviews from parents and timing for admission season.",

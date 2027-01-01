@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 368, date: "2027-01-23", slug: "seo-mistakes-small-business", cat: "SEO",
+  row: 368, date: "2027-03-18", slug: "seo-mistakes-small-business", cat: "SEO",
   keyword: "common SEO mistakes",
   title: "Common SEO Mistakes That Hold Small Business Sites Back",
   desc: "The most common SEO mistakes on small business websites: one page for all services, generic titles, ignored Business Profiles, no tracking and the wrong keywords.",

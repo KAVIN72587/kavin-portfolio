@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 359, date: "2027-01-20", slug: "competitor-seo-analysis", cat: "SEO",
+  row: 359, date: "2027-03-10", slug: "competitor-seo-analysis", cat: "SEO",
   keyword: "competitor SEO analysis",
   title: "Competitor SEO Analysis: Learn From Sites Above You",
   desc: "How to analyse competitors' SEO without expensive tools: who really ranks, what their pages cover, reviews, links and the gaps you can fill to win local searches.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 314, date: "2027-01-05", slug: "seo-audit-explained", cat: "SEO",
+  row: 314, date: "2027-01-21", slug: "seo-audit-explained", cat: "SEO",
   keyword: "what is an SEO audit",
   title: "What Is an SEO Audit? What a Useful One Covers",
   desc: "What an SEO audit is, what a useful one covers for a small business site, how it differs from an automated report, what it should cost and what to do with it.",

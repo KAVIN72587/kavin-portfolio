@@ -359,92 +359,92 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 301 | done 2027-01-01 | linkedin-carousel-design | LinkedIn carousel design | Design | Document posts that get read to the last slide | /social-media-creatives-chennai/ |
 | 302 | done 2027-01-01 | clinic-seo | SEO for clinics and doctors | SEO | Getting found for treatments, near you | /pricing/ |
 | 303 | queued 2027-01-02 | gym-fitness-reels | gym reels ideas | Video | Reels for gyms and trainers that bring walk-ins | /reels-shorts-editing-chennai/ |
-| 304 | queued 2027-01-02 | annual-report-design | annual report design | Print | Annual and CSR reports people can follow | /brochure-design-chennai/ |
-| 305 | queued 2027-01-02 | coaching-centre-seo | SEO for coaching centres | SEO | Ranking before admission season | /pricing/ |
-| 306 | queued 2027-01-03 | interior-design-reels | interior design reels | Video | Before-and-after and walkthrough reels for interior designers | /reels-shorts-editing-chennai/, /video-editing-chennai/ |
-| 307 | queued 2027-01-03 | logo-trademark-search-india | trademark search before logo design India | Design | Checking a name and logo before you invest in them | /logo-design-chennai/, /logo-design-cost-chennai/ |
-| 308 | queued 2027-01-03 | restaurant-local-seo | restaurant SEO | SEO | Maps, menus and reviews that bring diners | /pricing/ |
-| 309 | queued 2027-01-04 | jewellery-videos | jewellery video editing | Video | Sparkle, scale and trust in jewellery reels | /reels-shorts-editing-chennai/ |
-| 310 | queued 2027-01-04 | ai-design-tools-business | AI design tools for small business | Design | What AI design tools do well, and where a designer still helps | /graphic-design-chennai/ |
-| 311 | queued 2027-01-04 | ecommerce-seo-basics | ecommerce SEO basics | SEO | Category and product pages that rank | /pricing/ |
-| 312 | queued 2027-01-05 | 4k-vs-1080p-video | 4K vs 1080p for social media video | Video | When 4K helps and when it only fills your phone | /video-editing-chennai/ |
-| 313 | queued 2027-01-05 | ai-images-commercial-use | can I use AI generated images commercially | Design | Rights, risks and where AI images are safe to use | /graphic-design-chennai/ |
-| 314 | queued 2027-01-05 | seo-audit-explained | what is an SEO audit | SEO | What a useful audit covers, and what is padding | /pricing/ |
-| 315 | queued 2027-01-06 | frame-rate-explained | 24 vs 30 vs 60 fps video | Video | Frame rates in plain words, and which to pick | /video-editing-chennai/ |
-| 316 | queued 2027-01-06 | brand-photography-shot-list | brand photography shot list | Design | The photos to plan so design has something to work with | /graphic-design-chennai/, /social-media-creatives-chennai/ |
-| 317 | queued 2027-01-06 | search-console-performance-report | Search Console performance report | SEO | Reading clicks, impressions and position | /pricing/ |
-| 318 | queued 2027-01-07 | slow-motion-editing | slow motion video editing | Video | Shooting and editing slow motion that looks smooth | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
-| 319 | queued 2027-01-07 | eco-friendly-packaging-design | eco friendly packaging design India | Print | Greener packs without greenwashing | /packaging-design-chennai/ |
-| 320 | queued 2027-01-07 | xml-sitemap-robots-txt | XML sitemap robots.txt | SEO | Two small files that guide Google | /pricing/ |
-| 321 | queued 2027-01-08 | video-transitions-when-to-use | video transitions when to use | Video | Why most transitions should be plain cuts | /video-editing-chennai/ |
-| 322 | queued 2027-01-08 | clothing-hang-tag-design | clothing hang tag design | Print | Tags and labels for clothing brands | /packaging-design-chennai/, /t-shirt-design-chennai/ |
-| 323 | queued 2027-01-08 | 404-errors-redirects | 404 errors and 301 redirects | SEO | Fixing broken pages without losing rankings | /pricing/ |
-| 324 | queued 2027-01-09 | pongal-reels-ideas | Pongal reels ideas for business | Video | Festival reels that feel local and still sell | /reels-shorts-editing-chennai/ |
-| 325 | queued 2027-01-09 | carry-bag-design | carry bag design for shop | Print | Shopping bags that act as walking adverts | /packaging-design-chennai/ |
-| 326 | queued 2027-01-09 | seo-kpis-that-matter | SEO metrics that matter | SEO | The numbers worth watching, and the vanity ones | /pricing/ |
-| 327 | queued 2027-01-10 | multicam-editing-explained | multicam video editing | Video | Two or three cameras: what it adds and what it costs | /video-editing-chennai/, /video-editing-charges-chennai/ |
-| 328 | queued 2027-01-10 | hiring-poster-design | we are hiring poster design | Design | Job posts that attract the right applicants | /social-media-creatives-chennai/, /poster-flyer-design-chennai/ |
-| 329 | queued 2027-01-10 | google-business-profile-suspended | Google Business Profile suspended | SEO | Why listings get suspended and how to get back | /pricing/ |
-| 330 | queued 2027-01-11 | software-tutorial-video | software tutorial video editing | Video | Screen recordings that customers can follow | /corporate-video-editing-chennai/, /youtube-video-editing-chennai/ |
-| 331 | queued 2027-01-11 | testimonial-graphics | testimonial post design | Design | Turning reviews into posts people believe | /social-media-creatives-chennai/ |
-| 332 | queued 2027-01-11 | nap-consistency | NAP consistency local SEO | SEO | One name, address and phone everywhere | /pricing/ |
-| 333 | queued 2027-01-12 | google-business-profile-videos | Google Business Profile video | Video | Short videos that make your listing more convincing | /video-editing-chennai/ |
-| 334 | queued 2027-01-12 | before-after-graphics | before and after post design | Design | Fair, convincing comparison images | /social-media-creatives-chennai/ |
-| 335 | queued 2027-01-12 | service-page-seo | service page SEO | SEO | Service pages that rank and convert | /pricing/ |
-| 336 | queued 2027-01-13 | whatsapp-video-quality | WhatsApp video quality compressed | Video | Why videos look blurry on WhatsApp and how to send them sharp | /video-editing-chennai/ |
-| 337 | queued 2027-01-13 | story-highlight-covers | Instagram highlight covers design | Design | Highlight covers that work as a menu | /social-media-creatives-chennai/ |
-| 338 | queued 2027-01-13 | tamil-keywords-seo | Tamil keywords SEO | SEO | Bilingual searches and how to target them | /pricing/ |
-| 339 | queued 2027-01-14 | vlog-editing | vlog editing tips | Video | Turning hours of vlog footage into a watchable story | /youtube-video-editing-chennai/ |
-| 340 | queued 2027-01-14 | google-business-profile-photos | Google Business Profile photos and cover | Design | Listing images that bring calls | /social-media-creatives-chennai/, /graphic-design-chennai/ |
-| 341 | queued 2027-01-14 | wordpress-seo-plugins | Yoast vs Rank Math | SEO | What an SEO plugin does, and what it cannot | /pricing/, /web-design-chennai/ |
-| 342 | queued 2027-01-15 | travel-video-editing | travel video editing | Video | Travel films for hotels, tours and creators | /video-editing-chennai/, /youtube-video-editing-chennai/ |
-| 343 | queued 2027-01-15 | price-list-design | price list design | Design | Rate cards customers understand without asking | /poster-flyer-design-chennai/, /social-media-creatives-chennai/ |
-| 344 | queued 2027-01-15 | multi-location-seo | SEO for multiple branches | SEO | Ranking each branch in its own area | /pricing/ |
-| 345 | queued 2027-01-16 | music-video-editing | music video editing | Video | Cutting to the beat for independent artists | /video-editing-chennai/ |
-| 346 | queued 2027-01-16 | loyalty-card-design | loyalty card design | Print | Stamp cards and digital loyalty that bring people back | /business-card-design-chennai/ |
-| 347 | queued 2027-01-16 | google-business-profile-posts | Google Business Profile posts | SEO | Updates, offers and photos that keep a listing active | /pricing/ |
-| 348 | queued 2027-01-17 | short-film-editing | short film editing | Video | What an editor does for a short film, and the workflow | /video-editing-chennai/ |
-| 349 | queued 2027-01-17 | gift-voucher-design | gift voucher design | Print | Vouchers that look worth giving | /poster-flyer-design-chennai/, /business-card-design-chennai/ |
-| 350 | queued 2027-01-17 | spam-listings-google-maps | fake listings Google Maps | SEO | Dealing with spam competitors on Maps | /pricing/ |
-| 351 | queued 2027-01-18 | documentary-brand-video | documentary style brand video | Video | Real people and real work instead of a script | /corporate-video-editing-chennai/ |
-| 352 | queued 2027-01-18 | shop-window-graphics | shop window graphics | Print | Window vinyl that pulls people in without blocking the view | /poster-flyer-design-chennai/ |
-| 353 | queued 2027-01-18 | duplicate-content-seo | duplicate content SEO | SEO | Copied and repeated pages, and how to fix them | /pricing/ |
-| 354 | queued 2027-01-19 | ai-voiceover-vs-human | AI voiceover vs human voice | Video | Where AI voices work and where people notice | /video-editing-chennai/, /corporate-video-editing-chennai/ |
-| 355 | queued 2027-01-19 | republic-day-creatives | Republic Day social media posts for business | Design | Respectful national-day posts that follow the rules | /social-media-creatives-chennai/ |
-| 356 | queued 2027-01-19 | keyword-cannibalisation | keyword cannibalisation | SEO | When your own pages compete with each other | /pricing/ |
-| 357 | queued 2027-01-20 | ai-avatar-videos | AI avatar video for business | Video | AI presenter videos: uses, limits and trust | /video-editing-chennai/ |
-| 358 | queued 2027-01-20 | logo-on-dark-backgrounds | logo on dark background version | Design | Reversed and single-colour logo versions you need | /logo-design-chennai/ |
-| 359 | queued 2027-01-20 | competitor-seo-analysis | competitor SEO analysis | SEO | Learning from the sites that outrank you | /pricing/ |
-| 360 | queued 2027-01-21 | video-dubbing-multilingual | video dubbing Tamil Hindi | Video | Dubbing or subtitles for videos in more languages | /video-editing-chennai/ |
-| 361 | queued 2027-01-21 | animated-logo | animated logo for business | Design | A short logo animation for videos and reels | /logo-design-chennai/, /video-editing-chennai/ |
-| 362 | queued 2027-01-21 | featured-snippets | featured snippets | SEO | Answer boxes and how pages win them | /pricing/ |
-| 363 | queued 2027-01-22 | unboxing-video-editing | unboxing video editing | Video | Unboxing videos that sell the product, not the box | /reels-shorts-editing-chennai/ |
-| 364 | queued 2027-01-22 | wedding-monogram-design | wedding monogram design | Design | Monograms for invites, decor and favours | /graphic-design-chennai/ |
-| 365 | queued 2027-01-22 | ai-search-visibility | show up in ChatGPT answers | SEO | Being found in AI search tools | /pricing/ |
-| 366 | queued 2027-01-23 | before-after-reels | before and after reels | Video | Transformation reels for salons, clinics and renovators | /reels-shorts-editing-chennai/ |
-| 367 | queued 2027-01-23 | product-photo-editing-ecommerce | product photo editing for ecommerce | Design | Clean backgrounds and consistent product images | /graphic-design-chennai/, /ecommerce-website-design-chennai/ |
-| 368 | queued 2027-01-23 | seo-mistakes-small-business | common SEO mistakes | SEO | Mistakes that quietly hold small sites back | /pricing/ |
-| 369 | queued 2027-01-24 | video-editor-portfolio-check | how to check a video editor portfolio | Video | What to look for in an editor's samples | /video-editing-chennai/, /freelancer-vs-agency-chennai/ |
-| 370 | queued 2027-01-24 | colour-psychology-myths | colour psychology in branding | Design | What colour really does, and the myths to ignore | /graphic-design-chennai/ |
-| 371 | queued 2027-01-24 | questions-before-hiring-seo | questions to ask an SEO | SEO | What to ask before you sign up | /pricing/, /hire-me/ |
-| 372 | queued 2027-01-25 | video-review-tools | video review feedback tools | Video | Timestamped feedback without endless WhatsApp voice notes | /video-editing-chennai/ |
-| 373 | queued 2027-01-25 | typography-hierarchy | typography hierarchy in design | Design | Making people read the right thing first | /graphic-design-chennai/, /poster-flyer-design-chennai/ |
-| 374 | queued 2027-01-25 | buying-backlinks-risks | buying backlinks risks | SEO | Why cheap link packages backfire | /pricing/ |
-| 375 | queued 2027-01-26 | brand-film-vs-ad | brand film vs ad | Video | Brand films and ads have different jobs | /corporate-video-editing-chennai/ |
-| 376 | queued 2027-01-26 | consistent-social-feed | consistent Instagram feed design | Design | A recognisable feed without a rigid grid | /social-media-creatives-chennai/ |
-| 377 | queued 2027-01-26 | google-algorithm-updates | Google algorithm update what to do | SEO | Reacting to updates without panic | /pricing/ |
-| 378 | queued 2027-01-27 | wedding-functions-video-edits | haldi mehendi sangeet video edits | Video | Separate edits for every wedding function | /wedding-video-editing-chennai/ |
-| 379 | queued 2027-01-27 | food-delivery-menu-photos | food delivery app menu images | Design | Dish photos and banners for delivery listings | /social-media-creatives-chennai/, /graphic-design-chennai/ |
-| 380 | queued 2027-01-27 | eeat-small-business | E-E-A-T explained | SEO | Showing real experience and trust on your site | /pricing/ |
-| 381 | queued 2027-01-28 | meta-video-ad-editing | editing video ads for Facebook and Instagram | Video | One shoot, cut for every placement | /reels-shorts-editing-chennai/, /performance-marketer-chennai/ |
-| 382 | queued 2027-01-28 | accessible-design-contrast | accessible design colour contrast | Design | Text everyone can read on posters, posts and screens | /graphic-design-chennai/ |
-| 383 | queued 2027-01-28 | seo-myths | SEO myths | SEO | Old advice that wastes time | /pricing/ |
-| 384 | queued 2027-01-29 | reel-series-planning | reel series ideas | Video | Running a weekly reel series people come back for | /reels-shorts-editing-chennai/ |
-| 385 | queued 2027-01-29 | packaging-quick-commerce | packaging design for quick commerce apps | Print | Packs that still read as a small thumbnail | /packaging-design-chennai/ |
-| 386 | queued 2027-01-29 | blog-topics-that-rank | blog topics that bring customers | SEO | Choosing topics people search before they buy | /pricing/ |
-| 387 | queued 2027-01-30 | how-i-edit-a-reel | how a reel is edited step by step | Video | What happens between your footage and the final reel | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
-| 388 | queued 2027-01-30 | design-trends-2027 | graphic design trends 2027 small business | Design | Which trends are worth using and which will date fast | /graphic-design-chennai/ |
-| 389 | queued 2027-01-30 | diy-seo-vs-hiring | DIY SEO vs hiring | SEO | What you can do yourself, and when to get help | /pricing/, /hire-me/ |
+| 304 | queued 2027-01-06 | annual-report-design | annual report design | Print | Annual and CSR reports people can follow | /brochure-design-chennai/ |
+| 305 | queued 2027-01-07 | coaching-centre-seo | SEO for coaching centres | SEO | Ranking before admission season | /pricing/ |
+| 306 | queued 2027-01-09 | interior-design-reels | interior design reels | Video | Before-and-after and walkthrough reels for interior designers | /reels-shorts-editing-chennai/, /video-editing-chennai/ |
+| 307 | queued 2027-01-11 | logo-trademark-search-india | trademark search before logo design India | Design | Checking a name and logo before you invest in them | /logo-design-chennai/, /logo-design-cost-chennai/ |
+| 308 | queued 2027-01-12 | restaurant-local-seo | restaurant SEO | SEO | Maps, menus and reviews that bring diners | /pricing/ |
+| 309 | queued 2027-01-14 | jewellery-videos | jewellery video editing | Video | Sparkle, scale and trust in jewellery reels | /reels-shorts-editing-chennai/ |
+| 310 | queued 2027-01-16 | ai-design-tools-business | AI design tools for small business | Design | What AI design tools do well, and where a designer still helps | /graphic-design-chennai/ |
+| 311 | queued 2027-01-17 | ecommerce-seo-basics | ecommerce SEO basics | SEO | Category and product pages that rank | /pricing/ |
+| 312 | parked | 4k-vs-1080p-video | 4K vs 1080p for social media video | Video | When 4K helps and when it only fills your phone | /video-editing-chennai/ |
+| 313 | queued 2027-01-19 | ai-images-commercial-use | can I use AI generated images commercially | Design | Rights, risks and where AI images are safe to use | /graphic-design-chennai/ |
+| 314 | queued 2027-01-21 | seo-audit-explained | what is an SEO audit | SEO | What a useful audit covers, and what is padding | /pricing/ |
+| 315 | parked | frame-rate-explained | 24 vs 30 vs 60 fps video | Video | Frame rates in plain words, and which to pick | /video-editing-chennai/ |
+| 316 | queued 2027-01-22 | brand-photography-shot-list | brand photography shot list | Design | The photos to plan so design has something to work with | /graphic-design-chennai/, /social-media-creatives-chennai/ |
+| 317 | queued 2027-01-24 | search-console-performance-report | Search Console performance report | SEO | Reading clicks, impressions and position | /pricing/ |
+| 318 | parked | slow-motion-editing | slow motion video editing | Video | Shooting and editing slow motion that looks smooth | /video-editing-chennai/, /reels-shorts-editing-chennai/ |
+| 319 | queued 2027-01-26 | eco-friendly-packaging-design | eco friendly packaging design India | Print | Greener packs without greenwashing | /packaging-design-chennai/ |
+| 320 | parked | xml-sitemap-robots-txt | XML sitemap robots.txt | SEO | Two small files that guide Google | /pricing/ |
+| 321 | parked | video-transitions-when-to-use | video transitions when to use | Video | Why most transitions should be plain cuts | /video-editing-chennai/ |
+| 322 | queued 2027-01-27 | clothing-hang-tag-design | clothing hang tag design | Print | Tags and labels for clothing brands | /packaging-design-chennai/, /t-shirt-design-chennai/ |
+| 323 | parked | 404-errors-redirects | 404 errors and 301 redirects | SEO | Fixing broken pages without losing rankings | /pricing/ |
+| 324 | queued 2027-01-04 | pongal-reels-ideas | Pongal reels ideas for business | Video | Festival reels that feel local and still sell | /reels-shorts-editing-chennai/ |
+| 325 | queued 2027-01-29 | carry-bag-design | carry bag design for shop | Print | Shopping bags that act as walking adverts | /packaging-design-chennai/ |
+| 326 | queued 2027-01-31 | seo-kpis-that-matter | SEO metrics that matter | SEO | The numbers worth watching, and the vanity ones | /pricing/ |
+| 327 | parked | multicam-editing-explained | multicam video editing | Video | Two or three cameras: what it adds and what it costs | /video-editing-chennai/, /video-editing-charges-chennai/ |
+| 328 | queued 2027-02-01 | hiring-poster-design | we are hiring poster design | Design | Job posts that attract the right applicants | /social-media-creatives-chennai/, /poster-flyer-design-chennai/ |
+| 329 | queued 2027-02-03 | google-business-profile-suspended | Google Business Profile suspended | SEO | Why listings get suspended and how to get back | /pricing/ |
+| 330 | queued 2027-02-05 | software-tutorial-video | software tutorial video editing | Video | Screen recordings that customers can follow | /corporate-video-editing-chennai/, /youtube-video-editing-chennai/ |
+| 331 | queued 2027-02-06 | testimonial-graphics | testimonial post design | Design | Turning reviews into posts people believe | /social-media-creatives-chennai/ |
+| 332 | queued 2027-02-08 | nap-consistency | NAP consistency local SEO | SEO | One name, address and phone everywhere | /pricing/ |
+| 333 | queued 2027-02-10 | google-business-profile-videos | Google Business Profile video | Video | Short videos that make your listing more convincing | /video-editing-chennai/ |
+| 334 | queued 2027-02-11 | before-after-graphics | before and after post design | Design | Fair, convincing comparison images | /social-media-creatives-chennai/ |
+| 335 | queued 2027-02-13 | service-page-seo | service page SEO | SEO | Service pages that rank and convert | /pricing/ |
+| 336 | queued 2027-02-15 | whatsapp-video-quality | WhatsApp video quality compressed | Video | Why videos look blurry on WhatsApp and how to send them sharp | /video-editing-chennai/ |
+| 337 | queued 2027-02-16 | story-highlight-covers | Instagram highlight covers design | Design | Highlight covers that work as a menu | /social-media-creatives-chennai/ |
+| 338 | queued 2027-02-18 | tamil-keywords-seo | Tamil keywords SEO | SEO | Bilingual searches and how to target them | /pricing/ |
+| 339 | parked | vlog-editing | vlog editing tips | Video | Turning hours of vlog footage into a watchable story | /youtube-video-editing-chennai/ |
+| 340 | queued 2027-02-20 | google-business-profile-photos | Google Business Profile photos and cover | Design | Listing images that bring calls | /social-media-creatives-chennai/, /graphic-design-chennai/ |
+| 341 | queued 2027-02-21 | wordpress-seo-plugins | Yoast vs Rank Math | SEO | What an SEO plugin does, and what it cannot | /pricing/, /web-design-chennai/ |
+| 342 | parked | travel-video-editing | travel video editing | Video | Travel films for hotels, tours and creators | /video-editing-chennai/, /youtube-video-editing-chennai/ |
+| 343 | queued 2027-02-23 | price-list-design | price list design | Design | Rate cards customers understand without asking | /poster-flyer-design-chennai/, /social-media-creatives-chennai/ |
+| 344 | queued 2027-02-25 | multi-location-seo | SEO for multiple branches | SEO | Ranking each branch in its own area | /pricing/ |
+| 345 | parked | music-video-editing | music video editing | Video | Cutting to the beat for independent artists | /video-editing-chennai/ |
+| 346 | queued 2027-02-26 | loyalty-card-design | loyalty card design | Print | Stamp cards and digital loyalty that bring people back | /business-card-design-chennai/ |
+| 347 | queued 2027-02-28 | google-business-profile-posts | Google Business Profile posts | SEO | Updates, offers and photos that keep a listing active | /pricing/ |
+| 348 | parked | short-film-editing | short film editing | Video | What an editor does for a short film, and the workflow | /video-editing-chennai/ |
+| 349 | queued 2027-03-02 | gift-voucher-design | gift voucher design | Print | Vouchers that look worth giving | /poster-flyer-design-chennai/, /business-card-design-chennai/ |
+| 350 | queued 2027-03-04 | spam-listings-google-maps | fake listings Google Maps | SEO | Dealing with spam competitors on Maps | /pricing/ |
+| 351 | queued 2027-03-05 | documentary-brand-video | documentary style brand video | Video | Real people and real work instead of a script | /corporate-video-editing-chennai/ |
+| 352 | queued 2027-03-06 | shop-window-graphics | shop window graphics | Print | Window vinyl that pulls people in without blocking the view | /poster-flyer-design-chennai/ |
+| 353 | parked | duplicate-content-seo | duplicate content SEO | SEO | Copied and repeated pages, and how to fix them | /pricing/ |
+| 354 | queued 2027-03-07 | ai-voiceover-vs-human | AI voiceover vs human voice | Video | Where AI voices work and where people notice | /video-editing-chennai/, /corporate-video-editing-chennai/ |
+| 355 | queued 2027-01-15 | republic-day-creatives | Republic Day social media posts for business | Design | Respectful national-day posts that follow the rules | /social-media-creatives-chennai/ |
+| 356 | parked | keyword-cannibalisation | keyword cannibalisation | SEO | When your own pages compete with each other | /pricing/ |
+| 357 | queued 2027-03-08 | ai-avatar-videos | AI avatar video for business | Video | AI presenter videos: uses, limits and trust | /video-editing-chennai/ |
+| 358 | queued 2027-03-09 | logo-on-dark-backgrounds | logo on dark background version | Design | Reversed and single-colour logo versions you need | /logo-design-chennai/ |
+| 359 | queued 2027-03-10 | competitor-seo-analysis | competitor SEO analysis | SEO | Learning from the sites that outrank you | /pricing/ |
+| 360 | queued 2027-03-11 | video-dubbing-multilingual | video dubbing Tamil Hindi | Video | Dubbing or subtitles for videos in more languages | /video-editing-chennai/ |
+| 361 | queued 2027-03-12 | animated-logo | animated logo for business | Design | A short logo animation for videos and reels | /logo-design-chennai/, /video-editing-chennai/ |
+| 362 | parked | featured-snippets | featured snippets | SEO | Answer boxes and how pages win them | /pricing/ |
+| 363 | queued 2027-03-13 | unboxing-video-editing | unboxing video editing | Video | Unboxing videos that sell the product, not the box | /reels-shorts-editing-chennai/ |
+| 364 | queued 2027-03-14 | wedding-monogram-design | wedding monogram design | Design | Monograms for invites, decor and favours | /graphic-design-chennai/ |
+| 365 | queued 2027-03-15 | ai-search-visibility | show up in ChatGPT answers | SEO | Being found in AI search tools | /pricing/ |
+| 366 | queued 2027-03-16 | before-after-reels | before and after reels | Video | Transformation reels for salons, clinics and renovators | /reels-shorts-editing-chennai/ |
+| 367 | queued 2027-03-17 | product-photo-editing-ecommerce | product photo editing for ecommerce | Design | Clean backgrounds and consistent product images | /graphic-design-chennai/, /ecommerce-website-design-chennai/ |
+| 368 | queued 2027-03-18 | seo-mistakes-small-business | common SEO mistakes | SEO | Mistakes that quietly hold small sites back | /pricing/ |
+| 369 | queued 2027-03-19 | video-editor-portfolio-check | how to check a video editor portfolio | Video | What to look for in an editor's samples | /video-editing-chennai/, /freelancer-vs-agency-chennai/ |
+| 370 | parked | colour-psychology-myths | colour psychology in branding | Design | What colour really does, and the myths to ignore | /graphic-design-chennai/ |
+| 371 | queued 2027-03-20 | questions-before-hiring-seo | questions to ask an SEO | SEO | What to ask before you sign up | /pricing/, /hire-me/ |
+| 372 | queued 2027-03-21 | video-review-tools | video review feedback tools | Video | Timestamped feedback without endless WhatsApp voice notes | /video-editing-chennai/ |
+| 373 | parked | typography-hierarchy | typography hierarchy in design | Design | Making people read the right thing first | /graphic-design-chennai/, /poster-flyer-design-chennai/ |
+| 374 | parked | buying-backlinks-risks | buying backlinks risks | SEO | Why cheap link packages backfire | /pricing/ |
+| 375 | queued 2027-03-22 | brand-film-vs-ad | brand film vs ad | Video | Brand films and ads have different jobs | /corporate-video-editing-chennai/ |
+| 376 | queued 2027-03-23 | consistent-social-feed | consistent Instagram feed design | Design | A recognisable feed without a rigid grid | /social-media-creatives-chennai/ |
+| 377 | parked | google-algorithm-updates | Google algorithm update what to do | SEO | Reacting to updates without panic | /pricing/ |
+| 378 | queued 2027-03-24 | wedding-functions-video-edits | haldi mehendi sangeet video edits | Video | Separate edits for every wedding function | /wedding-video-editing-chennai/ |
+| 379 | queued 2027-03-25 | food-delivery-menu-photos | food delivery app menu images | Design | Dish photos and banners for delivery listings | /social-media-creatives-chennai/, /graphic-design-chennai/ |
+| 380 | parked | eeat-small-business | E-E-A-T explained | SEO | Showing real experience and trust on your site | /pricing/ |
+| 381 | queued 2027-03-26 | meta-video-ad-editing | editing video ads for Facebook and Instagram | Video | One shoot, cut for every placement | /reels-shorts-editing-chennai/, /performance-marketer-chennai/ |
+| 382 | parked | accessible-design-contrast | accessible design colour contrast | Design | Text everyone can read on posters, posts and screens | /graphic-design-chennai/ |
+| 383 | parked | seo-myths | SEO myths | SEO | Old advice that wastes time | /pricing/ |
+| 384 | queued 2027-03-27 | reel-series-planning | reel series ideas | Video | Running a weekly reel series people come back for | /reels-shorts-editing-chennai/ |
+| 385 | queued 2027-03-28 | packaging-quick-commerce | packaging design for quick commerce apps | Print | Packs that still read as a small thumbnail | /packaging-design-chennai/ |
+| 386 | queued 2027-03-29 | blog-topics-that-rank | blog topics that bring customers | SEO | Choosing topics people search before they buy | /pricing/ |
+| 387 | queued 2027-03-30 | how-i-edit-a-reel | how a reel is edited step by step | Video | What happens between your footage and the final reel | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
+| 388 | parked | design-trends-2027 | graphic design trends 2027 small business | Design | Which trends are worth using and which will date fast | /graphic-design-chennai/ |
+| 389 | queued 2027-03-31 | diy-seo-vs-hiring | DIY SEO vs hiring | SEO | What you can do yourself, and when to get help | /pricing/, /hire-me/ |
 
 ## Publishing checklist (per post)
 1. Create `Portfolio redesign and SEO structure/blog/<slug>.html` using an existing post as the template (same header/footer/CTA, BlogPosting + BreadcrumbList JSON-LD, canonical `https://kavinarulraj.com/blog/<slug>/`, datePublished = today).
@@ -455,3 +455,126 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 5b. Deploy: run `vercel --prod --yes` from `Portfolio redesign and SEO structure/`, then confirm the post URL returns 200.
 6. Ping IndexNow with the new URL (key file: `2cc46bbdb1bdeb92ca5fcb9a7a2bce15.txt`).
 7. After 30 posts, re-run keyword research and extend this table.
+
+## Q1 2027 lead-focused posts (added 2027-01-02)
+
+| # | Status | Slug | Category | Keyword |
+|---|---|---|---|---|
+| 391 | queued 2027-01-03 | reel-shoot-and-edit-price | Video | reel shoot and edit price |
+| 407 | queued 2027-01-05 | wordpress-website-cost-india | Web | wordpress website cost india |
+| 399 | queued 2027-01-08 | 12-page-brochure-design-cost | Print | 12 page brochure design cost |
+| 393 | queued 2027-01-10 | hire-freelance-video-editor-chennai | Video | freelance video editor in chennai |
+| 408 | queued 2027-01-13 | how-to-choose-wordpress-developer | Web | wordpress website designers in chennai |
+| 401 | queued 2027-01-18 | how-to-choose-packaging-designer | Print | packaging designers in chennai |
+| 392 | queued 2027-01-20 | corporate-video-editing-cost-india | Video | corporate video editing cost |
+| 409 | queued 2027-01-23 | ecommerce-website-cost-india | Web | ecommerce website cost india |
+| 400 | queued 2027-01-25 | how-to-choose-brochure-designer | Print | brochure designers in chennai |
+| 394 | queued 2027-01-28 | monthly-reels-editing-package | Video | monthly reels editing package |
+| 406 | queued 2027-01-30 | design-budget-new-business | Business | design budget for new business |
+| 414 | queued 2027-02-02 | website-enquiries-not-coming | Business | website not getting enquiries |
+| 397 | queued 2027-02-04 | video-editing-agency-vs-freelancer | Video | video editing company vs freelancer |
+| 413 | queued 2027-02-07 | what-monthly-seo-includes | SEO | monthly seo package |
+| 404 | queued 2027-02-09 | company-profile-design-cost | Print | company profile design cost |
+| 402 | queued 2027-02-12 | graphic-design-for-clinics | Design | graphic design chennai clinic |
+| 410 | queued 2027-02-14 | one-page-website-cost | Web | low cost website design |
+| 395 | queued 2027-02-17 | wedding-video-editing-charges-india | Video | wedding video editing charges |
+| 403 | queued 2027-02-19 | social-media-design-package-cost | Design | social media design package cost |
+| 411 | queued 2027-02-22 | website-redesign-cost-india | Web | website redesign cost |
+| 396 | queued 2027-02-24 | video-editor-for-coaches-consultants | Video | video editing for coaches |
+| 405 | queued 2027-02-27 | outsource-graphic-design-small-business | Design | outsource graphic design |
+| 412 | queued 2027-03-01 | ui-ux-design-cost-india | Web | ui ux design cost india |
+| 398 | queued 2027-03-03 | ecommerce-product-video-editing | Video | product video editing |
+
+## Publish calendar, 2 January to 31 March 2027
+
+One post a day. Posts marked * are new lead-focused posts.
+
+- 2027-01-02 gym-fitness-reels
+- 2027-01-03 reel-shoot-and-edit-price *
+- 2027-01-04 pongal-reels-ideas
+- 2027-01-05 wordpress-website-cost-india *
+- 2027-01-06 annual-report-design
+- 2027-01-07 coaching-centre-seo
+- 2027-01-08 12-page-brochure-design-cost *
+- 2027-01-09 interior-design-reels
+- 2027-01-10 hire-freelance-video-editor-chennai *
+- 2027-01-11 logo-trademark-search-india
+- 2027-01-12 restaurant-local-seo
+- 2027-01-13 how-to-choose-wordpress-developer *
+- 2027-01-14 jewellery-videos
+- 2027-01-15 republic-day-creatives
+- 2027-01-16 ai-design-tools-business
+- 2027-01-17 ecommerce-seo-basics
+- 2027-01-18 how-to-choose-packaging-designer *
+- 2027-01-19 ai-images-commercial-use
+- 2027-01-20 corporate-video-editing-cost-india *
+- 2027-01-21 seo-audit-explained
+- 2027-01-22 brand-photography-shot-list
+- 2027-01-23 ecommerce-website-cost-india *
+- 2027-01-24 search-console-performance-report
+- 2027-01-25 how-to-choose-brochure-designer *
+- 2027-01-26 eco-friendly-packaging-design
+- 2027-01-27 clothing-hang-tag-design
+- 2027-01-28 monthly-reels-editing-package *
+- 2027-01-29 carry-bag-design
+- 2027-01-30 design-budget-new-business *
+- 2027-01-31 seo-kpis-that-matter
+- 2027-02-01 hiring-poster-design
+- 2027-02-02 website-enquiries-not-coming *
+- 2027-02-03 google-business-profile-suspended
+- 2027-02-04 video-editing-agency-vs-freelancer *
+- 2027-02-05 software-tutorial-video
+- 2027-02-06 testimonial-graphics
+- 2027-02-07 what-monthly-seo-includes *
+- 2027-02-08 nap-consistency
+- 2027-02-09 company-profile-design-cost *
+- 2027-02-10 google-business-profile-videos
+- 2027-02-11 before-after-graphics
+- 2027-02-12 graphic-design-for-clinics *
+- 2027-02-13 service-page-seo
+- 2027-02-14 one-page-website-cost *
+- 2027-02-15 whatsapp-video-quality
+- 2027-02-16 story-highlight-covers
+- 2027-02-17 wedding-video-editing-charges-india *
+- 2027-02-18 tamil-keywords-seo
+- 2027-02-19 social-media-design-package-cost *
+- 2027-02-20 google-business-profile-photos
+- 2027-02-21 wordpress-seo-plugins
+- 2027-02-22 website-redesign-cost-india *
+- 2027-02-23 price-list-design
+- 2027-02-24 video-editor-for-coaches-consultants *
+- 2027-02-25 multi-location-seo
+- 2027-02-26 loyalty-card-design
+- 2027-02-27 outsource-graphic-design-small-business *
+- 2027-02-28 google-business-profile-posts
+- 2027-03-01 ui-ux-design-cost-india *
+- 2027-03-02 gift-voucher-design
+- 2027-03-03 ecommerce-product-video-editing *
+- 2027-03-04 spam-listings-google-maps
+- 2027-03-05 documentary-brand-video
+- 2027-03-06 shop-window-graphics
+- 2027-03-07 ai-voiceover-vs-human
+- 2027-03-08 ai-avatar-videos
+- 2027-03-09 logo-on-dark-backgrounds
+- 2027-03-10 competitor-seo-analysis
+- 2027-03-11 video-dubbing-multilingual
+- 2027-03-12 animated-logo
+- 2027-03-13 unboxing-video-editing
+- 2027-03-14 wedding-monogram-design
+- 2027-03-15 ai-search-visibility
+- 2027-03-16 before-after-reels
+- 2027-03-17 product-photo-editing-ecommerce
+- 2027-03-18 seo-mistakes-small-business
+- 2027-03-19 video-editor-portfolio-check
+- 2027-03-20 questions-before-hiring-seo
+- 2027-03-21 video-review-tools
+- 2027-03-22 brand-film-vs-ad
+- 2027-03-23 consistent-social-feed
+- 2027-03-24 wedding-functions-video-edits
+- 2027-03-25 food-delivery-menu-photos
+- 2027-03-26 meta-video-ad-editing
+- 2027-03-27 reel-series-planning
+- 2027-03-28 packaging-quick-commerce
+- 2027-03-29 blog-topics-that-rank
+- 2027-03-30 how-i-edit-a-reel
+- 2027-03-31 diy-seo-vs-hiring

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 371, date: "2027-01-24", slug: "questions-before-hiring-seo", cat: "SEO",
+  row: 371, date: "2027-03-20", slug: "questions-before-hiring-seo", cat: "SEO",
   keyword: "questions to ask an SEO",
   title: "Questions to Ask Before You Hire Anyone for SEO",
   desc: "Questions to ask before hiring an SEO freelancer or agency: who does the work, what happens monthly, how results are measured, contracts and who owns your accounts.",

@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 386, date: "2027-01-29", slug: "blog-topics-that-rank", cat: "SEO",
+  row: 386, date: "2027-03-29", slug: "blog-topics-that-rank", cat: "SEO",
   keyword: "blog topics that bring customers",
   title: "Blog Topics That Bring Customers, Not Just Visitors",
   desc: "How to choose blog topics that bring customers: questions people ask before buying, cost and comparison posts, local topics and linking each post to a service.",

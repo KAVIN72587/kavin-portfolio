@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 329, date: "2027-01-10", slug: "google-business-profile-suspended", cat: "SEO",
+  row: 329, date: "2027-02-03", slug: "google-business-profile-suspended", cat: "SEO",
   keyword: "Google Business Profile suspended",
   title: "Google Business Profile Suspended? Why and What to Do",
   desc: "Why Google Business Profiles get suspended, the common triggers, how to fix the cause and request reinstatement, and how to avoid a suspension in the first place.",

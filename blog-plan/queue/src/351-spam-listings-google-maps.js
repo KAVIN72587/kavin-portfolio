@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 350, date: "2027-01-17", slug: "spam-listings-google-maps", cat: "SEO",
+  row: 350, date: "2027-03-04", slug: "spam-listings-google-maps", cat: "SEO",
   keyword: "fake listings Google Maps",
   title: "Fake Competitor Listings on Google Maps: What to Do",
   desc: "How to deal with fake and spammy competitor listings on Google Maps: spotting them, reporting them properly, the evidence that helps and protecting your own.",

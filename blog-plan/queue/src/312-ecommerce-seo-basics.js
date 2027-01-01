@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 311, date: "2027-01-04", slug: "ecommerce-seo-basics", cat: "SEO",
+  row: 311, date: "2027-01-17", slug: "ecommerce-seo-basics", cat: "SEO",
   keyword: "ecommerce SEO basics",
   title: "Ecommerce SEO Basics: Category and Product Pages That Rank",
   desc: "Ecommerce SEO basics for Indian online stores: category pages, product descriptions, filters, out-of-stock items, reviews and the technical issues stores often face.",

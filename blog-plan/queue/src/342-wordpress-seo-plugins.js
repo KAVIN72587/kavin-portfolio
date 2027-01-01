@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 341, date: "2027-01-14", slug: "wordpress-seo-plugins", cat: "SEO",
+  row: 341, date: "2027-02-21", slug: "wordpress-seo-plugins", cat: "SEO",
   keyword: "Yoast vs Rank Math",
   title: "Yoast vs Rank Math: What a WordPress SEO Plugin Does",
   desc: "Yoast vs Rank Math for WordPress SEO: what an SEO plugin actually does, which settings matter, why a green light is not a ranking and the plugin mistakes to avoid.",

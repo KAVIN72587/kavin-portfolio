@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 347, date: "2027-01-16", slug: "google-business-profile-posts", cat: "SEO",
+  row: 347, date: "2027-02-28", slug: "google-business-profile-posts", cat: "SEO",
   keyword: "Google Business Profile posts",
   title: "Google Business Profile Posts: What to Share and How Often",
   desc: "How to use Google Business Profile posts: updates, offers and events worth sharing, how often to post, photo tips and why an active listing wins more customers.",

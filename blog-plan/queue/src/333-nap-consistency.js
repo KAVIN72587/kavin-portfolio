@@ -1,6 +1,6 @@
 const { ctaLink } = require("../h");
 module.exports = {
-  row: 332, date: "2027-01-11", slug: "nap-consistency", cat: "SEO",
+  row: 332, date: "2027-02-08", slug: "nap-consistency", cat: "SEO",
   keyword: "NAP consistency local SEO",
   title: "NAP Consistency: One Name, Address and Phone Everywhere",
   desc: "What NAP consistency means for local SEO, why mismatched names, addresses and phone numbers confuse Google and customers, and how to find and fix them step by step.",
