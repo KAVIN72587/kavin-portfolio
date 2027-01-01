@@ -291,6 +291,9 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | youtube-titles-descriptions | TheRegisti | https://unsplash.com/photos/1636971819476-aa41dc3db0d0 |
 | ebook-lead-magnet-design | Lala Azizli | https://unsplash.com/photos/1676107779674-f77343861e81 |
 | real-estate-seo | Abhijit M | https://unsplash.com/photos/1639335944967-03b902ead5fd |
+| batch-shooting-day | Ben Iwara | https://unsplash.com/photos/1764013003144-2e367f91c690 |
+| linkedin-carousel-design | Vitaly Gariev | https://unsplash.com/photos/1758876201767-a3d9922be8c8 |
+| clinic-seo | Vitaly Gariev | https://unsplash.com/photos/1758691463384-771db2f192b3 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -580,3 +583,6 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | youtube-titles-descriptions (mid-article) | Corinne Kutz | https://unsplash.com/photos/1487611459768-bd414656ea10 |
 | ebook-lead-magnet-design (mid-article) | @felirbe | https://unsplash.com/photos/1610731826702-6ded935d39a2 |
 | real-estate-seo (mid-article) | Parth Savani | https://unsplash.com/photos/1632398461186-37c76a70062f |
+| batch-shooting-day (mid-article) | Amanda Vick | https://unsplash.com/photos/1551232864-3f0890e580d9 |
+| linkedin-carousel-design (mid-article) | Brands&People | https://unsplash.com/photos/1620325867502-221cfb5faa5f |
+| clinic-seo (mid-article) | Vitaly Gariev | https://unsplash.com/photos/1758691462848-ba1e929da259 |

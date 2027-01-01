@@ -355,9 +355,9 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 297 | done 2026-12-31 | youtube-titles-descriptions | YouTube title and description SEO | Video | Titles, descriptions and tags that help videos get found | /youtube-video-editing-chennai/ |
 | 298 | done 2026-12-31 | ebook-lead-magnet-design | ebook lead magnet design | Design | A free guide people download and actually read | /graphic-design-chennai/, /performance-marketer-chennai/ |
 | 299 | done 2026-12-31 | real-estate-seo | SEO for builders and real estate | SEO | Ranking project pages in a crowded market | /pricing/ |
-| 300 | queued 2027-01-01 | batch-shooting-day | batch shooting content day | Video | Filming a month of reels in one day | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
-| 301 | queued 2027-01-01 | linkedin-carousel-design | LinkedIn carousel design | Design | Document posts that get read to the last slide | /social-media-creatives-chennai/ |
-| 302 | queued 2027-01-01 | clinic-seo | SEO for clinics and doctors | SEO | Getting found for treatments, near you | /pricing/ |
+| 300 | done 2027-01-01 | batch-shooting-day | batch shooting content day | Video | Filming a month of reels in one day | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
+| 301 | done 2027-01-01 | linkedin-carousel-design | LinkedIn carousel design | Design | Document posts that get read to the last slide | /social-media-creatives-chennai/ |
+| 302 | done 2027-01-01 | clinic-seo | SEO for clinics and doctors | SEO | Getting found for treatments, near you | /pricing/ |
 | 303 | queued 2027-01-02 | gym-fitness-reels | gym reels ideas | Video | Reels for gyms and trainers that bring walk-ins | /reels-shorts-editing-chennai/ |
 | 304 | queued 2027-01-02 | annual-report-design | annual report design | Print | Annual and CSR reports people can follow | /brochure-design-chennai/ |
 | 305 | queued 2027-01-02 | coaching-centre-seo | SEO for coaching centres | SEO | Ranking before admission season | /pricing/ |
