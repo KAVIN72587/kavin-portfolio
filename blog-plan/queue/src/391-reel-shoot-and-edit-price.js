@@ -58,7 +58,7 @@ module.exports = {
     {
       "h": "A simple way to budget a month",
       "p": [
-        "Decide how many reels you can post, then split the month into one filming session and one editing order. Eight reels at my starting rate come to ₹12,000 of editing before any monthly arrangement. If you hire a videographer, add their day rate once and use that day for all eight. Seeing both figures side by side shows whether self-filming is worth an hour of your own time."
+        "Decide how many reels you can post, then split the month into one filming session and one editing order. Eight reels at my starting rate come to ₹12,000 of editing at the single-reel price, or ₹10,000 on my eight-reel monthly pack. If you hire a videographer, add their day rate once and use that day for all eight. Seeing both figures side by side shows whether self-filming is worth an hour of your own time."
       ]
     },
     {

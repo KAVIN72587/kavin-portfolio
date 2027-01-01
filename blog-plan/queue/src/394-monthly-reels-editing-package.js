@@ -167,7 +167,7 @@ module.exports = {
     "p": "Tell me how many you post now and want to post. I will suggest a number and quote <a href=\"/reels-shorts-editing-chennai/\" style=\"color: oklch(0.18 0.01 60); text-decoration: underline;\">monthly reel editing</a>."
   },
   "intro": [
-    "My reel editing starts at ₹1,500 per reel, and monthly work is quoted on the number of reels and their length."
+    "My own rates are ₹1,500 for a single reel, ₹10,000 for eight a month and ₹18,000 for sixteen, before GST."
   ],
   "title": "Monthly Reels Editing Package: What to Check First",
   "desc": "Thinking of a monthly reels editing package? See how many reels you need, what the package should include, how to compare offers and when paying per reel wins.",
