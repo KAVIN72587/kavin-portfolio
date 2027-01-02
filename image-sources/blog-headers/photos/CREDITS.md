@@ -294,6 +294,7 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | batch-shooting-day | Ben Iwara | https://unsplash.com/photos/1764013003144-2e367f91c690 |
 | linkedin-carousel-design | Vitaly Gariev | https://unsplash.com/photos/1758876201767-a3d9922be8c8 |
 | clinic-seo | Vitaly Gariev | https://unsplash.com/photos/1758691463384-771db2f192b3 |
+| gym-fitness-reels | Vitaly Gariev | https://unsplash.com/photos/1758875570137-8691b7c55033 |
 | about-page-small-business (mid-article) | Sithamshu Manoj | https://unsplash.com/photos/1553009338-80e505b3f61b |
 | builder-website-must-haves (mid-article) | Omkar Jadhav | https://unsplash.com/photos/1559998852-f8ab898d889e |
 | business-email-on-domain (mid-article) | CHUTTERSNAP | https://unsplash.com/photos/1556204975-1851fadab092 |
@@ -586,3 +587,4 @@ All photos from Unsplash under the Unsplash License (free to use, no permission 
 | batch-shooting-day (mid-article) | Amanda Vick | https://unsplash.com/photos/1551232864-3f0890e580d9 |
 | linkedin-carousel-design (mid-article) | Brands&People | https://unsplash.com/photos/1620325867502-221cfb5faa5f |
 | clinic-seo (mid-article) | Vitaly Gariev | https://unsplash.com/photos/1758691462848-ba1e929da259 |
+| gym-fitness-reels (mid-article) | S. Aji W | https://unsplash.com/photos/1651340048650-9bb75627f3de |

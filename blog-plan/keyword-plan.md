@@ -358,7 +358,7 @@ Owner's choice on 2026-12-02: Video editing, Design and Performance marketing (A
 | 300 | done 2027-01-01 | batch-shooting-day | batch shooting content day | Video | Filming a month of reels in one day | /reels-shorts-editing-chennai/, /video-editing-charges-chennai/ |
 | 301 | done 2027-01-01 | linkedin-carousel-design | LinkedIn carousel design | Design | Document posts that get read to the last slide | /social-media-creatives-chennai/ |
 | 302 | done 2027-01-01 | clinic-seo | SEO for clinics and doctors | SEO | Getting found for treatments, near you | /pricing/ |
-| 303 | queued 2027-01-02 | gym-fitness-reels | gym reels ideas | Video | Reels for gyms and trainers that bring walk-ins | /reels-shorts-editing-chennai/ |
+| 303 | done 2027-01-02 | gym-fitness-reels | gym reels ideas | Video | Reels for gyms and trainers that bring walk-ins | /reels-shorts-editing-chennai/ |
 | 304 | queued 2027-01-06 | annual-report-design | annual report design | Print | Annual and CSR reports people can follow | /brochure-design-chennai/ |
 | 305 | queued 2027-01-07 | coaching-centre-seo | SEO for coaching centres | SEO | Ranking before admission season | /pricing/ |
 | 306 | queued 2027-01-09 | interior-design-reels | interior design reels | Video | Before-and-after and walkthrough reels for interior designers | /reels-shorts-editing-chennai/, /video-editing-chennai/ |
